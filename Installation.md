@@ -1,3 +1,5 @@
+Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ)
+
 # Basic Install
 
 * Install .Net 4.5 Framework
