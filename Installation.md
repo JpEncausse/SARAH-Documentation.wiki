@@ -10,3 +10,12 @@
 * [Download Kinect SDK and Language pack ](http://www.microsoft.com/en-us/kinectforwindows/develop/developer-downloads.aspx)
 
 Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, require the USB cable, limited to development.
+
+## Log2Console
+
+* Run as Administrator
+* Add UDP Receiver
+* Chooser port 9999
+* Test with IPv6 or Not
+
+
