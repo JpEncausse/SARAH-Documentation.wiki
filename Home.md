@@ -5,7 +5,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 ## Getting Started
 
 * [Installation](https://github.com/JpEncausse/SARAH-Documentation/wiki/Installation)
-* Microphone
+* [Microphone](https://github.com/JpEncausse/SARAH-Documentation/wiki/_new?wiki[name]=Microphone)
 * Voice TTS
 * AppStore
 
