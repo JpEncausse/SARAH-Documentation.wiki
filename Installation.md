@@ -1,33 +1,35 @@
 Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ)
 
-# Basic Install
+## Basic Install
 
 * Install .Net 4.5 Framework
 * Donwload and Unzip [SARAH](http://encausse.net/s-a-r-a-h/) (no space in path)
 * Run client: WSRMicro (icon in windows bar)
 * Run server: WSRNodeJS
 
-## Log2Console
+### Kinect
+
+* [Download Kinect SDK and Language pack ](http://www.microsoft.com/en-us/kinectforwindows/develop/developer-downloads.aspx)
+
+Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, require the USB cable, limited to development.
+
+### Log2Console
 
 * Run as Administrator
 * Add UDP Receiver
 * Chooser port 9999
 * Test with IPv6 or Not
 
-## Kinect
 
-* [Download Kinect SDK and Language pack ](http://www.microsoft.com/en-us/kinectforwindows/develop/developer-downloads.aspx)
 
-Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, require the USB cable, limited to development.
+## Troubleshooting
 
-# Troubleshooting
-
-## Check logs
+### Check logs
 
 * Client: _bin/{date}.log_
 * Server: _script/wsrnode.log_
 
-## Check language
+### Check language
 
 * SARAH is setup for CultureInfo fr-FR and require 
     * a French Operating System 
@@ -36,7 +38,7 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
     * Update custom.ini
     * Update XML Grammar
 
-## Check Process
+### Check Process
 
 Press CTRL+SHIFT+ESC to see running process to kill.
 
@@ -49,7 +51,6 @@ Here is a list of port used by SARAH:
 | 7887          | RTPServer     | custom.ini    |
 | 7777          | Websocket     | custom.ini    |
 | 9999          | Log2Console   |               |
-
 
 
 
