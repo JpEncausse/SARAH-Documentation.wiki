@@ -1,4 +1,4 @@
-Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ)
+Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about getting started SARAH.
 
 ## Basic Install
 
