@@ -36,7 +36,7 @@ How to contribute on Wiki ? Send me an email at <sarah.project@encausse.net>
 
 * [YURI](http://blog.idleman.fr/?p=1788) (embeded SARAH v1.x)
 
-### Demo and Vidéo
+### Demo and Video
 
 Please put vidéo on [Google Plus Community](https://plus.google.com/u/0/communities/105964514508504667709/stream/e937d7e5-d749-4b11-ae5d-3602edbfefea) then link it here.
 
