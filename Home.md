@@ -1,4 +1,4 @@
-# Wiki de S.A.R.A.H.
+# Wiki of S.A.R.A.H.
 
 The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation project to connect Internet of Things and bring SciFi to House like TV Show: Eureka.
 
