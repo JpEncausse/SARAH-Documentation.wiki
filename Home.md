@@ -7,7 +7,7 @@ How to contribute on Wiki ? Send me an email at <sarah.project@encausse.net>
 ## Getting Started
 
 * [Installation](https://github.com/JpEncausse/SARAH-Documentation/wiki/Installation)
-* [Microphone](https://github.com/JpEncausse/SARAH-Documentation/wiki/_new?wiki[name]=Microphone)
+* [Microphone](https://github.com/JpEncausse/SARAH-Documentation/wiki/Microphone)
 * [Voice TTS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-TTS)
 * AppStore
 
