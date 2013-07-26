@@ -16,7 +16,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * Rule Engine
 * Technical Plugin
 
-## Client API (XML)
+## Client API (C#)
 
 * QRCode
 * Voice Recognition
