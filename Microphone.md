@@ -1,0 +1,1 @@
+Here is [an article](http://encausse.wordpress.com/2013/05/19/thevoice/) testing Microhpone, Kinect and VoiceTracker II with SARAH.
