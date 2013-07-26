@@ -7,17 +7,16 @@ Here is [an article](http://encausse.wordpress.com/2013/05/23/sarah-joshua-jarvi
 
 ## Troubleshouting
 
-# Override voices
+### Override voices
 
 In _custom.ini_ the default voices can be overrided. On the first TTS all aivailables voices are listed in logs.
 
-# Compatibility
+### Compatibility
 
 * KobaSpeech crash SARAH
 * Loquendo is very expensive and very complicated to install
 
-# Distortion
+### Distortion
 
 Sometimes the voice is scrambled. I assume it is caused by CPU usage...
-
 
