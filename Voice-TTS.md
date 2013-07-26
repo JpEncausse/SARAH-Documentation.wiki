@@ -5,6 +5,8 @@ Here is [an article](http://encausse.wordpress.com/2013/05/23/sarah-joshua-jarvi
 * Run Windows 32bit SAPI: %windir%\SysWOW64\speech\SpeechUX\sapi.cpl
 * Select your voice
 
+For JARVIS voices buy _Sebastien_ or search on the net ;-)
+
 ## Troubleshouting
 
 ### Override voices
