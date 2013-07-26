@@ -25,4 +25,33 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
 * Client: _bin/{date}.log_
 * Server: _script/wsrnode.log_
 
+## Check language
+
+* SARAH is setup for CultureInfo fr-FR and require 
+    * a French Operating System 
+    * with Kinect language Pack
+* For other languages:
+    * Update custom.ini
+    * Update XML Grammar
+
+## Check Process
+
+Press CTRL+SHIFT+ESC to see running process to kill.
+
+Here is a list of port used by SARAH:
+
+| Port          | Description   | Configuration |
+| ------------- | ------------- | -----         |
+| 8080          | NodeJS Server | custom.ini, custom.prop |
+| 8888          | C# Client     | custom.ini, custom.prop |
+| 7887          | RTPServer     | custom.ini    |
+| 7777          | Websocket     | custom.ini    |
+| 9999          | Log2Console   |               |
+
+
+
+
+
+
+
 
