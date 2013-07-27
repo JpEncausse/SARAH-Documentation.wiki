@@ -2,7 +2,11 @@
 
 The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation project to connect Internet of Things and bring SciFi to House like TV Show: Eureka.
 
-How to contribute on this Wiki ? Send an email to <sarah.project@encausse.net>
+**Getting Involved ?**
+* To contribute on this Wiki Send an email to <sarah.project@encausse.net>
+* Talk about S.A.R.A.H. every where
+* Make new cool plugins
+* Have fun !
 
 ## Getting Started
 
@@ -11,7 +15,7 @@ How to contribute on this Wiki ? Send an email to <sarah.project@encausse.net>
 * [Voice TTS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-TTS)
 * AppStore
 
-## Architecture
+## Technical details
 
 * Requirement
 * Architecture
