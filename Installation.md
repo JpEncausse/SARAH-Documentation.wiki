@@ -38,7 +38,7 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
     * Update custom.ini
     * Update XML Grammar
 
-### Check Process
+### Check process
 
 Press CTRL+SHIFT+ESC to see running process to kill.
 
