@@ -16,7 +16,7 @@ The File Server will monitor a given /audio folder for files to recognize in a d
 
 The RTP Server listen to incoming audio to recognize other the network. Audio can be streamed from one Windows Kinect to an other using ffmpeg:
 
-ffmpeg  -f dshow  -i audio="Réseau de microphones (Kinect U"   -ar 16000 -acodec pcm_s16le -f rtp rtp://127.0.0.1:7887
+    ffmpeg  -f dshow  -i audio="Réseau de microphones (Kinect U"   -ar 16000 -acodec pcm_s16le -f rtp rtp://127.0.0.1:7887
 
 .
 
