@@ -28,15 +28,15 @@ Each Kinect sensor is also bind to a GUI WSRCamera that can be open from context
 
 ### WSRDepth
 
-A motion sensor that will be trigger a StandBy mode after a given time of innactivity.
+A motion sensor that will be trigger a StandBy mode after a given time of innactivity. The StandBy mode stop other mode execution.
 
 ### WSRColor
 
-Compute most prominent color of a color frame. Send it to server every N milliseconds.
+Compute most prominent color of a color frame. Send it to server every N milliseconds. Can be use to trigger HUE Plugin.
 
 ### WSRQRCode
 
-Seek for QRCode in color frame every N milliseconds. And send associated HTTP Request.
+Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request. And vocalize text.
 
 ### WSRGesture
 
