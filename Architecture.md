@@ -26,11 +26,27 @@ A KinectSensor wrap and dispath all frames to asynchronous tasks triggered every
 
 Each Kinect sensor is also bind to a GUI WSRCamera that can be open from contextual menu. 
 
+### WSRDepth
+
+A motion sensor that will be trigger a StandBy mode after a given time of innactivity.
+
+### WSRColor
+
+Compute most prominent color of a color frame. Send it to server every N milliseconds.
+
+### WSRQRCode
+
+Seek for QRCode in colof frame every N milliseconds. And Send associated HTTP Request.
+
+### WSRGesture
+
+
+
+### WSRFace
+
 ### WSRCamera
 
 ### WebSocket Server
-
-
 
 
 # WSRNodeJS (Server)
