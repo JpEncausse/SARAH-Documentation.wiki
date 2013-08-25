@@ -54,7 +54,7 @@ The recognition task keep track of seen faces. An HTTP request is sent for each 
 
 ### WSRCamera
 
-
+![WSRCamera](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/devdiarie_v3.jpg)
 
 ### WebSocket Server
 
