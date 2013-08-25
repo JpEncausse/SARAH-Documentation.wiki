@@ -1,5 +1,5 @@
-# Client: WSRKinect - WSRMicro
+# WSRKinect - WSRMicro (Client)
 
 
 
-# Server: WSRNodeJS
+# WSRNodeJS (Server)
