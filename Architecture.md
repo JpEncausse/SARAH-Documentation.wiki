@@ -21,6 +21,16 @@ The RTP Server listen to incoming audio to recognize other the network. Audio ca
 It should works from Raspberry Pi Streaming using the right commande line.
 
 ## Kinect
-.
+
+A KinectSensor wrap and dispath all frames to asynchronous tasks triggered every N milliseconds. The WebSocket server is only streaming the main sensor.
+
+Each Kinect sensor is also bind to a GUI WSRCamera that can be open from contextual menu. 
+
+### WSRCamera
+
+### WebSocket Server
+
+
+
 
 # WSRNodeJS (Server)
