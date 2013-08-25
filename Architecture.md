@@ -36,7 +36,7 @@ Compute most prominent color of a color frame. Send it to server every N millise
 
 ### WSRQRCode
 
-Seek for QRCode in colof frame every N milliseconds. And Send associated HTTP Request.
+Seek for QRCode in color frame every N milliseconds. And send associated HTTP Request.
 
 ### WSRGesture
 
