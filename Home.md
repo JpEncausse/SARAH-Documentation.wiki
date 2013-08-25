@@ -18,7 +18,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 ## Technical details
 
 * Requirement
-* Architecture
+* [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture)
 * FAQ
 
 ## Server API (NodeJS)
