@@ -12,6 +12,13 @@ All available audio input are wrapped by WSRSpeechEngine. WSRMicro use default a
 
 The File Server will monitor a given /audio folder for files to recognize in a délicated engine. HTTP Engine can also receive upload to store in this folder to be recognized
 
+### RTP Server
+
+The RTP Server listen to incoming audio to recognize other the network. Audio can be streamed from one Windows Kinect to an other using ffmpeg:
+
+ffmpeg  -f dshow  -i audio="Réseau de microphones (Kinect U"   -ar 16000 -acodec pcm_s16le -f rtp rtp://127.0.0.1:7887
+
+.
 
 ## Kinect
 .
