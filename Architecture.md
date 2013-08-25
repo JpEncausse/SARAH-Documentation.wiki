@@ -28,7 +28,7 @@ Each Kinect sensor is also bind to a GUI WSRCamera that can be open from context
 
 ### WSRDepth
 
-A motion sensor that will be trigger a StandBy mode after a given time of innactivity. The StandBy mode stop other mode execution.
+A motion sensor that will be trigger a StandBy mode after a given time of innactivity. The StandBy mode stop other execution mode.
 
 ### WSRColor
 
@@ -40,11 +40,21 @@ Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request
 
 ### WSRGesture
 
+Check all gestures described in plugins/*.gesture then fire HTTP Request. The recognition is skipped if the skeleton is messed up.
 
+Keep also track of head position and user height.
 
 ### WSRFace
 
+There is 2 independant running task
+- Detection: find where are the faces
+- Recognition: try to match trained faces
+
+The recognition task keep track of seen faces. An HTTP request is sent for each changes
+
 ### WSRCamera
+
+
 
 ### WebSocket Server
 
