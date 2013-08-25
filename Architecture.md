@@ -18,7 +18,7 @@ The RTP Server listen to incoming audio to recognize other the network. Audio ca
 
     ffmpeg  -f dshow  -i audio="Réseau de microphones (Kinect U"   -ar 16000 -acodec pcm_s16le -f rtp rtp://127.0.0.1:7887
 
-.
+It should works from Raspberry Pi Streaming using the right commande line.
 
 ## Kinect
 .
