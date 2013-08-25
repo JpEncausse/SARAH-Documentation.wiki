@@ -1,1 +1,1 @@
-TBW
+# C# Client: WSRKinect - WSRMicro
