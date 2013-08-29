@@ -54,7 +54,7 @@ Here is a list of files for client and server
       "remote"    : "http://127.0.0.1:8888/"
     },
 
-
+The Hologram EJS File must be configured to use Client WebSocket Address
 
 
 
