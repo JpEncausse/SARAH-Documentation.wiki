@@ -14,23 +14,22 @@ Here is a list of files for client and server
 * **NodeJS**: _Standalone install for windows_
 * **ExpressJS**: _Standalone install  for windows_
 * **PhantomJS**: _Standalone install  for windows_
-* **plugins**: _Contains plugins server part_
-* **script**: _Contains server script and libraries_
-* **webapp**: _Contains webfiles_
+* **plugins**: _plugin's server part_
+* **script**: _server script and libraries_
+* **webapp**: _html, js, css_
 * **custom.prop**: _Serveur configuration_
 * **WSRNode.cmd**: _Launch NodeJS_
 
 ## WSRKinect
 
-* bin
-* macros
-* plugins
-* audio
-* dump
-* medias
-* Camera
-* Log2Console
-* README
-* custom.ini
-* WSRKinect.cmd
-* WSRMicro.cmd
+* **bin**: _Exe, Dll, Logs_
+* **macros**: _Core grammar files_
+* **plugins**: _plugin's client part_
+* **audio**: _recognize uploaded files_
+* **dump**: _dump recognized wav and sml in debug mode_
+* **medias**: _audio files to play_
+* **Camera**: Facial recognition data
+* **Log2Console**: Client log viewer (for windows)
+* **custom.ini**: _Client configuration_
+* **WSRKinect.cmd**: _Launch Kinect mode_
+* **WSRMicro.cmd**: _Launch Microphone mode_
