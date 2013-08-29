@@ -2,7 +2,7 @@
 
 SARAH is a standalone windows zip with both Client and Server. Installation can be splitted between
 * A NodeJS Server (on Windows, Linux, Mac, RaspberryPi)
-* N C# Clients (on Windows)
+* Multiple C# Clients (on Windows)
 
 
 # Files
@@ -33,3 +33,15 @@ Here is a list of files for client and server
 * **custom.ini**: _Client configuration_
 * **WSRKinect.cmd**: _Launch Kinect mode_
 * **WSRMicro.cmd**: _Launch Microphone mode_
+
+# Configuration
+
+## Client
+
+**custom.ini** require address of NodeJS server to send HTTP request
+
+   server=127.0.0.1
+
+* 
+
+
