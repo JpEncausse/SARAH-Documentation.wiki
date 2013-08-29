@@ -11,14 +11,14 @@ Here is a list of files for client and server
 
 ## WSRNodeJS
 
-* NodeJS: _Standalone install for windows_
-* ExpressJS: _Standalone install  for windows_
-* PhantomJS: _Standalone install  for windows_
-* plugins: _Contains plugins server part_
-* script: _Contains server script and libraries_
-* webapp: _Contains webfiles_
-* custom.prop: _Serveur configuration_
-* WSRNode.cmd: _Launch NodeJS_
+* **NodeJS**: _Standalone install for windows_
+* **ExpressJS**: _Standalone install  for windows_
+* **PhantomJS**: _Standalone install  for windows_
+* **plugins**: _Contains plugins server part_
+* **script**: _Contains server script and libraries_
+* **webapp**: _Contains webfiles_
+* **custom.prop**: _Serveur configuration_
+* **WSRNode.cmd**: _Launch NodeJS_
 
 ## WSRKinect
 
