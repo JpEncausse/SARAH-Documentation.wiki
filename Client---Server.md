@@ -11,7 +11,7 @@ Here is a list of files for client and server
 
 ## WSRNodeJS
 
-* NodeJS (_Standalone install for windows_)
+* NodeJS _Standalone install for windows_
 * ExpressJS (_Standalone install  for windows_)
 * PhantomJS (_Standalone install  for windows_)
 * plugins (_Contains plugins server part_)
