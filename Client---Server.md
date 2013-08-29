@@ -40,8 +40,21 @@ Here is a list of files for client and server
 
 **custom.ini** require address of NodeJS server to send HTTP request
 
-   server=127.0.0.1
+    ; NodeJS server address
+    server=127.0.0.1
+    
+    ; NodeJS server port
+    port=8080
 
-* 
+## Server
+
+**custom.prop** require address of Client. There is no clean way to handle multiple client at the moment.
+
+    "http" : {
+      "remote"    : "http://127.0.0.1:8888/"
+    },
+
+
+
 
 
