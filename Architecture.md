@@ -13,7 +13,7 @@ All available audio input device are wrapped by WSRSpeechEngine. Here is a list 
 - **File**: Audio file recognizer
 - **Kinect**: All available Kinect sensors
 
-When WSRMicro use default audio device, WSRKinect will initialize all Kinect. See also Speech API
+When WSRMicro use default audio device, WSRKinect will initialize all Kinect. See also [Speech API](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition)
 
 ## Kinect Frame
 
