@@ -31,11 +31,14 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 
 ## Client API (C#)
 
-* QRCode
 * Voice Recognition
+* Motion Detection (Depth)
+* Color Management
+* QRCode Recognition 
 * Gesture Recognition
 * Facial Recognition
 * HTTP Server
+* WebSocket Server
 
 ### Experimental
 
