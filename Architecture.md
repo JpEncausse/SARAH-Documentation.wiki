@@ -28,4 +28,6 @@ Here is a list of Tasks:
 - **WSRFace**: Face detection and Face Recognition
 - **WSRCamera**: Debug WPF UI
 
+The **WSRWebSocket** works with first available Kinect sensor. See also Kinect API.
+
 # WSRNodeJS (Server)
