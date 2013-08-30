@@ -4,6 +4,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 * Install .Net 4.5 Framework
 * Donwload and Unzip [SARAH](http://encausse.net/s-a-r-a-h/) (no space in path)
+* (optional) Install the french voice 'Virginie': RSSolo4FrenchVirginie.exe in SARAH's path (..\README\ScanSoftTTS\)
 * Run client: WSRMicro (icon in windows bar)
 * Run server: WSRNodeJS
 
@@ -51,7 +52,6 @@ Here is a list of port used by SARAH:
 | 7887          | RTPServer     | custom.ini    |
 | 7777          | Websocket     | custom.ini    |
 | 9999          | Log2Console   |               |
-
 
 
 
