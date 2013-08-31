@@ -28,7 +28,7 @@ Some plugins provides custom portlet. Click upper right corner  to flip sides
 
 ## Troubleshooting
 
-### Plugin don't install (v2.8+)
+### Plugin don't install
    
 It's a known bug related to GitHub.
 
