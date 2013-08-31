@@ -1,6 +1,8 @@
 WSRSpeechManager instanciate multiple WSRSpeechEngine to wrap a Microsoft SpeechRecognitionEngine. It relies on 2 library _System.Speech.*_ and _Microsoft.Speech.*_ for Kinect.
 
-See also: [S.A.R.A.H: Une grammaire enrichie](http://encausse.wordpress.com/2012/10/04/s-a-r-a-h-un-grammaire-enrichie/).
+See also: 
+* [S.A.R.A.H: Une grammaire enrichie](http://encausse.wordpress.com/2012/10/04/s-a-r-a-h-un-grammaire-enrichie/).
+* (S.A.R.A.H: Demo 1 : Grammaire XML)[http://encausse.wordpress.com/2013/05/02/sarah-mon-premier-module/]
 
 # In a Nutshell
 
