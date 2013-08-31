@@ -5,6 +5,8 @@ The C# client start a WebSocket Server to stream live data to NodeJS server or B
 ## Green Screen
 
 Use the depth stream to extract user data from background like Gree Screen. Then stream frame to websocket pipe.
+   * Streaming png allow transparency
+   * Streaming jpg is faster
 
 **custom.ini**
 
