@@ -51,15 +51,6 @@ The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.asp
     ; Speech engine language
     language=fr-FR
 
-    ; Speech 1st word confidence (aka SARAH)
-    trigger=0.8
-    
-    ; Speech overall confidence
-    confidence=0.70
-
-    ; Restart engine every X millisecond (1000 x 60 x 60 = 3600000 = 1 hour)
-    restart=3600000
-
 ## HTTP Request
 
 **SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
@@ -103,6 +94,17 @@ And logs the given Semantics:
         <date confidence="0.998">1</date>
       </action>
     </SML>
+
+### Configuration
+
+    ; Speech 1st word confidence (aka SARAH)
+    trigger=0.8
+    
+    ; Speech overall confidence
+    confidence=0.70
+
+    ; Restart engine every X millisecond (1000 x 60 x 60 = 3600000 = 1 hour)
+    restart=3600000
 
 ### Troubleshooting
 
