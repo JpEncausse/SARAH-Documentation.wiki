@@ -12,7 +12,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 * [Download Kinect SDK and Language pack ](http://www.microsoft.com/en-us/kinectforwindows/develop/developer-downloads.aspx)
 * Put Kinect in direct line with users. And sound or music source behind.
-* User must speak 20db above sound. SARAH match voices (from TV, Radio, ...) not music
+* User must speak 20db above sound. SARAH match voices (from Users, TV, Radio, ...) not music
 
 Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, require the USB cable, limited to development.
 
