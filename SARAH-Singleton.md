@@ -1,4 +1,4 @@
-See also: [Client Http Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server-(client)
+See also: [Http Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#commands)
 
 | NodeJS           | Description     |
 | ---------------- | --------------- |
