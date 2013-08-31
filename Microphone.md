@@ -34,7 +34,7 @@ keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
 
 Create a folder /dump. All matching recognition will be dumped in /dump with audio and confidence.
 
-### custom.ini
+**custom.ini**
 
     ; Print trace logs. Output speech wav in /dump (must exists)    
     debug=false
