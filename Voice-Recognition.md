@@ -112,6 +112,16 @@ Example of encoding both values:
 
 ## Contexte (Lazy)
 
+In real world, some grammar do not need to be loaded and require a given context.
+
+* Rules starting with "lazy" are not loaded
+    * In rule name (in the XML)
+    * In file name
+* Grammar attribute can trigger context
+    * out.action._attributes.context = "chatterbot.xml"
+    * out.action._attributes.context = "default"
+* HTTP Server can also receive an HTTP request to do the same
+
 # Speech Engine
 
 ## RTP Server
