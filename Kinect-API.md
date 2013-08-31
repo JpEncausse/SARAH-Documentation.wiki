@@ -3,10 +3,20 @@
 * **Use:** Depth Frame
 * **Module:** Internal
 
-Trigger a StandBy mode after a given time of innactivity. The StandBy mode relies on Depth data. When activated other Tasks are suspended.
+Trigger a StandBy mode after a given amount of time. 
+   * The StandBy mode relies on Depth data. 
+   * When activated other Tasks are suspended.
 
-### custom.ini
+**custom.ini**
 
+    ; recognize motion (default is 200ms)
+    motion=200
+    
+    ; threashold % to detect motion (default 7%)
+    motionTH=7
+
+    ; timeout starting stand-by (default 5*60*1000 = 300000 = 2 minutes)
+    standby=300000
 
 ## Color Management
 
@@ -66,4 +76,3 @@ The recognition task keep track of seen faces. An HTTP request is sent for each 
 wrap and dispath all frames to asynchronous tasks triggered every N milliseconds. The WebSocket server is only streaming the main sensor.
 
 ## WSRCamera
-
