@@ -44,7 +44,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * [HTTP Manager](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager)
     * [HTTP Client](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#http-client)
     * [HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#http-server)
-
+* [Speaker Manager](https://github.com/JpEncausse/SARAH-Documentation/wiki/Speaker-Manager)
 
 ## 3rd Party
 
