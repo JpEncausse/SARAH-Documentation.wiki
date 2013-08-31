@@ -1,1 +1,27 @@
-The speaker manager handle 
+
+The C# client use a Speaker Manager to perform Text to Speech and play music on all available device. The default device always use id 0.
+
+## Text to Speech
+
+WSRSpeaker configure a SpeechSynthesizer with default Voice to perform Text to Speech. Speech can be synchronous or asynchronous.
+
+Concurent speaking request are ignored but can be performed with music.
+
+## Music
+
+WSRSpeaker can play asynchronously:
+* Wav or MP3 
+* File or Stream
+
+Current playing item is stored and can be stopped at any time.
+
+### custom.ini
+
+    ; The dedicated voice to use (Call http://127.0.0.1:8888/?tts=test) to list voices
+    ; voice=Voice Text to Speech
+
+    ; Speaker output (index separeted by , or "all")
+    speaker=0
+    
+    ; EchoCancellationSpeaker (default is 0)
+    echo=0
