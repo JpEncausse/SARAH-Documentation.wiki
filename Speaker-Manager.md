@@ -16,7 +16,8 @@ The C# client use a Speaker Manager to perform Text to Speech and play music on 
 
 WSRSpeaker configure a SpeechSynthesizer with default Voice to perform Text to Speech. 
 * Speech can be synchronous or asynchronous.
-* Concurent speaking request are ignored but can be performed with music.
+* Concurent speaking are ignored 
+* But can be performed with music.
 
 ## Music
 
