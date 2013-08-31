@@ -51,7 +51,7 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
 The Kinect SDK install demo and sample in start menu and program file. Try these demo to validate Kinect works. If not:
 
 * Check Windows Driver
-* Check available sound device
+* Check available record device
 * Check the green dot AND the power cable
 
 ### Check process
