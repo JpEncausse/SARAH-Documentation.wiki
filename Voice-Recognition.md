@@ -131,7 +131,8 @@ For example XBMC plugin provides 2 grammar.
 
 ## Wildcard (Google)
 
-Microsoft Grammar are very efficient but use closed statement. In real life, some grammar need wildcard. 
+Microsoft Grammar are very efficient but use closed statement. In real life, some grammar need wildcard. See also [Google vs Microsoft](http://encausse.wordpress.com/2013/05/23/sarah-google-vs-microsoft/)
+
 
 > SARAH recherche * sur Wikipedia
 
@@ -159,7 +160,6 @@ The server script must parse the given string to guess words between "recherche"
       search = match[1];
       ...
     }
-See also [Google vs Microsoft](http://encausse.wordpress.com/2013/05/23/sarah-google-vs-microsoft/)
 
 # Speech Engine
 
