@@ -1,14 +1,8 @@
-# Speech Engine
-
-## 
+WSRSpeech can instance different kind of WSRSpeechEngine to recognize audio throught the nework, in mail attachement or on FileSystem.
 
 ## Grammar
 
 ## Contexte (Lazy)
-
-# Dedicated Server
-
-WSRSpeech can instance different kind of WSRSpeechEngine to recognize audio throught the nework, in mail attachement or on FileSystem.
 
 ## RTP Server
 
@@ -20,6 +14,6 @@ It should works from Raspberry Pi using the right commande line.
 
 ## FileSystem Watcher
 
-The File Server will monitor the /audio folder for files to recognize. 
+The File Watcher will monitor the /audio folder. Append files will be recognize.
 * HTTP Engine can also store incomming upload in this folder
 * Mail plugin can also download attachement to this folder
