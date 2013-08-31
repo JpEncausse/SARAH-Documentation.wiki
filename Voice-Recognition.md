@@ -59,10 +59,10 @@ SARAH improve Microsoft Grammar with HTTP Parameters. When an XML element is mat
     </grammar>
 
 An object named **action** is created. 
-* Each object linked to action will be an HTTP request parameter.
-    * e.g. _out.action.date="1";_
-* Attribute **uri** linked to action define the request URI.
-    * e.g. _out.action._attributes.uri="http://127.0.0.1:8080/sarah/phantom/meteo";_
+* Each object linked to action will be an HTTP request parameter. (e.g. _out.action.date="1";_)
+* Attribute **uri** linked to action define the request URI. (e.g. _out.action._attributes.uri="http://127.0.0.1:8080/sarah/phantom/meteo";_)
+
+This will send the given request:
 
     http://127.0.0.1:8080/sarah/phantom/meteo?date=1
 
