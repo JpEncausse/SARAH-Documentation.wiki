@@ -22,8 +22,12 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
 * Test with IPv6 or Not
 
 
-
 ## Troubleshooting
+
+### Check Install
+
+* Try on clean install 
+* Without plugins
 
 ### Check logs
 
@@ -39,6 +43,10 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
     * Update custom.ini
     * Update XML Grammar
 
+### Check Kinect SDK
+
+The Kinect SDK install demo and sample in start menu and program file. Try these demo to validate Kinect works.
+
 ### Check process
 
 Press CTRL+SHIFT+ESC to see running process to kill.
@@ -52,6 +60,15 @@ Here is a list of port used by SARAH:
 | 7887          | RTPServer     | custom.ini    |
 | 7777          | Websocket     | custom.ini    |
 | 9999          | Log2Console   |               |
+
+### Ask the Community
+
+Go to [Google+ commmunity ](https://plus.google.com/u/0/communities/105964514508504667709) to ask for help. Remember to specify:
+
+* That you read this page
+* The Operating System: Windows 7 or Windows 8
+* The version: 32bit or 64bit, French, ...
+* The device: Kinect or Not ?
 
 
 
