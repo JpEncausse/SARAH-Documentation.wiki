@@ -78,6 +78,14 @@ And logs the given Semantics:
       </action>
     </SML>
 
+### Troubleshooting
+
+* Grammar must follow XML encoding: _&_ is _&amp;_
+* Actions must follow HTTP encoding
+
+    <tag>out.action.param1=encodeURIComponent("Sam &amp; Max")</tag>
+
+
 ## Attributes
 
 **SARAH improve Microsoft Grammar with custom attributes**
