@@ -1,11 +1,14 @@
-Here is [an article](http://encausse.wordpress.com/2013/05/23/sarah-joshua-jarvis-yuri-et-les-autres/) testing Voices with SARAH.
+SARAH relies on Windows Voice Synthetiser. Here is [an article](http://encausse.wordpress.com/2013/05/23/sarah-joshua-jarvis-yuri-et-les-autres/) testing Voices with SARAH.
 
 ## Installation
 
+Window 8 provides a quality french female Voices.
+
+To install other voices:
 * Run Windows 32bit SAPI: %windir%\SysWOW64\speech\SpeechUX\sapi.cpl
 * Select your voice
 
-For JARVIS voices buy _Sebastien_ or search on the net ;-)
+For JARVIS voices buy/find _Sebastien_ from Nuance.
 
 ## Troubleshouting
 
@@ -21,4 +24,3 @@ In _custom.ini_ the default voices can be overrided. On the first TTS all aivail
 ### Distortion
 
 Sometimes the voice is scrambled. I assume it is caused by CPU usage...
-
