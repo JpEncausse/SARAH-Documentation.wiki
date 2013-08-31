@@ -19,8 +19,6 @@ The client start 2 HTTP server on port 8888
 | SARAH.shutUp()   | notts=...        | Stop speaking    |
 | SARAH.play()	   | play=...         | File.mp3 to play |
 | SARAH.pause()	   | pause=...        | File.mp3 to stop |
-| SARAH.face()	   |                  | start/stop/train face recognition |
-| SARAH.gesture()  |                  | start/stop gesture recognition |
 | SARAH.keyText()  | keyText=...      | Text to type |
 |                  | keyUp=...        | Key to press |
 |                  | keyDown=...      | Key to press |
@@ -30,6 +28,10 @@ The client start 2 HTTP server on port 8888
 | SARAH.activate() | activate=...     | Application to put foreground |
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
 |                  | listen=...       | Start / Stop listening |
+|                  | context=...      | Activate context grammar |
+| SARAH.face()	   | face=...         | start/stop/train face recognition |
+| SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
+|                  | picture=...      | Take a picture, store it and return in response |
 
 
 
