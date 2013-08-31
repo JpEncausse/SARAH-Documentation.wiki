@@ -146,8 +146,19 @@ The Microsoft <ruleref special="GARBAGE" /> tag is used to bypass unknown audio 
     <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/dictionary";</tag>
     <tag>out.action._attributes.dictation="true";</tag>
 
-.
+The server script must parse the given string to guess words between "recherche" and "wikipedia"
 
+    exports.action = function(data, callback, config, SARAH){
+      var search = data.dictation;
+      var rgxp = /Sarah recherche (.+) (sur)* Wikipedia/i
+
+      var match = search.match(rgxp);
+      if (!match || match.length <= 1){
+        return callback({'tts': "Je ne comprends pas"});
+      }
+      search = match[1];
+      ...
+    }
 See also [Google vs Microsoft](http://encausse.wordpress.com/2013/05/23/sarah-google-vs-microsoft/)
 
 # Speech Engine
