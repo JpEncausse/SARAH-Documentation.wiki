@@ -30,6 +30,41 @@ The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible 
 
 The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.aspx) describe Microsoft implementation. Here is a [Solitaire card game example](http://msdn.microsoft.com/en-us/library/hh378351.aspx).
 
+### HTTP Request
+
+SARAH improve Microsoft Grammar with HTTP Parameters. When an XML element is matching the linked <tag> is executed.
+
+    <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleMeteo" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
+      <rule id="ruleMeteo" scope="public">
+        <example>Sarah quelle est la météo pour demain ?</example>
+        <tag>out.action=new Object(); </tag>
+     
+        <item>Sarah</item>
+        <one-of>
+          <item>quelle est la météo</item>
+          <item>est-ce qu'il pleut</item>
+          <item>comment dois-je m'habiller</item>
+        </one-of>
+ 
+        <item repeat="0-1">
+          <one-of>
+            <item>aujourd'hui<tag>out.action.date="1";</tag></item>
+            <item>en ce moment<tag>out.action.date="1";</tag></item>
+            <item>après demain<tag>out.action.date="4";</tag></item>
+          </one-of>
+        </item>
+     
+        <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/phantom/meteo";</tag>
+      </rule> 
+    </grammar>
+
+An object named **action** is created. 
+* Each object linked to action will be an HTTP request parameter.
+* Attribute **uri** linked to action define the request URI.
+
+### Attributes
+
+SARAH improve Microsoft Grammar with attributes
 
 
 ### Contexte (Lazy)
