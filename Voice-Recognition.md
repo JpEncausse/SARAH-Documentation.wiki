@@ -131,6 +131,9 @@ For example XBMC plugin provides 2 grammar.
 
 ## Wildcard (Google)
 
+Microsoft Grammar are very efficient but use closed statement. In real life, some grammar need wildcard.
+
+> SARAH recherche * sur Wikipedia
 
 
 # Speech Engine
