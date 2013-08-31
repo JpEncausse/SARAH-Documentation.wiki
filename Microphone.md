@@ -34,6 +34,8 @@ keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
 
 Create a folder /dump. All matching recognition will be dumped in /dump with audio and confidence.
 
+### custom.ini
+
     ; Print trace logs. Output speech wav in /dump (must exists)    
     debug=false
 
@@ -42,4 +44,3 @@ Create a folder /dump. All matching recognition will be dumped in /dump with aud
 
     ; Log2Console port
     udpport=9999
-
