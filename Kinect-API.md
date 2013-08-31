@@ -82,14 +82,17 @@ This feature relies on 3 independant tasks.
 
 ### Detection
 
-Find where are the faces
+Use a HaarCascade algorithm to detect faces rectangle.
 
 ### Recognition
 
-Try to match trained faces
+Use EigenObjectRecognizer to compare matching faces with known database.
+
 The recognition task keep track of seen faces. An HTTP request is sent for each changes
 
 ### Trainning
+
+Save an image of a new trained face. The image name contains user id. A user can have multiple trained faces.
 
 ### Configuration
 
