@@ -1,14 +1,11 @@
-
-# Tasks
-
 ## Motion Detection (Depth)
 
-* Use: Depth Frame
-* Module: Internal
+* **Use:** Depth Frame
+* **Module:** Internal
 
 Trigger a StandBy mode after a given time of innactivity. The StandBy mode relies on Depth data. When activated other Tasks are suspended.
 
-### Configuration
+### custom.ini
 
 
 ## Color Management
