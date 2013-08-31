@@ -17,8 +17,8 @@ The client start 2 HTTP server on port 8888
 | ---------------- | ---------------- | -------------- |
 | SARAH.speak()	   | tts=...&sync=... | Trigger Text to Speech (can be sync or async) |
 | SARAH.shutUp()   | notts=...        | Stop speaking    |
-| SARAH.play()	   | play=            | File.mp3 to play |
-| SARAH.pause()	   | pause=           | File.mp3 to stop |
+| SARAH.play()	   | play=...         | File.mp3 to play |
+| SARAH.pause()	   | pause=...        | File.mp3 to stop |
 | SARAH.face()	   |                  | start/stop/train face recognition |
 | SARAH.gesture()  |                  | start/stop gesture recognition |
 | SARAH.keyText()  | keyText=...      | Text to type |
@@ -26,9 +26,8 @@ The client start 2 HTTP server on port 8888
 |                  | keyDown=...      | Key to press |
 |                  | keyPress=...     | Key to press |
 |                  | keyMod=...       | Key modifier |
-| SARAH.runApp()   |                  | Application path to run and parameters |
-| SARAH.activate() |                  | Application to put foreground |
-| SARAH.remote()   |                  | Run client remote commande (play, pause, …) |
+| SARAH.runApp()   | run=...&runp=... | Application path to run and parameters |
+| SARAH.activate() | activate=...     | Application to put foreground |
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
 |                  | listen=...       | Start / Stop listening |
 
