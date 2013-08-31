@@ -66,6 +66,14 @@ This will send the given request:
 
     http://127.0.0.1:8080/sarah/phantom/meteo?date=1
 
+And logs the given Semantics:
+
+    <SML text="Sarah quelle est la météo aujourd'hui" utteranceConfidence="0.855" confidence="0.855">
+      <action confidence="0.998" uri="http://127.0.0.1:8080/sarah/phantom/meteo">
+        <date confidence="0.998">1</date>
+      </action>
+    </SML>
+
 ### Attributes
 
 SARAH improve Microsoft Grammar with custom attributes
