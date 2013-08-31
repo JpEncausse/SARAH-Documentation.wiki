@@ -25,7 +25,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 ## Server API (NodeJS)
 
 * Plugin Architecture
-* SARAH Singleton
+* [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
 * Rule Engine
 * Technical Plugin
 
