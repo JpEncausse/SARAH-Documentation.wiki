@@ -128,6 +128,11 @@ For example XBMC plugin provides 2 grammar.
     * out.action._attributes.context = "default"
 * HTTP Server can also receive an HTTP request to do the same
 
+
+## Wildcard (Google)
+
+
+
 # Speech Engine
 
 ## RTP Server
