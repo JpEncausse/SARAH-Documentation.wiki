@@ -55,6 +55,8 @@ Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request
 * **Module**: HTTP
 
 Check all gestures described in plugins/*.gesture then fire HTTP Request. The recognition is skipped if the skeleton is messed up.
+   * Keep track of skeleton height
+   * Keep track of head location
 
 **custom.ini**
 
