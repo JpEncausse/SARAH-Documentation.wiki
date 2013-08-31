@@ -26,7 +26,7 @@ Installed plugins are visible in home page portal.
 2. Documentation
 3. File Editor
 
-Some plugins provides custom portlet. Click upper right corner  to flip sides
+Some plugins provides custom portlet. Click upper right corner  to flip sides.
 
 ## Documentation
 
