@@ -20,22 +20,34 @@ Trigger a StandBy mode after a given amount of time.
 
 ## Color Management
 
-* Use: Color Frame
-* Module: HUE
+* **Use**: Color Frame
+* **Module**: HUE
 
 Compute most prominent color of a color frame. Send the color to server every N milliseconds. Can be use to trigger HUE Plugin.
 
-### Configuration
+**custom.ini**
+
+    ; detect most prominent (default is 0ms)
+    color=45
+    
+    ; time in millisec between 2 prominent color
+    colorTH=0
 
 ## QRCode Recognition
 
-* Use: Color Frame
-* Module: HTTP
-* Library: [ZXing.Net](https://zxingnet.codeplex.com/)
+* **Use**: Color Frame
+* **Module**: HTTP
+* **Library**: [ZXing.Net](https://zxingnet.codeplex.com/)
 
 Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request or vocalize text.
 
-### Configuration
+**custom.ini**
+
+    ; recognize qrcode (default is 200ms)
+    qrcode=200
+    
+    ; time in millisec before next QRCode (default is 2000ms)
+    qrcodeTH=2000
 
 ## Gesture Recognition
 
