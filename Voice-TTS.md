@@ -10,6 +10,9 @@ To install other voices:
 
 For JARVIS voices buy/find _Sebastien_ from Nuance.
 
+**Disclaimer**: [Nuance](http://www.nuance.fr/) is a Software editor that sells voices. I contact them to add OEM mâle and female voices in SARAH. I don't know the price, and hope they could do good price for free, innovative projects.
+
+
 ## Troubleshouting
 
 ### Compatibility
