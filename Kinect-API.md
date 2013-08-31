@@ -51,12 +51,24 @@ Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request
 
 ## Gesture Recognition
 
-* Use: Skeleton Frame
-* Module: HTTP
+* **Use**: Skeleton Frame
+* **Module**: HTTP
 
 Check all gestures described in plugins/*.gesture then fire HTTP Request. The recognition is skipped if the skeleton is messed up.
 
-### Configuration
+**custom.ini**
+
+    ; recognize gesture (default is 45ms)
+    gesture=45
+
+    ; time in millisec before next gestures (default is 1000ms)
+    gestureTH=1000
+
+    ; distance between head and foot must be more than this size in cm to avoid bug (defaut 80cm)
+    gestureFix=80
+
+    ; Use seated gesture
+    seated=false
 
 ## Facial Recognition
 
