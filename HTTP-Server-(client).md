@@ -11,3 +11,5 @@ The client start 2 HTTP server on port 8888
     ; Local HTTP server port
     loopback=8888
 
+## Commands
+
