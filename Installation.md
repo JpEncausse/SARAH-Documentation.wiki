@@ -14,6 +14,15 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, require the USB cable, limited to development.
 
+### Microphone
+
+For better speech recognition try these tweak:
+
+* Choose a [good Microphone](http://encausse.wordpress.com/2013/05/19/thevoice/)
+* Play Windows trainning once (no more)
+* Increase device level to 80 (not too much)
+
+
 ### Log2Console
 
 * Run as Administrator
