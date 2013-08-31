@@ -83,6 +83,7 @@ And logs the given Semantics:
 * Grammar must follow XML encoding: _&_ is _&amp;_
 * Actions must follow HTTP encoding
 
+Example of encoding both values:
     <tag>out.action.param1=encodeURIComponent("Sam &amp; Max")</tag>
 
 
