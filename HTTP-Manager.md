@@ -1,5 +1,26 @@
 The C# client start an HTTP Server to handle remote commands. This server should only be called by NodeJS.
 
+## HTTP Client
+
+All HTTP Request are processed by HTTP Manager.
+
+* The manager ignore concurent call
+* Response text is vocalized
+* 
+
+### Clean URL 
+
+Request URL http://127.0.0.1:8080 is replaced by custom.ini property. All plugin MUST use this address to be correctly overrided.
+
+### Configuration
+
+    ; NodeJS server address
+    server=127.0.0.1
+    
+    ; NodeJS server port
+    port=8080
+
+
 ## HTTP Server
 
 ### Configuration
