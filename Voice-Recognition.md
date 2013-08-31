@@ -92,6 +92,10 @@ Example of encoding both values:
 
 **SARAH improve Microsoft Grammar with custom attributes**. Like **uri** these attributes trigger instant behavior:
 
+    <tag>out.action._attributes.tts="Bonjour le monde";</tag>
+
+### List
+
 | Name          |  Values         | Description   |
 | ------------- | --------------- | --------------|
 | uri	        | URI (http://)   | Define HTTP Request URI |
