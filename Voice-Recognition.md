@@ -51,6 +51,11 @@ The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.asp
     ; Speech engine language
     language=fr-FR
 
+    [directory]
+    ; Path to XML Grammar directories
+    directory1=macros 
+    directory2=plugins
+
 ## HTTP Request
 
 **SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
@@ -223,5 +228,4 @@ The File Watcher will monitor the /audio folder. Append files will be recognize.
 
     ; Path to audio folder to watch
     audio=audio
-
 
