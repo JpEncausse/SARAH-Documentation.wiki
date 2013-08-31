@@ -1,4 +1,3 @@
-# Application Store
 
 Official plugins are available from Application Store
 
