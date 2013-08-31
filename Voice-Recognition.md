@@ -142,7 +142,7 @@ Microsoft Grammar are very efficient but use closed statement. In real life, som
 
 > SARAH recherche * sur Wikipedia
 
-The Microsoft <ruleref special="GARBAGE" /> tag is used to bypass unknown audio between 2 known word. Then the attribute dictation will send this audio to Google "Speech to text".
+The Microsoft &lt;ruleref special="GARBAGE" /&gt; tag is used to bypass unknown audio between 2 known word. Then the attribute dictation will send this audio to Google "Speech to text".
 
     <tag>out.action=new Object(); </tag>
     
