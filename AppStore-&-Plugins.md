@@ -28,4 +28,14 @@ Some plugins provides custom portlet. Click upper right corner  to flip sides
 
 ## Troubleshooting
 
-IE browser: some bugs appear with java portlet. Try another browser.
+### Plugin don't install (v2.8+)
+   
+It's a known bug related to GitHub.
+
+* Try again
+* Manual install plugin downloaded in /temp/   
+
+### WebSite is broken
+
+* There is know bug with Internet Explorer. Use real browser like Chrome !
+* Some touch device like LeapMotion can conflict with Portal Drag and Drop
