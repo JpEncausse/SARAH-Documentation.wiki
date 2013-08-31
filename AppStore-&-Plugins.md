@@ -1,4 +1,4 @@
-Official plugins are available from Application Store
+Official plugins are available from Application Store. [Here is the list](http://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/plugins/index.html).
 
 ## Installation
 
