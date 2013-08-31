@@ -2,14 +2,14 @@ WSRSpeechManager instanciate multiple WSRSpeechEngine to wrap a Microsoft Speech
 
 See also: [S.A.R.A.H: Une grammaire enrichie](http://encausse.wordpress.com/2012/10/04/s-a-r-a-h-un-grammaire-enrichie/)
 
-## In a Nutshell
+# In a Nutshell
 
 The SpeechEngine **load XML grammar files to match sentences according to a given confidence level**. For each match **an HTTP Request is sent to server**.
 
 * SARAH understand only 1 language at a time.
 * Audio input is provided by device, files, network, ...
 
-## Grammar
+# Grammar
 
 The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible Markup Language (XML) elements and attributes, as specified in the [World Wide Web Consortium (W3C) Speech Recognition Grammar Specification (SRGS) Version 1.0](http://www.w3.org/TR/speech-grammar/). These XML elements and attributes represent the rule structures that define the words or phrases (commands) recognized by speech recognition engines.
 
@@ -32,7 +32,7 @@ The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible 
 
 The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.aspx) describe Microsoft implementation. Here is a [Solitaire card game example](http://msdn.microsoft.com/en-us/library/hh378351.aspx).
 
-### HTTP Request
+## HTTP Request
 
 **SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
 
@@ -76,12 +76,14 @@ And logs the given Semantics:
       </action>
     </SML>
 
-### Attributes
+## Attributes
 
 **SARAH improve Microsoft Grammar with custom attributes**
 
 
-### Contexte (Lazy)
+## Contexte (Lazy)
+
+# Speech Engine
 
 ## RTP Server
 
