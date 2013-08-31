@@ -8,6 +8,8 @@ The SpeechEngine **load XML grammar files to match sentences according to a give
 
 * SARAH understand only 1 language at a time.
 * Audio input is provided by device, files, network, ...
+* Grammar can trigger instant action
+* Grammar can be executed in a given context
 
 # Grammar
 
