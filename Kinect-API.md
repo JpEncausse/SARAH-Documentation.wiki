@@ -1,3 +1,5 @@
+WSRKinectSensor store color, depth and skeleton frame to be processed by dedicated Tasks
+
 ## Motion Detection (Depth)
 
 * **Use:** Depth Frame
@@ -105,10 +107,3 @@ Save an image of a new trained face. The image name contains user id. A user can
     ; timeout in millisec for a given face (5*60*1000)
     faceTH=300000
 
-# Experimental
-
-## WebSocket Server
-
-wrap and dispath all frames to asynchronous tasks triggered every N milliseconds. The WebSocket server is only streaming the main sensor.
-
-## WSRCamera
