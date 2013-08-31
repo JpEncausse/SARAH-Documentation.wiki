@@ -2,12 +2,14 @@ Official plugins are available from Application Store
 
 ## Installation
 
+### AppStore
+
 * Open web interface ([http://127.0.0.1:8080](http://127.0.0.1:8080))
 * Go to 'Store' (top menu)
 * Install the required plugins
 * Restart NodeJS
 
-### Manual Install
+### Manual
 
 Unzip archive following the given structure:
 * plugins/demo/demo.js
