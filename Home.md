@@ -20,6 +20,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 
 * Requirement
 * [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture)
+* WSRCamera
 * FAQ
 
 ## Server API (NodeJS)
