@@ -84,6 +84,7 @@ And logs the given Semantics:
 * Actions must follow HTTP encoding
 
 Example of encoding both values:
+
     <tag>out.action.param1=encodeURIComponent("Sam &amp; Max")</tag>
 
 
