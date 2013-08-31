@@ -1,4 +1,3 @@
-
 Official plugins are available from Application Store
 
 ## Installation
@@ -13,6 +12,8 @@ Official plugins are available from Application Store
 ## Configuration
 
 Installed plugins are visible in home page portal. 
+
+![Portlet](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/charte/portlet.jpg)
 
 * Configure it (Tool picture)
 * Read documentation (earth picture)
