@@ -6,10 +6,16 @@ See also: [S.A.R.A.H: Une grammaire enrichie](http://encausse.wordpress.com/2012
 
 The SpeechEngine **load XML grammar files to match sentences according to a given confidence level**. For each match **an HTTP Request is sent to server**.
 
-* SARAH understand only 1 language at a time.
 * Audio input is provided by device, files, network, ...
 * Grammar can trigger instant action
 * Grammar can be executed in a given context
+* Grammar can be rewrited / reloaded
+
+## Limitations
+
+* Each engine works with only 1 language.
+* Audio framework is automatically reloaded every hour.
+
 
 # Grammar
 
