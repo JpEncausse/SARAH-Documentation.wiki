@@ -24,6 +24,8 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
 
 ## Troubleshooting
 
+**Rule n°1: Don't assume it ! Prove it**
+
 ### Check Install
 
 * Try on clean install 
