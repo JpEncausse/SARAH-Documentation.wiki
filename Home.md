@@ -41,9 +41,9 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
     * Gesture Recognition
     * Facial Recognition
     * WebSocket Server
-* [HTTP Manager](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server-(client)
-    * [HTTP Client](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server-(client)
-    * [HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server-(client)
+* [HTTP Manager](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager)
+    * [HTTP Client](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager)
+    * [HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager)
 
 
 ## 3rd Party
