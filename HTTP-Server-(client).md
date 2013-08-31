@@ -26,4 +26,4 @@ The client start 2 HTTP server on port 8888
 | SARAH.activate() | | Application to put foreground |
 | SARAH.remote()   | | Run client remote commande (play, pause, …) |
 
-
+See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
