@@ -13,6 +13,10 @@ The client start 2 HTTP server on port 8888
 
 ## Commands
 
+This is a list of all available HTTP Parameters. Some convenient NodeJS function perform the request. Otherwise use SARAH.remote().
+
+See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
+
 | NodeJS           | Request          | Description    |
 | ---------------- | ---------------- | -------------- |
 | SARAH.speak()	   | tts=...&sync=... | Trigger Text to Speech (can be sync or async) |
@@ -32,7 +36,3 @@ The client start 2 HTTP server on port 8888
 | SARAH.face()	   | face=...         | start/stop/train face recognition |
 | SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
 |                  | picture=...      | Take a picture, store it and return in response |
-
-
-
-See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
