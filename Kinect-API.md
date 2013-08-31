@@ -54,7 +54,7 @@ Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request
 ## Gesture Recognition
 
 * **Use**: Skeleton Frame
-* **Module**: HTTP
+* **Module**: Gesture
 
 Check all gestures described in plugins/*.gesture then fire HTTP Request. The recognition is skipped if the skeleton is messed up.
    * Keep track of skeleton height
@@ -76,8 +76,8 @@ Check all gestures described in plugins/*.gesture then fire HTTP Request. The re
 
 ## Facial Recognition
 
-* Use: Skeleton Frame
-* Module: HTTP
+* Use: Color Frame
+* Module: Face
 * Library: [Emgu CV](http://www.emgu.com/wiki/index.php/Main_Page)
 
 This feature relies on 3 independant tasks.
