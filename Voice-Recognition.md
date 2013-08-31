@@ -4,7 +4,7 @@ WSRSpeechManager instanciate multiple WSRSpeechEngine to wrap a Microsoft Speech
 
 The SpeechEngine **load XML grammar files to match sentences according to a given confidence level**. For each match **an HTTP Request is sent to server**.
 
-* SARAH understand only 1 lanaguage at a time.
+* SARAH understand only 1 language at a time.
 * Audio input is provided by device, files, network, ...
 
 ## Grammar
