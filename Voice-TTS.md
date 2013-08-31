@@ -26,6 +26,8 @@ For JARVIS voices buy/find _Sebastien_ from Nuance.
 * The first TTS list all availables voices in logs.
 * To trigger a first TTS call http://127.0.0.1:8888/?tts=hello
 
+**custom.ini**
+
     ; The dedicated voice to use (Call http://127.0.0.1:8888/?tts=test) to list voices
     ; voice=You Voice Here
 
