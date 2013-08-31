@@ -90,7 +90,13 @@ Example of encoding both values:
 
 ## Attributes
 
-**SARAH improve Microsoft Grammar with custom attributes**
+**SARAH improve Microsoft Grammar with custom attributes**. Like **uri** these attributes trigger instant behavior:
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 
 ## Contexte (Lazy)
