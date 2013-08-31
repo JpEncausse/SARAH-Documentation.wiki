@@ -1,14 +1,26 @@
-Here is [an article](http://encausse.wordpress.com/2013/05/19/thevoice/) testing Microhpone, Kinect and VoiceTracker II with SARAH.
+In order to have good results you need a good microphone. Here is [an article](http://encausse.wordpress.com/2013/05/19/thevoice/) testing Microhpone, Kinect and VoiceTracker II with SARAH.
 
 ## Improve Recognition
 
-* Use a kinect
-* Run wizard once
-    * Delete your profile and try again
-* Set microphone level to 75
-    * Some 3rd party apps can change it
+keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
 
-And do not let Windows voice recognition running (the little toolbar)
+### Kinect
+
+* Put Kinect in direct line with users. 
+* Put sound or music source behind Kinect.
+* User must speak 20db above sound. 
+
+### Microphone
+
+* Choose a [good Microphone](http://encausse.wordpress.com/2013/05/19/thevoice/)
+* Play Windows trainning once (no more)
+* Increase device level to 80 (not too much)
+
+### SARAH
+
+* Lower confidence in custom.ini
+    * The first word "SARAH" should be strong to remove false positive
+    * The overall sentence can be lower
 
 ## Debug Recognition
 
