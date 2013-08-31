@@ -19,6 +19,27 @@ The SpeechEngine **load XML grammar files to match sentences according to a give
 * Each engine works with only 1 language.
 * Audio framework is automatically reloaded every hour.
 
+# Configuration
+
+    ; Hot replace SARAH name
+    name=SARAH
+
+    ; Speech engine language
+    language=fr-FR
+
+    ; Speech 1st word confidence (aka SARAH)
+    trigger=0.8
+    
+    ; Speech overall confidence
+    confidence=0.70
+
+    ; Restart engine every X millisecond (1000 x 60 x 60 = 3600000 = 1 hour)
+    restart=3600000
+
+    [directory]
+    ; Path to XML Grammar directories
+    directory1=macros 
+    directory2=plugins
 
 # Grammar
 
@@ -181,27 +202,7 @@ The server script must parse the given string to guess words between "recherche"
       ...
     }
 
-# Configuration: custom.ini
 
-    ; Hot replace SARAH name
-    name=SARAH
-
-    ; Speech engine language
-    language=fr-FR
-
-    ; Speech 1st word confidence (aka SARAH)
-    trigger=0.8
-    
-    ; Speech overall confidence
-    confidence=0.70
-
-    ; Restart engine every X millisecond (1000 x 60 x 60 = 3600000 = 1 hour)
-    restart=3600000
-
-    [directory]
-    ; Path to XML Grammar directories
-    directory1=macros 
-    directory2=plugins
 
 
 # Speech Engine
