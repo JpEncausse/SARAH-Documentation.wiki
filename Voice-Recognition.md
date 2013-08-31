@@ -34,7 +34,7 @@ The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.asp
 
 ### HTTP Request
 
-SARAH improve Microsoft Grammar with HTTP Parameters. When an XML element is matching the linked <tag> is executed.
+**SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
 
     <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleMeteo" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
       <rule id="ruleMeteo" scope="public">
@@ -78,7 +78,7 @@ And logs the given Semantics:
 
 ### Attributes
 
-SARAH improve Microsoft Grammar with custom attributes
+**SARAH improve Microsoft Grammar with custom attributes**
 
 
 ### Contexte (Lazy)
