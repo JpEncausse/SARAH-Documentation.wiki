@@ -43,6 +43,23 @@ The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible 
 
 The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.aspx) describe Microsoft implementation. Here is a [Solitaire card game example](http://msdn.microsoft.com/en-us/library/hh378351.aspx).
 
+### Configuration
+
+    ; Hot replace SARAH name
+    name=SARAH
+
+    ; Speech engine language
+    language=fr-FR
+
+    ; Speech 1st word confidence (aka SARAH)
+    trigger=0.8
+    
+    ; Speech overall confidence
+    confidence=0.70
+
+    ; Restart engine every X millisecond (1000 x 60 x 60 = 3600000 = 1 hour)
+    restart=3600000
+
 ## HTTP Request
 
 **SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
