@@ -91,9 +91,16 @@ The recognition task keep track of seen faces. An HTTP request is sent for each 
 
 ### Trainning
 
-
-
 ### Configuration
+
+    ; detect faces position (default is 45ms)
+    facedetec=45
+
+    ; recognize faces (default is 200ms)
+    facereco=200
+
+    ; timeout in millisec for a given face (5*60*1000)
+    faceTH=300000
 
 # Experimental
 
