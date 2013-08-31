@@ -42,6 +42,10 @@ It's a known bug related to GitHub.
 * Try again
 * Manual install plugin downloaded in /temp/   
 
+### NodeJS is broken
+
+If logs contains module not found that means the demo.js is not available. This is often caused by a wrong install or a broken demo.prop
+
 ### WebSite is broken
 
 * There is know bug with Internet Explorer. Use real browser like Chrome !
