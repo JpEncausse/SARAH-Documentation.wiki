@@ -156,7 +156,16 @@ For example XBMC plugin provides 2 grammar.
     * out.action._attributes.context = "default"
 * HTTP Server can also receive an HTTP request to do the same
 
+### Configuration
 
+    ; Reset grammar to default after given timeout (millis)
+    ctxTimeout=60000
+
+    [context]         
+    ; XML Grammar files to load (instead of all)
+
+The custom.ini also contains a section to list grammar to load at startup
+    
 ## Wildcard (Google)
 
 Microsoft Grammar are very efficient but use closed statement. In real life, some grammar need wildcard. See also [Google vs Microsoft](http://encausse.wordpress.com/2013/05/23/sarah-google-vs-microsoft/)
@@ -199,8 +208,20 @@ The RTP Server listen and recognize  incoming audio throught the network. Here i
 
 It should works from Raspberry Pi using the right commande line.
 
+### Configuration
+
+    ; Local RTP Client 7887
+    rtpport=7887
+
 ## File Watcher
 
 The File Watcher will monitor the /audio folder. Append files will be recognize.
 * HTTP Engine can also store incomming upload in this folder
 * Mail plugin can also download attachement to this folder
+
+### Configuration
+
+    ; Path to audio folder to watch
+    audio=audio
+
+
