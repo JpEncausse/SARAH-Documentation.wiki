@@ -131,10 +131,24 @@ For example XBMC plugin provides 2 grammar.
 
 ## Wildcard (Google)
 
-Microsoft Grammar are very efficient but use closed statement. In real life, some grammar need wildcard.
+Microsoft Grammar are very efficient but use closed statement. In real life, some grammar need wildcard. 
 
 > SARAH recherche * sur Wikipedia
 
+The Microsoft <ruleref special="GARBAGE" /> tag is used to bypass unknown audio between 2 known word. Then the attribute dictation will send this audio to Google "Speech to text".
+
+    <tag>out.action=new Object(); </tag>
+    
+    <item>Sarah recherche</item>
+    <ruleref special="GARBAGE" />
+    <item>wikipedia</item>
+    
+    <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/dictionary";</tag>
+    <tag>out.action._attributes.dictation="true";</tag>
+
+.
+
+See also [Google vs Microsoft](http://encausse.wordpress.com/2013/05/23/sarah-google-vs-microsoft/)
 
 # Speech Engine
 
