@@ -14,7 +14,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * [Microphone](https://github.com/JpEncausse/SARAH-Documentation/wiki/Microphone)
 * [Voice TTS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-TTS)
 * [AppStore & Plugins] (https://github.com/JpEncausse/SARAH-Documentation/wiki/AppStore & Plugins)
-* [Client - Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server)
+* [Client vs Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server)
 
 ## Technical details
 
