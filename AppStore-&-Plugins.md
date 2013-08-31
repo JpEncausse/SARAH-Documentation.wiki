@@ -15,13 +15,11 @@ Installed plugins are visible in home page portal.
 
 ![Portlet](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/charte/portlet.jpg)
 
-+ Configure it (Tool picture)
-+ Read documentation (earth picture)
-+ Edit files (pen picture)
+1. Configuration
+2. Documentation
+3. File Editor
 
-* Some plugins provides two sided portlet.
-    * Click on to flip the portlet
-* Some plugins provides 2 or 3 portlet for Module, CRON and Phantoms.
+Some plugins provides custom portlet. Click upper right corner  to flip sides
 
 ## Documentation
 
