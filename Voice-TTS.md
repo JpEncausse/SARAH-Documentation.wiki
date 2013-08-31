@@ -12,14 +12,16 @@ For JARVIS voices buy/find _Sebastien_ from Nuance.
 
 ## Troubleshouting
 
-### Override voices
-
-In _custom.ini_ the default voices can be overrided. On the first TTS all aivailables voices are listed in logs.
-
 ### Compatibility
 
 * KobaSpeech crash SARAH
 * Loquendo is very expensive and very complicated to install
+
+### Override voices
+
+* Default voice can be overrided in _custom.ini_. 
+* The first TTS list all availables voices in logs.
+* To trigger a first TTS call http://127.0.0.1:8888/?tts=hello
 
 ### Distortion
 
