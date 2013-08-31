@@ -41,12 +41,12 @@ For better speech recognition try these tweak:
 * Try on clean install 
 * Without plugins
 
-### Check logs
+### Check Logs
 
 * Client: _bin/{date}.log_
 * Server: _script/wsrnode.log_
 
-### Check language
+### Check Language
 
 * SARAH is setup for CultureInfo fr-FR and require 
     * a French Operating System 
@@ -55,15 +55,19 @@ For better speech recognition try these tweak:
     * Update custom.ini
     * Update XML Grammar
 
+### Check Windows
+
+* Check available record device
+* The native windows speech recognition toolbar must not be started
+
 ### Check Kinect SDK
 
 The Kinect SDK install demo and sample in start menu and program file. Try these demo to validate Kinect works. If not:
 
 * Check Windows Driver
-* Check available record device
 * Check the green dot AND the power cable
 
-### Check process
+### Check Process
 
 Press CTRL+SHIFT+ESC to see running process to kill.
 
@@ -85,6 +89,5 @@ Go to [Google+ commmunity ](https://plus.google.com/u/0/communities/105964514508
 * The Operating System: Windows 7 or Windows 8
 * The version: 32bit or 64bit, French, ...
 * The device: Kinect or Not ?
-
 
 
