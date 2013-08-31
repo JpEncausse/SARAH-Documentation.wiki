@@ -32,8 +32,8 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 ## Client API (C#)
 
 * [Voice Recognition](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition)
-    * RTP Server
-    * FileSystem Watcher
+    * [RTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition#rtp-server)
+    * [File Watcher](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition#file-watcher)
 * [Kinect](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API)
     * Motion Detection (Depth)
     * Color Management
