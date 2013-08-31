@@ -1,5 +1,16 @@
-
 The C# client use a Speaker Manager to perform Text to Speech and play music on all available device. The default device always use id 0.
+
+**custom.ini**
+
+    ; The dedicated voice to use (Call http://127.0.0.1:8888/?tts=test) to list voices
+    ; voice=Voice Text to Speech
+
+    ; Speaker output (index separeted by , or "all")
+    speaker=0
+    
+    ; EchoCancellationSpeaker (default is 0)
+    echo=0
+
 
 ## Text to Speech
 
@@ -14,14 +25,3 @@ WSRSpeaker can play asynchronously:
 * File or Stream
 
 Current playing item is stored and can be stopped at any time.
-
-### custom.ini
-
-    ; The dedicated voice to use (Call http://127.0.0.1:8888/?tts=test) to list voices
-    ; voice=Voice Text to Speech
-
-    ; Speaker output (index separeted by , or "all")
-    speaker=0
-    
-    ; EchoCancellationSpeaker (default is 0)
-    echo=0
