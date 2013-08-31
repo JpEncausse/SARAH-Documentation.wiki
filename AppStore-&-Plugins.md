@@ -9,6 +9,11 @@ Official plugins are available from Application Store
 
 ### Manual Install
 
+Unzip archive following the given structure:
+* plugins/demo/demo.js
+* plugins/demo/demo.prop
+* plugins/demo/demo.xml
+
 ## Configuration
 
 Installed plugins are visible in home page portal. 
