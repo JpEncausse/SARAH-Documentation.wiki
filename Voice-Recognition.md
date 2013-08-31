@@ -43,18 +43,6 @@ The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible 
 
 The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.aspx) describe Microsoft implementation. Here is a [Solitaire card game example](http://msdn.microsoft.com/en-us/library/hh378351.aspx).
 
-### Configuration
-
-    ; Hot replace SARAH name
-    name=SARAH
-
-    ; Speech engine language
-    language=fr-FR
-
-    [directory]
-    ; Path to XML Grammar directories
-    directory1=macros 
-    directory2=plugins
 
 ## HTTP Request
 
@@ -100,16 +88,6 @@ And logs the given Semantics:
       </action>
     </SML>
 
-### Configuration
-
-    ; Speech 1st word confidence (aka SARAH)
-    trigger=0.8
-    
-    ; Speech overall confidence
-    confidence=0.70
-
-    ; Restart engine every X millisecond (1000 x 60 x 60 = 3600000 = 1 hour)
-    restart=3600000
 
 ### Troubleshooting
 
@@ -161,7 +139,7 @@ For example XBMC plugin provides 2 grammar.
     * out.action._attributes.context = "default"
 * HTTP Server can also receive an HTTP request to do the same
 
-### Configuration
+### custom.ini
 
     ; Reset grammar to default after given timeout (millis)
     ctxTimeout=60000
@@ -203,6 +181,29 @@ The server script must parse the given string to guess words between "recherche"
       ...
     }
 
+# Configuration: custom.ini
+
+    ; Hot replace SARAH name
+    name=SARAH
+
+    ; Speech engine language
+    language=fr-FR
+
+    ; Speech 1st word confidence (aka SARAH)
+    trigger=0.8
+    
+    ; Speech overall confidence
+    confidence=0.70
+
+    ; Restart engine every X millisecond (1000 x 60 x 60 = 3600000 = 1 hour)
+    restart=3600000
+
+    [directory]
+    ; Path to XML Grammar directories
+    directory1=macros 
+    directory2=plugins
+
+
 # Speech Engine
 
 ## RTP Server
@@ -213,7 +214,7 @@ The RTP Server listen and recognize  incoming audio throught the network. Here i
 
 It should works from Raspberry Pi using the right commande line.
 
-### Configuration
+### custom.ini
 
     ; Local RTP Client 7887
     rtpport=7887
@@ -224,8 +225,7 @@ The File Watcher will monitor the /audio folder. Append files will be recognize.
 * HTTP Engine can also store incomming upload in this folder
 * Mail plugin can also download attachement to this folder
 
-### Configuration
+### custom.ini
 
     ; Path to audio folder to watch
     audio=audio
-
