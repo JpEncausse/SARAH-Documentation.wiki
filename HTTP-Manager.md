@@ -7,6 +7,8 @@ All HTTP Request are processed by HTTP Manager.
 * The manager ignore concurent call
 * Response text is vocalized
 
+Plugins MUST call callback({}) to avoid request hang until timout
+
 ### Clean URL 
 
 Request URL http://127.0.0.1:8080 is replaced by custom.ini property. All plugin MUST use this address to be correctly overrided.
