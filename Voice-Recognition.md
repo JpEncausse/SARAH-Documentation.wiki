@@ -1,5 +1,7 @@
 WSRSpeechManager instanciate multiple WSRSpeechEngine to wrap a Microsoft SpeechRecognitionEngine. It relies on 2 library _System.Speech.*_ and _Microsoft.Speech.*_ for Kinect.
 
+See also: [S.A.R.A.H: Une grammaire enrichie](http://encausse.wordpress.com/2012/10/04/s-a-r-a-h-un-grammaire-enrichie/)
+
 ## In a Nutshell
 
 The SpeechEngine **load XML grammar files to match sentences according to a given confidence level**. For each match **an HTTP Request is sent to server**.
