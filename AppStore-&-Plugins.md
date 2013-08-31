@@ -9,6 +9,8 @@ Official plugins are available from Application Store
 * Install the required plugins
 * Restart NodeJS
 
+### Manual Install
+
 ## Configuration
 
 Installed plugins are visible in home page portal. 
