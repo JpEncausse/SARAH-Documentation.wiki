@@ -44,13 +44,14 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * HTTP Server
 
 
-### Experimental
 
-* WebSocket Server
-* RTP Server
+## 3rd Party
+
+### Tools
+
 * NFC
 
-## 3rd Party Communities
+### Communities
 
 * [YURI](http://blog.idleman.fr/?p=1788) (embeded SARAH v1.x)
 
