@@ -32,7 +32,14 @@ keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
 
 ## Debug Recognition
 
-* Create a folder /dump
-* Enable debug in custom.ini
+Create a folder /dump. All matching recognition will be dumped in /dump with audio and confidence.
 
-All matching recognition will be dumped in /dump with audio and confidence.
+    ; Print trace logs. Output speech wav in /dump (must exists)    
+    debug=false
+
+    ; Log file path (default "${basedir}/${shortdate}.log")
+    ; logfile=${basedir}/${shortdate}.log
+
+    ; Log2Console port
+    udpport=9999
+
