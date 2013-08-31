@@ -22,7 +22,7 @@ keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
     * The first word "SARAH" should be strong to remove false positive
     * The overall sentence can be lower
 
-**Configuration**
+**custom.ini**
 
     ; Speech 1st word confidence (aka SARAH)
     trigger=0.8
