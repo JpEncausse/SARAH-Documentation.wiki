@@ -112,7 +112,13 @@ Example of encoding both values:
 
 ## Contexte (Lazy)
 
-In real world, some grammar do not need to be loaded and require a given context.
+In real world, some grammar do not need to be loaded and require a given context. 
+
+For example XBMC plugin provides 2 grammar. 
+* The first one will start/stop XBMC and activate the second grammar. 
+* The second grammar handle all XBMC commands
+
+### Activation
 
 * Rules starting with "lazy" are not loaded
     * In rule name (in the XML)
