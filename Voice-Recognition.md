@@ -3,6 +3,7 @@ WSRSpeechManager instanciate multiple WSRSpeechEngine to wrap a Microsoft Speech
 See also: 
 * [S.A.R.A.H: Une grammaire enrichie](http://encausse.wordpress.com/2012/10/04/s-a-r-a-h-un-grammaire-enrichie/).
 * [S.A.R.A.H: Demo 1 : Grammaire XML](http://encausse.wordpress.com/2013/05/02/sarah-mon-premier-module/)
+* [S.A.R.A.H: Demo 5 : Requête HTTP](http://encausse.wordpress.com/2013/05/02/sarah-mon-premier-module/)
 
 # In a Nutshell
 
