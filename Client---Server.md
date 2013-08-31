@@ -4,6 +4,7 @@ SARAH is a standalone windows zip with both Client and Server. Installation can 
 * A NodeJS Server (on Windows, Linux, Mac, RaspberryPi)
 * Multiple C# Clients (on Windows)
 
+See also [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture)
 
 # Files
 
