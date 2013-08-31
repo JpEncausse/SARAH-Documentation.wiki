@@ -32,6 +32,5 @@ Current playing item is stored and can be stopped at any time.
 SpeechEngine can substract an audio source from speech recogntion. 
 * Reduce false positive
 * Lower TV, Radio, and other sound played by computer
-This parameter define the speaker index to use.
 
-
+This parameter define the speaker index to use. So it's possible to redirect a line in to a dedicated speaker index to remove external audio source.
