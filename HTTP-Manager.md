@@ -6,7 +6,6 @@ All HTTP Request are processed by HTTP Manager.
 
 * The manager ignore concurent call
 * Response text is vocalized
-* 
 
 ### Clean URL 
 
