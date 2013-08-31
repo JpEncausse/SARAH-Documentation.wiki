@@ -94,7 +94,7 @@ Example of encoding both values:
 
 | Name          |  Values         | Description   |
 | ------------- | --------------- | --------------|
-| uri	        | URI http://     | Define HTTP Request URI |
+| uri	        | URI (http://)   | Define HTTP Request URI |
 | tts	        | String          | Trigger Instant TTS |
 | notts	        | boolean         | Stop Text To Speech |
 | dictation	| boolean or lang | Send audio to Google. |
@@ -102,8 +102,8 @@ Example of encoding both values:
 | picture	| boolean         | Upload une photo prise par le kinect |
 | threashold	| float           | Override default confidence |
 | context	| list            | Activate grammar list comma separated |
-| listen	| boolean         | Active/Désactive l’écoute |
-| restart	| boolean         | Recharge toute la mécanique |
+| listen	| boolean         | Stop/Start listening |
+| restart	| boolean         | Restart speech engine |
 
 
 ## Contexte (Lazy)
