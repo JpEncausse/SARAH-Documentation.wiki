@@ -15,9 +15,9 @@ Installed plugins are visible in home page portal.
 
 ![Portlet](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/charte/portlet.jpg)
 
-* Configure it (Tool picture)
-* Read documentation (earth picture)
-* Edit files (pen picture)
++ Configure it (Tool picture)
++ Read documentation (earth picture)
++ Edit files (pen picture)
 
 * Some plugins provides two sided portlet.
     * Click on to flip the portlet
