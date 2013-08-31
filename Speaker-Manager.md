@@ -26,3 +26,12 @@ WSRSpeaker can play asynchronously:
 * File or Stream
 
 Current playing item is stored and can be stopped at any time.
+
+## EchoCancellationSpeaker 
+
+SpeechEngine can substract an audio source from speech recogntion. 
+* Reduce false positive
+* Lower TV, Radio, and other sound played by computer
+This parameter define the speaker index to use.
+
+
