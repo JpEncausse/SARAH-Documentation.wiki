@@ -4,7 +4,7 @@ The C# client start an HTTP Server to handle remote commands. This server should
 
 The client start 2 HTTP server on port 8888
 * 1st on IP Address (http://192.168.0.x)
-* 2nd on Loopback (127.0.0.1)
+* 2nd on Loopback (http://127.0.0.1)
 
 ### custom.ini
 
@@ -26,9 +26,4 @@ The client start 2 HTTP server on port 8888
 | SARAH.activate() | | Application to put foreground |
 | SARAH.remote()   | | Run client remote commande (play, pause, …) |
 
-| NodeJS           | Description     |
-| ---------------- | --------------- |
-| SARAH.run()	 | Run script with given data |
-| SARAH.call()	 | Like run without rule dispatch |
-| SARAH.last()	 | Run latest script again (v2.8) |
-| SARAH.exists() | Check if module/phantom exists (v2.8) |
+
