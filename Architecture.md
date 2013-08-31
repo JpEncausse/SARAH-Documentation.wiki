@@ -17,7 +17,7 @@ When WSRMicro use default audio device, WSRKinect will initialize all Kinect. Se
 
 ## Kinect Frame
 
-All available Kinect are wrapped by a KinectSensor. A Kinect Sensor dispatch Color, Depth, Skeleton Frames to asynchronous Tasks.
+All available Kinect are wrapped by a KinectSensor. A Kinect Sensor dispatch Color (640x480x30fps), Depth (320x240x30fps), Skeleton Frames to asynchronous Tasks.
 
 Here is a list of Tasks:
 
