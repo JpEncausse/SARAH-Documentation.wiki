@@ -2,7 +2,7 @@ WSRSpeech can instance different kind of WSRSpeechEngine to recognize audio thro
 
 ## Grammar
 
-## Contexte (Lazy)
+### Contexte (Lazy)
 
 ## RTP Server
 
