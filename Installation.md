@@ -36,7 +36,8 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
 ### Check Logs
 
 * Client: _bin/{date}.log_
-* Server: _script/wsrnode.log_
+    * It sgould say "Using Kinect Sensor" for Kinect
+* Server: _script/wsrnode.log_ 
 
 ### Check Language
 
