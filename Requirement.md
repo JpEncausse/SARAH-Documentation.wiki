@@ -1,3 +1,10 @@
+## Speech Recognition
+
+* Microphone
+* Kinect XBox 360
+* Kinect for Windows
+* Kinect 2 ?
+
 ## Operating System
 
 * Windows 7 32/64bit
@@ -8,13 +15,6 @@
 * Debian
 * Rasperian
 
-
-## Speech Recognition
-
-* Microphone
-* Kinect XBox 360
-* Kinect for Windows
-* Kinect 2 ?
 
 ## Hardware
 
@@ -29,5 +29,4 @@
 
 * Synology
 * Raspberry Pi
-
 
