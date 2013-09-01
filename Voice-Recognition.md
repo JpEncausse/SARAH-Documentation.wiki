@@ -188,6 +188,8 @@ The Microsoft &lt;ruleref special="GARBAGE" /&gt; tag is used to bypass unknown 
     <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/dictionary";</tag>
     <tag>out.action._attributes.dictation="true";</tag>
 
+Value of dictation attribute can be true/false or the language to detect en-US. 
+
 The server script must parse the given string to guess words between "recherche" and "wikipedia"
 
     exports.action = function(data, callback, config, SARAH){
