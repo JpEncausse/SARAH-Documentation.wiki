@@ -43,6 +43,8 @@ Compute most prominent color of a color frame. Send the color to server every N 
 
 Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request or vocalize text.
 
+* Skeleton tracking prevent QRCode (user is far from camera)
+
 **custom.ini**
 
     ; recognize qrcode (default is 200ms)
