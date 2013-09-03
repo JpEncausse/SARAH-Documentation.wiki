@@ -60,3 +60,4 @@ See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wi
 | SARAH.face()	   | face=...         | start/stop face recognition |
 | SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
 |                  | picture=...      | Take a picture, store it and return in response (only main Sensor)|
+|                  | height=...       | Return user height [based on it's foream](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/skeleton.jpg) (value tts to speech) |
