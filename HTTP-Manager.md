@@ -59,4 +59,4 @@ See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wi
 |                  | context=...      | Activate context grammar |
 | SARAH.face()	   | face=...         | start/stop face recognition |
 | SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
-|                  | picture=...      | Take a picture, store it and return in response |
+|                  | picture=...      | Take a picture, store it and return in response (only main Sensor)|
