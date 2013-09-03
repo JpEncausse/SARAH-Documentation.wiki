@@ -11,6 +11,9 @@ The C# client use a Speaker Manager to perform Text to Speech and play music on 
     ; EchoCancellationSpeaker (default is 0)
     echo=0
 
+    ; Speaker volume (multiply current 200% 50% ...)
+    spVolTTS=100
+    spVolPlay=100
 
 ## Text to Speech
 
