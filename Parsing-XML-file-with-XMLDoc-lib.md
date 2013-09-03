@@ -32,8 +32,8 @@ Let’s use a very simple XML file : children.xml
 
 # Reach a file’s line
 
-> var myName = ‘marie’
-> var child = file.childWithAttribute(‘name, myName);
+    var myName = ‘marie’
+    var child = file.childWithAttribute(‘name, myName);
 
 It will return us the entire line CHILD with the attribute name = 'myName ' (thus the third line, name=marie). Note that if several lines are concerned, it will return only the first one.
 
@@ -44,8 +44,8 @@ So, you can freely manipulate the line (and know the value of an attribute for e
 
 To reach an attribute, we use the syntax: [line].attr.[attribute] (by replacing decently line and attribute. For example:
 
-> if (child.attr.sex == 'M') {  ...  }
-> else { ... }
+    if (child.attr.sex == 'M') {  ...  }
+    else { ... }
 
 
 In this example, we shall enter into the else case because marie is a girl !!!
