@@ -140,6 +140,7 @@ Example of encoding both values:
 | context	| list            | Activate grammar list comma separated |
 | listen	| boolean         | Stop/Start listening |
 | restart	| boolean         | Restart speech engine |
+| height        | boolean         | Say current user height in meter |
 
 
 ## Contexte (Lazy)
