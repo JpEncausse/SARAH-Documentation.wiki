@@ -76,6 +76,9 @@ Check all gestures described in plugins/*.gesture then fire HTTP Request. The re
     ; Use seated gesture
     seated=false
 
+    ; Start gesture in StandBy mode (waiting for voice command)
+    gestureSB=false
+
 ## Facial Recognition
 
 * Use: Color Frame
@@ -106,6 +109,11 @@ Save an image of a new trained face. The image name contains user id. A user can
     ; recognize faces (default is 200ms)
     facereco=200
 
+    ; track faces 3D Shapes (default is 45ms)
+    facetrack=45
+
     ; timeout in millisec for a given face (5*60*1000)
     faceTH=300000
 
+    ; Start face in StandBy mode (waiting for voice command)
+    faceSB=false
