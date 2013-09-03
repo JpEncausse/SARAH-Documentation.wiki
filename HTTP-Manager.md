@@ -57,6 +57,6 @@ See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wi
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
 |                  | listen=...       | Start / Stop listening |
 |                  | context=...      | Activate context grammar |
-| SARAH.face()	   | face=...         | start/stop/train face recognition |
+| SARAH.face()	   | face=...         | start/stop face recognition |
 | SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
 |                  | picture=...      | Take a picture, store it and return in response |
