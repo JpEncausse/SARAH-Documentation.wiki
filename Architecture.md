@@ -24,8 +24,11 @@ Here is a list of Tasks:
 - **WSRDepth**: Perform Motion detection
 - **WSRColor**: Compute prominent color
 - **WSRQRCode**: Seek for QRCode
-- **WSRGesture**: Gesture recognition, Compute Height, Locate Head
+- **WSRGesture**: Gesture recognition
+    * Compute Height
+    * Locate Head
 - **WSRFace**: Face detection and Face Recognition
+    * Track Face and Mood
 - **WSRCamera**: Debug WPF UI
 
 The **WSRWebSocket** works with first available Kinect sensor. See also [Kinect API](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API).
