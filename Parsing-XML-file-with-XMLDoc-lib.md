@@ -13,27 +13,27 @@ https://github.com/nfarina/xmldoc
 
 Let’s use a very simple XML file : children.xml 
 
-<?xml version="1.0" encoding="UTF-8"?>
-<CHILDREN>
-<CHILD name="luc" age="11" sex="M"/>
-<CHILD name ="sophie" age="12" sex ="F"/>/>
-< CHILD name ="marie" age="13" sex ="F"/>/>
-< CHILD name ="damien" age="14" sex ="M"/>/>
-< CHILD name ="mathieu" age="15" sex ="M"/>/>
-</CHILDREN>
+> <?xml version="1.0" encoding="UTF-8"?>
+> <CHILDREN>
+> <CHILD name="luc" age="11" sex="M"/>
+> <CHILD name ="sophie" age="12" sex ="F"/>/>
+> < CHILD name ="marie" age="13" sex ="F"/>/>
+> < CHILD name ="damien" age="14" sex ="M"/>/>
+> < CHILD name ="mathieu" age="15" sex ="M"/>/>
+> </CHILDREN>
 
 
 # Read the file
 
-var fs = require('fs');
-var xmlFile = fs.readFileSync(__dirname+'\\children.xml');
-var file = new xmldoc.XmlDocument(xmlFile);
+> var fs = require('fs');
+> var xmlFile = fs.readFileSync(__dirname+'\\children.xml');
+> var file = new xmldoc.XmlDocument(xmlFile);
 
 
 # Reach a file’s line
 
-var myName = ‘marie’
-var child = file.childWithAttribute(‘name, myName);
+> var myName = ‘marie’
+> var child = file.childWithAttribute(‘name, myName);
 
 It will return us the entire line CHILD with the attribute name = 'myName ' (thus the third line, name=marie). Note that if several lines are concerned, it will return only the first one.
 
@@ -44,8 +44,8 @@ So, you can freely manipulate the line (and know the value of an attribute for e
 
 To reach an attribute, we use the syntax: [line].attr.[attribute] (by replacing decently line and attribute. For example:
 
-if (child.attr.sex == 'M') {  ...  }
-else { ... }
+> if (child.attr.sex == 'M') {  ...  }
+> else { ... }
 
 
 In this example, we shall enter into the else case because marie is a girl !!!
