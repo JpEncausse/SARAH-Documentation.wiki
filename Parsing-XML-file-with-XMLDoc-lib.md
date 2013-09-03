@@ -11,16 +11,16 @@ https://github.com/nfarina/xmldoc
 
 # Application
 
-Let’s use a very simple XML file : children.xml 
+Let’s use a very simple XML file : children.xml
 
-> <?xml version="1.0" encoding="UTF-8"?>
-> <CHILDREN>
-> <CHILD name="luc" age="11" sex="M"/>
-> <CHILD name ="sophie" age="12" sex ="F"/>/>
-> < CHILD name ="marie" age="13" sex ="F"/>/>
-> < CHILD name ="damien" age="14" sex ="M"/>/>
-> < CHILD name ="mathieu" age="15" sex ="M"/>/>
-> </CHILDREN>
+<?xml version="1.0" encoding="UTF-8"?>
+<CHILDREN>
+<CHILD name="luc" age="11" sex="M"/>
+<CHILD name="sophie" age="12" sex="F"/>
+<CHILD name="marie" age="13" sex="F"/>
+<CHILD name="damien" age="14" sex="M"/>
+<CHILD name="mathieu" age="15" sex="M"/>
+</CHILDREN>
 
 
 # Read the file
