@@ -101,6 +101,10 @@ The recognition task keep track of seen faces. An HTTP request is sent for each 
 
 Save an image of a new trained face. The image name contains user id. A user can have multiple trained faces.
 
+### Face Tracking
+
+[Track 87 head point](http://msdn.microsoft.com/en-us/library/jj130970.aspx#ID4EJNAC1) and head animation to guess user Mood.
+
 ### Configuration
 
     ; detect faces position (default is 45ms)
