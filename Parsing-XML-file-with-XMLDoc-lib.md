@@ -2,7 +2,7 @@ The object of this article is to present you a method to browse a XML file in Ja
 This tutoriel aims to be very brief and explains the use of the lib within the plugin Zibase.
 
 
-## Presentation of XmlDoc lib
+# Presentation of XmlDoc lib
 
 Just read the doc :p (and download the lib of course).
 https://npmjs.org/package/xmldoc
