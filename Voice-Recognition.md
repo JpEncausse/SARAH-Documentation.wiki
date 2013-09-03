@@ -135,7 +135,7 @@ Example of encoding both values:
 | notts	        | boolean         | Stop Text To Speech |
 | dictation	| boolean or lang | Send audio to Google. |
 | play	        | Path or URI     | Play MP3/WAV/WMA local or stream |
-| picture	| boolean         | Upload une photo prise par le kinect |
+| picture	| boolean         | Upload a photo taken by kinect (only main Sensor) |
 | threashold	| float           | Override default confidence |
 | context	| list            | Activate grammar list comma separated |
 | listen	| boolean         | Stop/Start listening |
