@@ -25,9 +25,9 @@ Let’s use a very simple XML file : children.xml
 
 # Read the file
 
-> var fs = require('fs');
-> var xmlFile = fs.readFileSync(__dirname+'\\children.xml');
-> var file = new xmldoc.XmlDocument(xmlFile);
+    var fs = require('fs');
+    var xmlFile = fs.readFileSync(__dirname+'\\children.xml');
+    var file = new xmldoc.XmlDocument(xmlFile);
 
 
 # Reach a file’s line
