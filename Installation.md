@@ -52,6 +52,7 @@ Kinect "XBox360" and "for Windows" are compatible. "XBox360" is very cheap, requ
 
 * Check available record device
 * The native windows speech recognition toolbar must not be started
+* Uninstall Logitech Webcam driver that can conflict ???
 
 ### Check Kinect SDK
 
