@@ -25,6 +25,7 @@ Let’s use a very simple XML file : children.xml
 
 # Read the file
 
+    var xmldoc = require('./lib/xmldoc');
     var fs = require('fs');
     var xmlFile = fs.readFileSync(__dirname+'\\children.xml');
     var file = new xmldoc.XmlDocument(xmlFile);
