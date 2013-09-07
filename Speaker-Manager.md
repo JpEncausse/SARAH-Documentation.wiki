@@ -46,3 +46,4 @@ In this example,
 - SARAH audio is redirect to PC line-out (1) and (2)
 - SARAH recognition remove everything from line-out (2)
 
+So user should listen to line-out (1) and HomeTheatre. And SARAH still listen to line-out (2). 
