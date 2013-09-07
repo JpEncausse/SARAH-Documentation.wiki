@@ -37,3 +37,6 @@ SpeechEngine can substract an audio source from speech recogntion.
 * Lower TV, Radio, and other sound played by computer
 
 This parameter define the speaker index to use. So it's possible to redirect a line in to a dedicated speaker index to remove external audio source.
+
+https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/V3KinecEchoCancel.jpg
+
