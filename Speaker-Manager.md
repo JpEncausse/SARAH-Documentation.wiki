@@ -40,3 +40,9 @@ This parameter define the speaker index to use. So it's possible to redirect a l
 
 ![V3 EchoCancel](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/V3KinecEchoCancel.jpg)
 
+In this example, 
+- Home Theater fork audio to PC line-in (2)
+- PC line-in (2) is redirect to PC line-out (2)
+- SARAH audio is redirect to PC line-out (1) and (2)
+- SARAH recognition remove everything from line-out (2)
+
