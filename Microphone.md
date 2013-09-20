@@ -36,6 +36,7 @@ Some SpeechEngine tweaks are exposed in properties to tweak engine behavior. See
 
 **custom.ini**
 
+    ; Speech engines tweaks (in seconds) 
     alternate=10
     initialSilence=0
     babble=0
