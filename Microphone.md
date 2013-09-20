@@ -2,7 +2,7 @@ In order to have good results you need a good microphone. Here is [an article](h
 
 ## Improve Recognition
 
-keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
+Keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
 
 ### Kinect
 
