@@ -14,6 +14,8 @@ The SpeechEngine **load XML grammar files to match sentences according to a give
 * Grammar can be executed in a given context
 * Grammar can be rewrited / reloaded
 
+Set property `only` to `true` to disactivate all other Kinect features and improve cpu.
+
 ### Limitations
 
 * Each engine works with only 1 language.
@@ -26,6 +28,9 @@ The SpeechEngine **load XML grammar files to match sentences according to a give
 
     ; Speech engine language
     language=fr-FR
+
+    ; speech only do not start other features (for low cpu)
+    only=false
 
     ; Speech 1st word confidence (aka SARAH)
     trigger=0.8
