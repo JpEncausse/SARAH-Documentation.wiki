@@ -30,6 +30,19 @@ Keep in mind SARAH match voices (from Users, TV, Radio, ...) not music.
     ; Speech overall confidence
     confidence=0.70
 
+### Tweaks
+
+Some SpeechEngine tweaks are exposed in properties to tweak engine behavior. See [Microsoft Documentation](http://msdn.microsoft.com/en-us/library/System.Speech.Recognition.SpeechRecognitionEngine_properties.aspx) for more info.
+
+**custom.ini**
+
+    alternate=10
+    initialSilence=0
+    babble=0
+    endSilence=0
+    endSilenceAmbiguous=0
+
+
 ## Debug Recognition
 
 Create a folder /dump. All matching recognition will be dumped in /dump with audio and confidence.
