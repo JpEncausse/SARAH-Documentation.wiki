@@ -10,6 +10,8 @@ The parameter `only` will only start speech recognition and stop other features.
     ; Kinect global FPS (1 = 30fps; 2 = 15fps; 3 = 10fps; 5 = 6fps)
     fps=2
 
+    ; Sensor elevation +/- 27
+    elevation=0
 
 ## Motion Detection (Depth)
 
