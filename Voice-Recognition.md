@@ -214,10 +214,11 @@ The server script must parse the given string to guess words between "recherche"
 
 Audio of each speech recognition is processed to compute pitches. An average pitch is computed by ProfileManager to recognize people.
 
-A mâle have a pitch between 100 and 200. A female have a pitch above 200.
+A mâle have a pitch between 100 and 200. A female have a pitch above 200. The property is a threshold to compare users.
 
     ; Pitch delta to define a voice
     pitch=30
+
 
 # Speech Engine
 
