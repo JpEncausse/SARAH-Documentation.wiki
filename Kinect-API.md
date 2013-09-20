@@ -1,4 +1,15 @@
-WSRKinectSensor store color, depth and skeleton frame to be processed by dedicated Tasks
+WSRKinectSensor store color, depth and skeleton frame to be processed by dedicated Tasks.
+
+The parameter `only` will only start speech recognition and stop other features. The parameter `fps` will decrease frame per second and soft CPU usage.
+
+**custom.ini**
+
+    ; speech only do not start other features (for low cpu)
+    only=false
+
+    ; Kinect global FPS (1 = 30fps; 2 = 15fps; 3 = 10fps; 5 = 6fps)
+    fps=2
+
 
 ## Motion Detection (Depth)
 
