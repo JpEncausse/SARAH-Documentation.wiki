@@ -13,7 +13,7 @@
 ### Server
 
 * Debian
-* Rasperian
+* Raspbian
 
 
 ## Hardware
@@ -29,4 +29,3 @@
 
 * Synology
 * Raspberry Pi
-
