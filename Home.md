@@ -54,7 +54,12 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * [XMLDoc lib](https://github.com/JpEncausse/SARAH-Documentation/wiki/Parsing-XML-file-with-XMLDoc-lib)
 * [NFC Watcher](http://encausse.wordpress.com/2013/03/21/le-nfc-pour-piloter-s-a-r-a-h/)
 * [Speech2DropVox](http://encausse.wordpress.com/speech2dropbox/)
-* [Android Client](https://github.com/BaptisteMarienval/SARAH-Android/tree/master/build) : this is used to transmit the vocal commands to Sarah
+* [Android Client](https://github.com/BaptisteMarienval/SARAH-Android/tree/master/build) : this is used to transmit the vocal commands to SARAH
+
+### Raspberry-Pi
+
+It's possible to use a Raspberry-Pi with SARAH (_to be completed_) :
+* [Debian package](https://plus.google.com/u/0/105669881291779438138/posts/HQ17tsiuyx3) (with NodeJS v0.10.17, the NodeJS part of SARAH v2.9, and the init scripts)
 
 ### Communities
 
