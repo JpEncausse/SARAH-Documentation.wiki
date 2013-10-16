@@ -52,6 +52,7 @@ See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wi
 |                  | keyDown=...      | Key to press |
 |                  | keyPress=...     | Key to press |
 |                  | keyMod=...       | Key modifier |
+|                  | status=...       | speaking if speaking |
 | SARAH.runApp()   | run=...&runp=... | Application path to run and parameters |
 | SARAH.activate() | activate=...     | Application to put foreground |
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
