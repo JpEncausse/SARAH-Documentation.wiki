@@ -23,14 +23,19 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * WSRCamera
 * [FAQ](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
 
-## Server API (NodeJS)
+
+## API
+
+Several plugins are already available (thanks to the community). They can be built using XML (Client API) and JavaScript (Server API).
+
+### Server API (NodeJS)
 
 * Plugin Architecture
 * [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
 * Rule Engine
 * Technical Plugin
 
-## Client API (C#)
+### Client API (C#)
 
 * [Voice Recognition](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition)
     * [RTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition#rtp-server)
@@ -46,11 +51,6 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
     * [HTTP Client](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#http-client)
     * [HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#http-server)
 * [Speaker Manager](https://github.com/JpEncausse/SARAH-Documentation/wiki/Speaker-Manager)
-
-## Plugins API
-
-Several plugins are already available (thanks to the community). They can be built using XML and JavaScript.
-
 
 
 ## 3rd Party
