@@ -24,7 +24,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * [FAQ](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
 
 
-## API
+## Core API
 
 Several plugins are already available (thanks to the community). They can be built using XML (Client API) and JavaScript (Server API).
 
