@@ -12,10 +12,10 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 4. (optional) Edit the `config.ini` file to define your own settings
 
-5. Run the server: double-click the file called `Server_NodeJS.cmd`       
+5. **Run the server**: double-click the file called `Server_NodeJS.cmd`       
   ➔ a MS-DOS window will open and you can open [http://127.0.0.1:8080](http://127.0.0.1:8080) into your Web browser to check the web interface
 
-6. Run the client - several options:    
+6. **Run the client** - several options:    
   + if you have a microphone (not a Kinect) then double-click the `WSRMicro` file or, from v3.0, the file called `Client_Microphone`;
   + if you have a Kinect (see below the Kinect section) but you only want to use the audio (not the video) then double-click the `WSRKinect` file, or, from v3.0, the file called `Client_Kinect_Audio`;
   + if you have a Kinect (see below the Kinect section) and you want to use both audio and video then double-click the `WSRKinect` file, or, from v3.0, the file called `Client_Kinect`.
