@@ -118,6 +118,13 @@ Here is a list of port used by SARAH:
 | 7777          | Websocket     | custom.ini    |
 | 9999          | Log2Console   |               |
 
+
+## Check Spelling
+
+* Do not scream
+* Do not wait: "SARAH ...... what time is it"
+* Kinect v1 is bad with hi voices (children, women, ...)
+
 ## Ask the Community
 
 Go to [Google+ commmunity ](https://plus.google.com/u/0/communities/105964514508504667709) to ask for help. Remember to specify:
