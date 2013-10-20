@@ -19,7 +19,7 @@ Here is a list of files for client and server
 * **script**: _server script and libraries_
 * **webapp**: _html, js, css_
 * **custom.prop**: _Serveur configuration_
-* **WSRNode.cmd**: _Launch NodeJS_
+* **Server_NodeJS.cmd**: _Launch NodeJS_
 
 ## WSRKinect
 
@@ -29,11 +29,12 @@ Here is a list of files for client and server
 * **audio**: _recognize uploaded files_
 * **dump**: _dump recognized wav and sml in debug mode_
 * **medias**: _audio files to play_
-* **Camera**: Facial recognition data
+* **profile**: Facial recognition data
 * **Log2Console**: Client log viewer (for windows)
 * **custom.ini**: _Client configuration_
-* **WSRKinect.cmd**: _Launch Kinect mode_
-* **WSRMicro.cmd**: _Launch Microphone mode_
+* **Client_Kinect.cmd**: _Launch Kinect mode_
+* **Client_Kinect_Audio.cmd**: _Launch Kinect mode (audio only)_
+* **Client_Microphone.cmd**: _Launch Microphone mode_
 
 # Configuration
 
@@ -56,6 +57,5 @@ Here is a list of files for client and server
     },
 
 The Hologram EJS File must be configured to use Client WebSocket Address
-
 
 
