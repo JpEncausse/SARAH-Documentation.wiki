@@ -29,3 +29,17 @@
 
 * Synology
 * Raspberry Pi
+
+
+## Benchmark
+
+Sample benchmarks to find a good hardware/software configuration.
+
+### NUC Core i5
+
+* Kinect Speech Recognition 5%
+* Kinect All 50% (down to 30% in standby mode)
+* Rainmeter (JARVIS) 15%
+
+
+
