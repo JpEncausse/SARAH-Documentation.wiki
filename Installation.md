@@ -20,7 +20,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
   + Kinect (audio only): double-click the file called `Client_Kinect_Audio.cmd`;
   + Kinect (all features): double-click the file called `Client_Kinect`.
 
-When the client is loaded you'll see a small house icon close to the clock.
+➔ When the client is loaded you'll see a small house icon close to the clock.
 
 ### Kinect
 
