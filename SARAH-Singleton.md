@@ -1,5 +1,6 @@
 ### Plugins Functions
 
+List of availablee function to control plugins life cycle.
 
 | NodeJS           | Description     |
 | ---------------- | --------------- |
@@ -12,7 +13,7 @@
 
 ### HTTP Functions
 
-This is a list of available function sending an HTTP Request to Client. Request are sent using `SARAH.remote()`
+List of available function sending an HTTP Request to Client. Request are sent using `SARAH.remote()`
 
 See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#commands)
 
