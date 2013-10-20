@@ -12,7 +12,7 @@
 
 ### HTTP Functions
 
-This is a list of available function sending an HTTP Request to Client. Commands are sent using `SARAH.remote()`
+This is a list of available function sending an HTTP Request to Client. Request are sent using `SARAH.remote()`
 
 See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#commands)
 
