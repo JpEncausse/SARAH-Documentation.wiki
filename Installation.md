@@ -97,7 +97,7 @@ Newer version of SARAH can change structure of config files. Check documentation
 
 ## Check Kinect SDK
 
-The Kinect SDK install demo and sample in start menu and program file. Try these demo to validate Kinect works. If not:
+Try to run demo and samples provided by Kinect Developer Toolkit
 
 * Check Windows Driver
 * Check the green dot AND the power cable
