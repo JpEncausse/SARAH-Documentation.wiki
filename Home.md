@@ -31,7 +31,7 @@ Several plugins are already available (thanks to the community). They can be bui
 ### Server API (NodeJS)
 
 * Plugin Architecture
-* [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
+* [JavaScript API (_SARAH Singleton_)](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
 * Rule Engine
 * Technical Plugin
 
