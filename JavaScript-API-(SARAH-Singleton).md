@@ -7,7 +7,7 @@ List of available functions to control plugins life cycle.
 | SARAH.run()	   | Run script with given data |
 | SARAH.call()	   | Like run without rule dispatch |
 | SARAH.last()	   | Run latest script again (v2.8) |
-| SARAH.exists()   | Check if module/phantom exists (v2.8) |
+| [SARAH.exists()](#SARAH_exists)   | Check if module/phantom exists (v2.8) |
 | SARAH.remote()   | Run client remote commande (play, pause, …) |
 
 
@@ -29,15 +29,15 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 | ---------------- | ---------------- | -------------- |
 | [SARAH.speak()](#SARAH_speak)	   | tts=...&sync=... | Trigger Text to Speech (can be sync or async) |
 | SARAH.shutUp()   | notts=...        | Stop speaking    |
-| SARAH.play()	   | play=...         | File.mp3 to play |
-| SARAH.pause()	   | pause=...        | File.mp3 to stop |
+| [SARAH.play()](#SARAH_play)	   | play=...         | File.mp3 to play |
+| [SARAH.pause()](#SARAH_pause)	   | pause=...        | File.mp3 to stop |
 | SARAH.keyText()  | keyText=...      | Text to type |
 |                  | keyUp=...        | Key to press |
 |                  | keyDown=...      | Key to press |
 |                  | keyPress=...     | Key to press |
 |                  | keyMod=...       | Key modifier |
 |                  | status=...       | speaking if speaking |
-| SARAH.runApp()   | run=...&runp=... | Application path to run and parameters |
+| (SARAH.runApp())[#SARAH_runApp]   | run=...&runp=... | Application path to run and parameters |
 | SARAH.activate() | activate=...     | Application to put foreground |
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
 |                  | listen=...       | Start / Stop listening |
@@ -46,6 +46,23 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 | SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
 |                  | picture=...      | Take a picture, store it and return in response (only main Sensor)|
 |                  | height=...       | Return user height [based on it's foream](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/skeleton.jpg) (value tts to speech) |
+
+<a name="SARAH_exists"></a>
+## SARAH.exists(module)
+
+### Parameters
+
+* {String} module : check if a module/phantom is available
+
+### Return
+
+If the module is available the function will return `true`, or `false` if it's not available.
+
+### Comments
+
+From SARAH v2.8.
+
+Example: if you have the plugin "freebox" you can test `SARAH.exists("freebox")`.
 
 <a name="SARAH_speak"></a>
 ## SARAH.speak(sentence, [callback])
@@ -76,3 +93,48 @@ From SARAH V3.0 it's possible to change this behavior with cascading calls:
     })
 
 It's still possible to use `SARAH.shutUp()` at any time to stop SARAH for speaking.
+
+<a name="SARAH_play"></a>
+## SARAH.play(file)
+
+### Parameters
+
+* {String} file : relative path to a MP3 or WAV file (e.g. `media/song.mp3`), or a web URL (e.g. `http://www.site.com/file.mp3`)
+
+### Comments
+
+This function will play a sound file. The sounds can be parallelized.
+
+<a name="SARAH_pause"></a>
+## SARAH.pause(file)
+
+### Parameters
+
+* {String} file : relative path to a MP3 or WAV file (e.g. `media/song.mp3`), or a web URL (e.g. `http://www.site.com/file.mp3`)
+
+### Comments
+
+This function will stop/pause a sound that is currently playing.
+The `file` parameter must be the same used for `SARAH.play()`.
+
+<a name="SARAH_runApp"></a>
+## SARAH.runApp({run, [runp]})
+
+### Parameters
+
+* {Object} the options
+  + {String} run : the path to the program to execute
+  + {String} [runp] : use this one to pass some parameters to the program
+
+### Comments
+
+Use this function to call a program.
+
+Example:
+
+    SARAH.runApp({ 
+      'run' : 'app.exe', 
+      'runp' : '-param A'
+    });
+
+On the C# part it will call the function `Process.Start(processName, param)`.
