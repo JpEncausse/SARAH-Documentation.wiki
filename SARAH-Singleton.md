@@ -11,6 +11,14 @@ List of availablee function to control plugins life cycle.
 | SARAH.remote()   | Run client remote commande (play, pause, …) |
 
 
+To run a plugin like an HTTP request:
+
+    // Run eedomus plugin with some parameters
+    SARAH.run('eedomus', { 'periphId' : id , 'periphValue' : value });
+    
+    // Call eedomus plugin without forwarding result to Rule Engine
+    SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){});
+
 ### HTTP Functions
 
 List of available function sending an HTTP Request to Client. Request are sent using `SARAH.remote()`
