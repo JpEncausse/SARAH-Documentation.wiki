@@ -47,7 +47,7 @@ If it doesn't work you can try two things:
 1. Go to your installation folder of SARAH and find the `log2console` folder: then open the `log2console.exe` file with the administrator rights. To do so, just right click the file and choose "Run as Administrator";
 2. Or you can also try to change the "Use IPv6 Addresses" to **true** or **false** in the Receivers configuration (step #4).
 
-## Update
+## Upgrades
 
 If you want to udpate SARAH to an older or newer version you need to follow the below steps:
 
@@ -60,6 +60,7 @@ If you want to udpate SARAH to an older or newer version you need to follow the 
 
 ### Warning
 
+Newer version of SARAH can change structure of config files. Check documentation and release notes.
 
 
 # Troubleshooting
