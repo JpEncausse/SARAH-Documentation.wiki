@@ -12,7 +12,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 4. (optional) Edit the `config.ini` file to define your own settings
 
-5. Run the server: double-click the file called `WSRNodeJS` or, from v3.0, the file called `Server_NodeJS`    
+5. Run the server: double-click the file called `Server_NodeJS.cmd`
   ➔ a MS-DOS window will open and you can open [http://127.0.0.1:8080](http://127.0.0.1:8080) into your Web browser to check the web interface
 
 6. Run the client - several options:    
@@ -119,5 +119,4 @@ Go to [Google+ commmunity ](https://plus.google.com/u/0/communities/105964514508
 * The Operating System: Windows 7 or Windows 8
 * The version: 32bit or 64bit, French, ...
 * The device: Kinect or Not ?
-
 
