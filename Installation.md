@@ -92,7 +92,8 @@ Newer version of SARAH can change structure of config files. Check documentation
 
 * Check available record device
 * The native windows speech recognition toolbar must not be started
-* Uninstall Logitech Webcam driver that can conflict ???
+* Uninstall Logitech Webcam driver that can conflict
+* Uninstall / Reinstall Kinect drivers (for issues with 2 Kinect)
 
 ## Check Kinect SDK
 
