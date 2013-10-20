@@ -16,9 +16,9 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
   ➔ a MS-DOS window will open and you can open [http://127.0.0.1:8080](http://127.0.0.1:8080) into your Web browser to check the web interface
 
 6. **Run the client** - several options:    
-  + if you have a microphone (not a Kinect) then double-click the `WSRMicro` file or, from v3.0, the file called `Client_Microphone`;
-  + if you have a Kinect (see below the Kinect section) but you only want to use the audio (not the video) then double-click the `WSRKinect` file, or, from v3.0, the file called `Client_Kinect_Audio`;
-  + if you have a Kinect (see below the Kinect section) and you want to use both audio and video then double-click the `WSRKinect` file, or, from v3.0, the file called `Client_Kinect`.
+  + Microphone: double-click the file called `Client_Microphone.cmd`;
+  + Kinect (audio only): double-click the file called `Client_Kinect_Audio.cmd`;
+  + Kinect (all features): double-click the file called `Client_Kinect`.
 
 When the client is loaded you'll see a small house icon close to the clock.
 
