@@ -37,7 +37,7 @@ The client start 2 HTTP server on port 8888
 
 ### Commands
 
-This is a list of all available HTTP Parameters. Some convenient NodeJS function perform the request. Otherwise use SARAH.remote().
+List of all available HTTP Parameters. Some convenient NodeJS function perform the request. Otherwise use SARAH.remote().
 
 See also: [SARAH Singleton](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-Singleton)
 
