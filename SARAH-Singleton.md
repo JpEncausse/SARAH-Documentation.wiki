@@ -17,7 +17,7 @@ To run a plugin like an HTTP request:
     SARAH.run('eedomus', { 'periphId' : id , 'periphValue' : value });
     
     // Call eedomus plugin without forwarding result to Rule Engine
-    SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){});
+    SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){ /* do next stuff */  });
 
 ### HTTP Functions
 
