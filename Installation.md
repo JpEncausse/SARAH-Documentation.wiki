@@ -15,12 +15,12 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 5. **Run the server**: double-click the file called `Server_NodeJS.cmd`       
   ➔ a MS-DOS window will open and you can open [http://127.0.0.1:8080](http://127.0.0.1:8080) into your Web browser to check the web interface
 
-6. **Run the client** - several options:    
+6. **Run the client** - several options:       
+  ➔ When the client is loaded you'll see a small house icon close to the clock.
+
   + Microphone: double-click the file called `Client_Microphone.cmd`;
   + Kinect (audio only): double-click the file called `Client_Kinect_Audio.cmd`;
   + Kinect (all features): double-click the file called `Client_Kinect`.
-
-➔ When the client is loaded you'll see a small house icon close to the clock.
 
 ### Kinect
 
