@@ -37,7 +37,7 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 |                  | keyPress=...     | Key to press |
 |                  | keyMod=...       | Key modifier |
 |                  | status=...       | speaking if speaking |
-| (SARAH.runApp())[#SARAH_runApp]   | run=...&runp=... | Application path to run and parameters |
+| [SARAH.runApp()](#SARAH_runApp)   | run=...&runp=... | Application path to run and parameters |
 | SARAH.activate() | activate=...     | Application to put foreground |
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
 |                  | listen=...       | Start / Stop listening |
