@@ -62,6 +62,8 @@ If you want to udpate SARAH to an older or newer version you need to follow the 
 
 Newer version of SARAH can change structure of config files. Check documentation and release notes.
 
+* `profile\profile.json` contains data about current speakers
+* `profile\faces` contains recorded faces
 
 # Troubleshooting
 
