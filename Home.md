@@ -60,7 +60,12 @@ Several plugins are already available (thanks to the community). They can be bui
 * [XMLDoc lib](https://github.com/JpEncausse/SARAH-Documentation/wiki/Parsing-XML-file-with-XMLDoc-lib)
 * [NFC Watcher](http://encausse.wordpress.com/2013/03/21/le-nfc-pour-piloter-s-a-r-a-h/)
 * [Speech2DropVox](http://encausse.wordpress.com/speech2dropbox/)
-* [Android Client](https://github.com/BaptisteMarienval/SARAH-Android/tree/master/build) : this is used to transmit the vocal commands to SARAH (the [Kinect SDK 1.8](http://download.microsoft.com/download/E/1/D/E1DEC243-0389-4A23-87BF-F47DE869FC1A/KinectSDK-v1.8-Setup.exe) is required)
+
+
+### Android
+
+[Android Client](https://github.com/BaptisteMarienval/SARAH-Android/tree/master/build) : this is used to transmit the vocal commands to SARAH (the [Kinect SDK 1.8](http://download.microsoft.com/download/E/1/D/E1DEC243-0389-4A23-87BF-F47DE869FC1A/KinectSDK-v1.8-Setup.exe) is required)
+
 
 ### Raspberry-Pi
 
