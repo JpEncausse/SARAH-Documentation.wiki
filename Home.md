@@ -75,12 +75,6 @@ It's possible to use a Raspberry-Pi with SARAH (_to be completed_) :
 * [Debian package](https://plus.google.com/u/0/105669881291779438138/posts/HQ17tsiuyx3) (with NodeJS v0.10.17, the NodeJS part of SARAH v2.9, and the init scripts)
 * A [Bash script](https://plus.google.com/u/0/116884866340807817142/posts/3ek5RqfNWib) to download and install the different files for SARAH
 
-### Plugins
-* [progtv](https://github.com/byackee/SARAH-Plugin-progtv) (plugin programme télé fonctionnant avec www.kazer.org)
-* [homecenter2](https://github.com/byackee/SARAH-Plugin-homecenter2) (plugin permettant le contrôle de la box domotique home center 2 de fibaro)
-* [squeezebox](https://github.com/byackee/SARAH-Plugin-squeezebox) (plugin permettant le contrôle d'une ou plusieurs squeezebox)
-* [XBMC](https://github.com/PasDeBol/Sarah-Plugin-Xbmc) (plugin permettant le controle du media center XBMC)
-
 
 ### Communities
 
