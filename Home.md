@@ -63,7 +63,6 @@ Several plugins are already available (thanks to the community). They can be bui
 * [NFC Watcher](http://encausse.wordpress.com/2013/03/21/le-nfc-pour-piloter-s-a-r-a-h/)
 * [Speech2DropVox](http://encausse.wordpress.com/speech2dropbox/)
 
-
 ### Android
 
 [Android Client](https://github.com/BaptisteMarienval/SARAH-Android/tree/master/build) : this is used to transmit the vocal commands to SARAH (the [Kinect SDK 1.8](http://download.microsoft.com/download/E/1/D/E1DEC243-0389-4A23-87BF-F47DE869FC1A/KinectSDK-v1.8-Setup.exe) is required)
@@ -78,4 +77,5 @@ It's possible to use a Raspberry-Pi with SARAH (_to be completed_) :
 
 ### Communities
 
+* [Live TV on XBMC](https://plus.google.com/104956586053309334473/posts/NkCax4Pvqk7)
 * [YURI](http://blog.idleman.fr/?p=1788) (embeded SARAH v1.x)
