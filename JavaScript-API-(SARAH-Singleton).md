@@ -12,12 +12,13 @@ List of available functions to control plugins life cycle.
 
 
 To run a plugin like an HTTP request:
-
-    // Run eedomus plugin with some parameters
-    SARAH.run('eedomus', { 'periphId' : id , 'periphValue' : value });
-    
-    // Call eedomus plugin without forwarding result to Rule Engine
-    SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){ /* do next stuff */  });
+```javascript
+// Run eedomus plugin with some parameters
+SARAH.run('eedomus', { 'periphId' : id , 'periphValue' : value });
+   
+// Call eedomus plugin without forwarding result to Rule Engine
+SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){ /* do next stuff */  });
+```
 
 # HTTP Functions
 
@@ -75,22 +76,24 @@ Example: if you have the plugin "freebox" you can test `SARAH.exists("freebox")`
 ### Comments
 
 The call is asynchronous (_Note: it can also be synchronous but I don't know how_). So if you do:
-
-    SARAH.speak("Hello");
-    SARAH.speak("world");
-    SARAH.speak("I'm Sarah");
+```javascript
+SARAH.speak("Hello");
+SARAH.speak("world");
+SARAH.speak("I'm Sarah");
+```
 
 Then it will send 3 HTTP requests and only 1 will be said by SARAH. It's because the TTS requests are ignored when SARAH is currently speaking.
 
 From SARAH V3.0 it's possible to change this behavior with cascading calls:
-
-    SARAH.speak("Hello", function(){
-      SARAH.speak("world", function(){
-        SARAH.speak("I'm Sarah", function(){
-            // ...
-        })
-      })
+```javascript
+SARAH.speak("Hello", function(){
+  SARAH.speak("world", function(){
+    SARAH.speak("I'm Sarah", function(){
+      // ...
     })
+  })
+})
+```
 
 It's still possible to use `SARAH.shutUp()` at any time to stop SARAH for speaking.
 
@@ -129,13 +132,23 @@ The `file` parameter must be the same used for `SARAH.play()`.
 
 ### Comments
 
-Use this function to call a program.
+**This function doesn't work as excepted** and it's based on the C# function [Process.Start(processName, param)](http://msdn.microsoft.com/en-us/library/system.diagnostics.process.start.aspx).
 
-Example:
+If you want to launch/run an executable program, then use the below code:
+```javascript
+exports.action = function(data, callback, config, SARAH) {
+  // see http://nodejs.org/api/child_process.html#child_process_child_process_exec_command_options_callback
+  var exec = require('child_process').exec;
+  
+  // note: below we use double quotes inside (") the simple quotes (')
+  // because we have some blank spaces in the path
+  // for a relative path to SARAH you can use %CD%
+  // example: var process = '%CD%\\plugins\\myplugin\\bin\\xbmc.bat';
+  var process = '"C:\\Program Files (x86)\\XBMC\\XBMC.exe"'; 
+  var child = exec(process, function (error, stdout, stderr) {
+    if (error !== null) console.log('exec error: ' + error);
+  });
 
-    SARAH.runApp({ 
-      'run' : 'app.exe', 
-      'runp' : '-param A'
-    });
-
-On the C# part it will call the function `Process.Start(processName, param)`.
+  callback({'tts': "Je lance XBMC."});
+}
+```
