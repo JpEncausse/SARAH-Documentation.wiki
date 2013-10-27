@@ -143,4 +143,4 @@ Go to [Google+ commmunity ](https://plus.google.com/u/0/communities/105964514508
 * That you read this page
 * The Operating System: Windows 7 or Windows 8
 * The version: 32bit or 64bit, French, ...
-* The device: Kinect or Not ?
+* The device: Kinect or Microphone (not the same API)
