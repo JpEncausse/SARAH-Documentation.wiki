@@ -93,9 +93,16 @@ Newer version of SARAH can change structure of config files. Check documentation
 ## Check Windows
 
 * Check available record device
+* Uninstall / Reinstall Kinect drivers (for issues with 2 Kinect)
+* Set your record device as **default** input device
+
+## Check Hardware
+
+Some Hardware/Software sound card driver switch to exlusive mode and messed up with SARAH (Can occure after a first sound played by XBMC).
+
 * The native windows speech recognition toolbar must not be started
 * Uninstall Logitech Webcam driver that can conflict
-* Uninstall / Reinstall Kinect drivers (for issues with 2 Kinect)
+* Issues with ASUS D2X windows 8 drivers
 
 ## Check Kinect SDK
 
@@ -118,12 +125,16 @@ Here is a list of port used by SARAH:
 | 7777          | Websocket     | custom.ini    |
 | 9999          | Log2Console   |               |
 
-
 ## Check Spelling
 
 * Do not scream
 * Do not wait: "SARAH ...... what time is it"
 * Kinect v1 is bad with hi voices (children, women, ...)
+
+## Check Voices
+
+* Some voices like KobaSpeech crash SARAH on first TTS.
+
 
 ## Ask the Community
 
