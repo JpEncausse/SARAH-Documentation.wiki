@@ -103,6 +103,7 @@ Some Hardware/Software sound card driver switch to exlusive mode and messed up w
 
 * Uninstall Logitech Webcam driver that can conflict
 * Issues with ASUS D2X windows 8 drivers
+* Issues with EEEBbox B202.﻿
 
 Sometimes there is hardware conflict between USB ! Try multiple connector.
 
