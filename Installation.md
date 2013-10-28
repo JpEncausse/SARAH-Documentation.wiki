@@ -95,14 +95,16 @@ Newer version of SARAH can change structure of config files. Check documentation
 * Check available record device
 * Uninstall / Reinstall Kinect drivers (for issues with 2 Kinect)
 * Set your record device as **default** input device
+* The native windows speech recognition toolbar must not be started
 
 ## Check Hardware
 
 Some Hardware/Software sound card driver switch to exlusive mode and messed up with SARAH (Can occure after a first sound played by XBMC).
 
-* The native windows speech recognition toolbar must not be started
 * Uninstall Logitech Webcam driver that can conflict
 * Issues with ASUS D2X windows 8 drivers
+
+Sometimes there is hardware conflict between USB ! Try multiple connector.
 
 ## Check Kinect SDK
 
