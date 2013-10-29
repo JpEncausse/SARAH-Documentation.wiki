@@ -143,8 +143,8 @@ exports.action = function(data, callback, config, SARAH) {
   // note: below we use double quotes inside (") the simple quotes (')
   // because we have some blank spaces in the path
   // for a relative path to SARAH you can use %CD%
-  // example: var process = '%CD%\\plugins\\myplugin\\bin\\xbmc.bat';
-  var process = '"C:\\Program Files (x86)\\XBMC\\XBMC.exe"'; 
+  // example: var process = '%CD%\\\\plugins\\\\myplugin\\\\bin\\\\xbmc.bat';
+  var process = '"C:\\\\Program Files (x86)\\\\XBMC\\\\XBMC.exe"'; 
   var child = exec(process, function (error, stdout, stderr) {
     if (error !== null) console.log('exec error: ' + error);
   });
