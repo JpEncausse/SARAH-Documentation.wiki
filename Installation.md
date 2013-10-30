@@ -76,6 +76,7 @@ Newer version of SARAH can change structure of config files. Check documentation
 
 * **Rule n°1**: Don't assume it, Prove it
 * **Rule n°2**: When in doubt, Reboot
+* **Rule n°3**: It's OpenSource so read the code
 
 Feel free to [fill your configuration in this googledocs](https://docs.google.com/spreadsheet/ccc?key=0AgVlv6xP-D74dFZPVHRtd2dnT0QtTHZ3S1dRbXN4TkE&usp=sharing#gid=0
 ) and check others issues:
