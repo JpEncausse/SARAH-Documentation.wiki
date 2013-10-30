@@ -24,7 +24,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 ### Kinect
 
-The Kinect is provided with the Xbox 360 or can be bought separately. This device is very powerful and much better than a regular microphone. If you buy one, then make sure it comes with the USB cable/adaptator to plug it to your Windows computer.
+The Kinect is provided with the Xbox 360 or can be bought separately. This device is very powerful and much better than a regular microphone. If you buy one, then **make sure it comes with the USB cable/adaptator** to plug it to your Windows computer.
 
 If you use a Kinect you'll need to download and install [Kinect SDK and Language pack](http://www.microsoft.com/en-us/kinectforwindows/develop/developer-downloads.aspx) (search for "Latest Kinect for Windows SDK" in the page, and "Kinect for Windows Language Packs" in the "Language Packs" section)
 
