@@ -3,7 +3,7 @@
 * Microphone
 * Kinect XBox 360
 * Kinect for Windows
-* Kinect 2 ?
+* Kinect 2 (later)
 
 ## Operating System
 
@@ -15,7 +15,6 @@
 * Debian
 * Raspbian
 
-
 ## Hardware
 
 * ATOM Processor (lags)
@@ -24,6 +23,8 @@
     * Speech: 5% CPU
     * All: 40%
 * Gamer Core i7 
+
+Feel free to fill or look at [users configurations](https://docs.google.com/spreadsheet/ccc?key=0AgVlv6xP-D74dFZPVHRtd2dnT0QtTHZ3S1dRbXN4TkE&usp=sharing#gid=0)
 
 ### Server
 
@@ -40,6 +41,5 @@ Sample benchmarks to find a good hardware/software configuration.
 * Kinect Speech Recognition 5%
 * Kinect All 50% (down to 30% in standby mode)
 * Rainmeter (JARVIS) 15%
-
 
 
