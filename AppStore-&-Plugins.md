@@ -32,6 +32,7 @@ Some plugins provides custom portlet. Click upper right corner  to flip sides.
 
 * Read the documention
 * See the XML files to see the vocal commands
+* Rule n°3: read the code many plugins are POC or demo
 
 ## Troubleshooting
 
