@@ -75,7 +75,7 @@ Example: if you have the plugin "freebox" you can test `SARAH.exists("freebox")`
 
 ### Comments
 
-The call is asynchronous (_Note: it can also be synchronous but I don't know how_). So if you do:
+The call is synchronous if you don't use a second parameter. Examples:
 ```javascript
 SARAH.speak("Hello");
 SARAH.speak("world");
@@ -84,7 +84,7 @@ SARAH.speak("I'm Sarah");
 
 Then it will send 3 HTTP requests and only 1 will be said by SARAH. It's because the TTS requests are ignored when SARAH is currently speaking.
 
-From SARAH V3.0 it's possible to change this behavior with cascading calls:
+From SARAH V3.0 it's possible to change this behavior with cascading calls (=asynchronous):
 ```javascript
 SARAH.speak("Hello", function(){
   SARAH.speak("world", function(){
