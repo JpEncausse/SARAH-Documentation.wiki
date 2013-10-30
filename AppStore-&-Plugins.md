@@ -6,7 +6,7 @@ Official plugins are available from Application Store. [Here is the list](http:/
 
 * Open web interface ([http://127.0.0.1:8080](http://127.0.0.1:8080))
 * Go to 'Store' (top menu)
-* Install the required plugins
+* Install the required plugins (try again and again if it fails)
 * Restart NodeJS
 
 ### Manual
