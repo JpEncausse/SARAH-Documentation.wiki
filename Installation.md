@@ -28,9 +28,16 @@ The Kinect is provided with the Xbox 360 or can be bought separately. This devic
 
 If you use a Kinect you'll need to download and install [Kinect SDK and Language pack](http://www.microsoft.com/en-us/kinectforwindows/develop/developer-downloads.aspx) (search for "Latest Kinect for Windows SDK" in the page, and "Kinect for Windows Language Packs" in the "Language Packs" section)
 
-### Log2Console
+### Logs
+
+Logs are written in daily files `bin/date-*.log`. Because DropBox take 15% CPU while syncing the log path can be commented when everythings works.
+
+    ; Log file path (default "${basedir}/${shortdate}.log")
+    logfile=${basedir}/${shortdate}.log
 
 You can debug SARAH using the `Log2Console`. To open it, right click on the house icon available close to the Windows clock.
+
+**Log2Console**
 
 You'll need to configure Log2Console. After opening it:
 
