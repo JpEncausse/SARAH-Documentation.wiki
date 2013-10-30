@@ -1,1 +1,105 @@
-TBW
+The [FAQ in French is here](http://encausse.wordpress.com/s-a-r-a-h/s-a-r-a-h-foire-aux-questions/).
+
+### How to help ?
+
+* Talk on Social Networks, Blogs, Comments
+* Show SARAH to friends
+* Build new plugins
+
+### Where is Help ?
+
+* In this FAQ
+* In [Documentation](http://encausse.wordpress.com/s-a-r-a-h/s-a-r-a-h-documentation/) (FR)
+* In Plugin's documentation
+* On [GitHub Wiki](https://github.com/JpEncausse/SARAH-Documentation/wiki)
+* On [GooglePlus](https://plus.google.com/u/0/communities/105964514508504667709)
+
+### What are requirement ?
+
+* See [requirement](https://github.com/JpEncausse/SARAH-Documentation/wiki/Requirement)
+* Windows 7 ou 8
+* A microphone or Kinect
+* Internet
+
+### I do not have Kinect ?
+
+* It works with simple microphone
+* Gesture, Face, QRCode, ... recognition require a Kinect
+
+### I do not have Home Automation ?
+
+* SARAH trigger script not dedicated to Home Automation
+* Script can scrap Internet
+* Script can trigger Internet of Things
+* Some script are periodical (CRON)
+
+### What SARAH means ? SIRI ?
+
+* S.A.R.A.H. = Self Actuated Residential Automated Habitat
+* From TV Show Eureka
+
+### How to install SARAH ?
+
+* See [Getting Started](http://encausse.wordpress.com/2013/05/02/sarah-getting-started/) (FR)
+* See [Getting Started](https://github.com/JpEncausse/SARAH-Documentation/wiki/Installation) (Wiki)
+
+### What language SARAH is speaking ?
+
+* Works in one language (defined in custom.ini)
+* 95% of plugin's grammar is in Freanch
+* Do not forget to install Windows and Kinect Language Pack in the target language
+
+### How to make a plugin ?
+
+* Read article « [Mon premier plugin](http://encausse.wordpress.com/2013/05/02/sarah-mon-premier-module/) »
+* Read [documentation]() (wiki)
+* Look at the other plugins
+
+
+### What are plugin's file path ?
+
+* plugins/{name}/{plugin}.js (script ou phantomjs)
+* plugins/{name}/{plugin}.prop (propriétés)
+* plugins/{name}/{plugin}.xml (grammaire)
+* plugins/{name}/{plugin}.gesture (gesture)
+* plugins/{name}/index.html (body html du plugin)
+* Anything else ...
+
+### How to use QRCode ?
+
+* Build and Print a QRCode from [ZXing](http://zxing.appspot.com/generator).
+* Set a plugin's URL
+* Show QRCode to Kinect (+/- 80cm)
+
+### How to split SARAH on computers ?
+
+* See [documentation](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server) (wiki)
+
+### Why Windows, Kinect and C# ?
+
+* It works very well
+* It has the best ROI
+* Kinect is amazing
+* See also [Microsoft vs Google](http://encausse.wordpress.com/2013/05/23/sarah-google-vs-microsoft/)
+
+
+### Why not SaaS ?
+
+* Security reason (CSRF, Users, DDoS, ...)
+* Local network request (no proxies)
+* Local process .exe
+* I18N
+
+### What is the scope of SARAH ?
+
+* Do things simple
+* Do LEGO with existing components (no research)
+* Learn & have fun
+
+### What's next ?
+
+* I do not want to make a Startup
+* I want to change the world and do cool things
+* It's also a skill check and a way to learn many things 
+
+May be one day Microsoft, Google, Withings, ... will look at SARAH
