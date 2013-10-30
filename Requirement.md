@@ -1,5 +1,7 @@
 ## Speech Recognition
 
+Why Kinect ? Why not an other microphone ? It should works but Kinect has the best ROI. Here is an [explanation why](http://encausse.wordpress.com/2013/05/19/thevoice/)
+
 * Microphone
 * Kinect XBox 360
 * Kinect for Windows
@@ -7,8 +9,11 @@
 
 ## Operating System
 
+Why Windows ? Why Microsoft Speech Recognition ? Because it's the best and other Kinect features are amazing. Here is an [explanation why](http://encausse.wordpress.com/2013/05/23/sarah-google-vs-microsoft/). 
+
 * Windows 7 32/64bit
 * Windows 8 32/64bit
+* Windows 8.1 32/64bit
 
 ### Server
 
@@ -41,5 +46,4 @@ Sample benchmarks to find a good hardware/software configuration.
 * Kinect Speech Recognition 5%
 * Kinect All 50% (down to 30% in standby mode)
 * Rainmeter (JARVIS) 15%
-
 
