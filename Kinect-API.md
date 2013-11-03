@@ -92,6 +92,10 @@ Check all gestures described in plugins/*.gesture then fire HTTP Request. The re
     ; Start gesture in StandBy mode (waiting for voice command)
     gestureSB=false
 
+### Usage
+
+[TBW.](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/)
+
 ## Facial Recognition
 
 * Use: Color Frame
