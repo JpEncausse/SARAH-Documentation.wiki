@@ -109,6 +109,8 @@ It's still possible to use `SARAH.shutUp()` at any time to stop SARAH for speaki
 This function will play a sound file. The sounds can be parallelized.
 However there is a timeout after 2 minutes that will automatically stop the playing.
 
+Regarding the **WAV file**, it must be a 88 kb/s encoded file (the 64 kb/s won't work).
+
 <a name="SARAH_pause"></a>
 ## SARAH.pause(file)
 
