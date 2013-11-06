@@ -33,20 +33,22 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 | [SARAH.play()](#SARAH_play)	   | play=...         | File.mp3 to play |
 | [SARAH.pause()](#SARAH_pause)	   | pause=...        | File.mp3 to stop |
 | SARAH.keyText()  | keyText=...      | Text to type |
+| [SARAH.runApp()](#SARAH_runApp)   | run=...&runp=... | Application path to run and parameters |
+| SARAH.activate() | activate=...     | Application to put foreground |
+| SARAH.face()	   | face=...         | start/stop face recognition |
+| SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
+| *below the requests only* |         |                                |
+|                  | picture=...      | Take a picture, store it and return in response (only main Sensor)|
+|                  | height=...       | Return user height [based on it's forearm](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/skeleton.jpg) (value tts to speech) |
 |                  | keyUp=...        | Key to press |
 |                  | keyDown=...      | Key to press |
 |                  | keyPress=...     | Key to press |
 |                  | keyMod=...       | Key modifier |
-|                  | status=...       | speaking if speaking |
-| [SARAH.runApp()](#SARAH_runApp)   | run=...&runp=... | Application path to run and parameters |
-| SARAH.activate() | activate=...     | Application to put foreground |
+|                  | status=...       | returns "speaking" if SARAH is currently speaking |
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
 |                  | listen=...       | Start / Stop listening |
 |                  | context=...      | Activate context grammar |
-| SARAH.face()	   | face=...         | start/stop face recognition |
-| SARAH.gesture()  | gesture=...      | start/stop gesture recognition |
-|                  | picture=...      | Take a picture, store it and return in response (only main Sensor)|
-|                  | height=...       | Return user height [based on it's foream](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/skeleton.jpg) (value tts to speech) |
+
 
 <a name="SARAH_exists"></a>
 ## SARAH.exists(module)
@@ -96,6 +98,8 @@ SARAH.speak("Hello", function(){
 ```
 
 It's still possible to use `SARAH.shutUp()` at any time to stop SARAH for speaking.
+
+**Note** - you can check the status of SARAH in sending the request `http://127.0.0.1:8888/?status=true` : if it returns `speaking` then it means SARAH is current speaking, otherwise it returns nothing.
 
 <a name="SARAH_play"></a>
 ## SARAH.play(file)
