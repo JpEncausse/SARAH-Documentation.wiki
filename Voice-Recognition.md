@@ -245,3 +245,24 @@ The File Watcher will monitor the /audio folder. Append files will be recognize.
 
     ; Path to audio folder to watch
     audio=audio
+
+## Emulate Recognition
+
+The framework provides, **For Kinect**, a way to compare given text with clent's grammar. The text is compared using phonetical meaning.
+
+    http://127.0.0.1:8888?emulate=text to recognize
+
+For instance, the Android App perform a local speech to text, then send the it to client checking grammars. 
+
+
+
+
+
+
+
+
+
+
+
+
+
