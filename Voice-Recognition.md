@@ -222,6 +222,8 @@ A mâle have a pitch between 100 and 200. A female have a pitch above 200. The p
 
 # Speech Engine
 
+See also all [HTTP Parameters](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API-%28SARAH-Singleton%29#http-functions)  to control all client features.
+
 ## RTP Server
 
 The RTP Server listen and recognize  incoming audio throught the network. Here is the ffmpeg commande line to stream audio Kinect to Kinect.
@@ -248,12 +250,11 @@ The File Watcher will monitor the /audio folder. Append files will be recognize.
 
 ## Emulate Recognition
 
-The framework provides, **For Kinect**, a way to compare given text with clent's grammar. The text is compared using phonetical meaning.
+The framework provides, **for Kinect**, a way to compare given text with clent's grammar. The text is compared using phonetical meaning.
 
     http://127.0.0.1:8888?emulate=text to recognize
 
 For instance, the Android App perform a local speech to text, then send the it to client checking grammars. 
-
 
 
 
