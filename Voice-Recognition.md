@@ -264,5 +264,3 @@ For instance, the Android App perform a local speech to text, then send the it t
 
 
 
-
-
