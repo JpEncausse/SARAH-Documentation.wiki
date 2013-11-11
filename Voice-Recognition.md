@@ -219,10 +219,9 @@ A mâle have a pitch between 100 and 200. A female have a pitch above 200. The p
     ; Pitch delta to define a voice
     pitch=30
 
-
 # Speech Engine
 
-See also all [HTTP Parameters](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API-%28SARAH-Singleton%29#http-functions)  to control all client features.
+See also all [HTTP Parameters](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API-%28SARAH-Singleton%29#http-functions)  to control all client features. For instance the `listen` parameter can switch on/off listening.
 
 ## RTP Server
 
@@ -255,7 +254,6 @@ The framework provides, **for Kinect**, a way to compare given text with clent's
     http://127.0.0.1:8888?emulate=text to recognize
 
 For instance, the Android App perform a local speech to text, then send the it to client checking grammars. 
-
 
 
 
