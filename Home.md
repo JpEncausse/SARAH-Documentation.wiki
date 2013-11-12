@@ -7,7 +7,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * Talk about S.A.R.A.H. every where
 * Make new [cool plugins](http://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/plugins/index.html)
 * Have fun !
-* [FAQ](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
+
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * [Microphone](https://github.com/JpEncausse/SARAH-Documentation/wiki/Microphone)
 * [Voice TTS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-TTS)
 * [AppStore & Plugins] (https://github.com/JpEncausse/SARAH-Documentation/wiki/AppStore & Plugins)
-
+* [Frequently asked questions](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
 
 ## Technical details
 
