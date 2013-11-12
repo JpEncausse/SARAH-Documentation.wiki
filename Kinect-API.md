@@ -106,14 +106,21 @@ Gesture are described in an XML file named `{plugin}.gesture`. Gesture recogniti
 </gesture>
 ```
 
-Limitations:
+**Limitations:**
    * Do not overlap gesture
    * Multiple `component` in a gesture is complicated to perform
    * Use gesture plugin to trigger rules if possible
 
 ![gesture schema](https://dl.dropbox.com/u/255810/Encausse.net/Sarah/skeleton.png)
 
-See also:
+
+**Troubleshooting:**
+
+Debug is complicated, use logs to see when a request is sent.
+
+Sometimes Kinect is too smart and messed up skeleton. The `gestureFix` check if foot and head are too close.
+
+**See also:**
    * [SARAH: Reconnaissance gestuelle](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/) 
 
 
