@@ -32,9 +32,9 @@ Several plugins are already available (thanks to the community). They can be bui
 
 * [GitHub Repository](https://github.com/JpEncausse/WSRNodeJS)
 * Plugin Architecture
-* [JavaScript API (_SARAH Singleton_)](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API-%28SARAH-Singleton%29)
+    * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API-%28SARAH-Singleton%29)
 * Rule Engine
-* Technical Plugin
+* How To
 
 ### Client API (C#)
 
