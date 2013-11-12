@@ -58,7 +58,7 @@ To use SARAH in an other language:
 
 The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible Markup Language (XML) elements and attributes, as specified in the [World Wide Web Consortium (W3C) Speech Recognition Grammar Specification (SRGS) Version 1.0](http://www.w3.org/TR/speech-grammar/). These XML elements and attributes represent the rule structures that define the words or phrases (commands) recognized by speech recognition engines.
 
-```xml
+``` xml
 <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleTime" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
   <rule id="ruleTime" scope="public">
     <example>Sarah il est quelle heure ?</example>
@@ -83,7 +83,7 @@ The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.asp
 ## HTTP Request
 
 **SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
-```xml
+``` xml
 <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleMeteo" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
   <rule id="ruleMeteo" scope="public">
     <example>Sarah quelle est la météo pour demain ?</example>
@@ -118,7 +118,8 @@ This will send the given request:
     http://127.0.0.1:8080/sarah/phantom/meteo?date=1
 
 And logs the given Semantics:
-```xml
+
+``` xml
 <SML text="Sarah quelle est la météo aujourd'hui" utteranceConfidence="0.855" confidence="0.855">
   <action confidence="0.998" uri="http://127.0.0.1:8080/sarah/phantom/meteo">
     <date confidence="0.998">1</date>
@@ -132,14 +133,16 @@ And logs the given Semantics:
 * Actions must follow HTTP encoding
 
 Example of encoding both values:
-```xml
+
+``` xml
 <tag>out.action.param1=encodeURIComponent("Sam &amp; Max")</tag>
 ```
 
 ## Attributes
 
 **SARAH improve Microsoft Grammar with custom attributes**. Like **uri** these attributes trigger instant behavior:
-```xml
+
+``` xml
 <tag>out.action._attributes.tts="Bonjour le monde";</tag>
 ```
 
@@ -210,7 +213,8 @@ The Microsoft &lt;ruleref special="GARBAGE" /&gt; tag is used to bypass unknown 
 Value of dictation attribute can be true/false or the language to detect en-US. 
 
 The server script must parse the given string to guess words between "recherche" and "wikipedia"
-```javasccript
+
+``` javasccript
 exports.action = function(data, callback, config, SARAH){
   var search = data.dictation;
   var rgxp = /Sarah recherche (.+) (sur)* Wikipedia/i
