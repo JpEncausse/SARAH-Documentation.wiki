@@ -46,6 +46,14 @@ Set property `only` to `true` to disactivate all other Kinect features and impro
     directory1=macros 
     directory2=plugins
 
+## Setup other language
+
+To use SARAH in an other language:
+
+* Set speech engine language: `language=en-US`
+* Copy and rename `grammar.xml` into `grammar_en_US.xml` (convention)
+* Translate commands and set attribute `xml:lang="en-US"`
+
 # Grammar
 
 The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible Markup Language (XML) elements and attributes, as specified in the [World Wide Web Consortium (W3C) Speech Recognition Grammar Specification (SRGS) Version 1.0](http://www.w3.org/TR/speech-grammar/). These XML elements and attributes represent the rule structures that define the words or phrases (commands) recognized by speech recognition engines.
@@ -254,8 +262,6 @@ The framework provides, **for Kinect**, a way to compare given text with clent's
     http://127.0.0.1:8888?emulate=text to recognize
 
 For instance, the Android App perform a local speech to text, then send the it to client checking grammars. 
-
-
 
 
 
