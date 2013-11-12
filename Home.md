@@ -20,8 +20,8 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 
 * [Requirement](https://github.com/JpEncausse/SARAH-Documentation/wiki/Requirement)
 * [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture)
-    * [Client](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrkinect---wsrmicro-client)
-    * [Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrnodejs-server)
+    * [Client components](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrkinect---wsrmicro-client)
+    * [Server components](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrnodejs-server)
     * [Splitting Client vs Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server)
 * WSRCamera
 * [FAQ](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
