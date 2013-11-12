@@ -35,6 +35,7 @@ Several plugins are already available (thanks to the community). They can be bui
 ### Server API (NodeJS)
 
 * [GitHub Repository](https://github.com/JpEncausse/WSRNodeJS)
+* HTTP Server
 * Plugin Architecture
     * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API-%28SARAH-Singleton%29)
 * Rule Engine
