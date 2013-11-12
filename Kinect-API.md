@@ -72,7 +72,7 @@ Seek for QRCode in color frame every N milliseconds. Send URI using HTTP Request
 * **Use**: Skeleton Frame
 * **Module**: Gesture
 
-Check all gestures described in plugins/*.gesture then fire HTTP Request. The recognition is skipped if the skeleton is messed up.
+Check all gestures described in `plugins/*.gesture` then fire HTTP Request. The recognition is skipped if the skeleton is messed up.
    * Keep track of skeleton height
    * Keep track of head location
 
@@ -110,6 +110,8 @@ Limitations:
    * Do not overlap gesture
    * Multiple `component` in a gesture is complicated to perform
    * Use gesture plugin to trigger rules if possible
+
+![gesture schema](https://dl.dropbox.com/u/255810/Encausse.net/Sarah/skeleton.png)
 
 See also:
    * [SARAH: Reconnaissance gestuelle](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/) 
