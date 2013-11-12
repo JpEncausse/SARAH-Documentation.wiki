@@ -59,22 +59,22 @@ To use SARAH in an other language:
 The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible Markup Language (XML) elements and attributes, as specified in the [World Wide Web Consortium (W3C) Speech Recognition Grammar Specification (SRGS) Version 1.0](http://www.w3.org/TR/speech-grammar/). These XML elements and attributes represent the rule structures that define the words or phrases (commands) recognized by speech recognition engines.
 
 ```xml
-    <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleTime" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
-      <rule id="ruleTime" scope="public">
-        <example>Sarah il est quelle heure ?</example>
-        <item>Sarah</item>
-        <one-of>
-          <item>il est quelle heure</item>
-          <item>quelle heure est il</item>
-        </one-of>
-        <item repeat="0-1">
-          <one-of>
-            <item>à NewYork</item>
-            <item>à Paris</item>
-          </one-of>
-        </item>
-      </rule>
-    </grammar>
+<grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleTime" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
+  <rule id="ruleTime" scope="public">
+    <example>Sarah il est quelle heure ?</example>
+    <item>Sarah</item>
+    <one-of>
+      <item>il est quelle heure</item>
+      <item>quelle heure est il</item>
+    </one-of>
+    <item repeat="0-1">
+      <one-of>
+        <item>à NewYork</item>
+        <item>à Paris</item>
+      </one-of>
+    </item>
+  </rule>
+</grammar>
 ```
 
 The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.aspx) describe Microsoft implementation. Here is a [Solitaire card game example](http://msdn.microsoft.com/en-us/library/hh378351.aspx).
@@ -84,29 +84,29 @@ The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.asp
 
 **SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
 ```xml
-    <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleMeteo" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
-      <rule id="ruleMeteo" scope="public">
-        <example>Sarah quelle est la météo pour demain ?</example>
-        <tag>out.action=new Object(); </tag>
+<grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleMeteo" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
+  <rule id="ruleMeteo" scope="public">
+    <example>Sarah quelle est la météo pour demain ?</example>
+    <tag>out.action=new Object(); </tag>
      
-        <item>Sarah</item>
-        <one-of>
-          <item>quelle est la météo</item>
-          <item>est-ce qu'il pleut</item>
-          <item>comment dois-je m'habiller</item>
-        </one-of>
+    <item>Sarah</item>
+    <one-of>
+      <item>quelle est la météo</item>
+      <item>est-ce qu'il pleut</item>
+      <item>comment dois-je m'habiller</item>
+    </one-of>
  
-        <item repeat="0-1">
-          <one-of>
-            <item>aujourd'hui<tag>out.action.date="1";</tag></item>
-            <item>en ce moment<tag>out.action.date="1";</tag></item>
-            <item>après demain<tag>out.action.date="4";</tag></item>
-          </one-of>
-        </item>
+    <item repeat="0-1">
+      <one-of>
+        <item>aujourd'hui<tag>out.action.date="1";</tag></item>
+        <item>en ce moment<tag>out.action.date="1";</tag></item>
+        <item>après demain<tag>out.action.date="4";</tag></item>
+      </one-of>
+    </item>
      
-        <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/phantom/meteo";</tag>
-      </rule> 
-    </grammar>
+    <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/phantom/meteo";</tag>
+  </rule> 
+</grammar>
 ```
 
 An object named **action** is created. 
@@ -118,13 +118,13 @@ This will send the given request:
     http://127.0.0.1:8080/sarah/phantom/meteo?date=1
 
 And logs the given Semantics:
-
-    <SML text="Sarah quelle est la météo aujourd'hui" utteranceConfidence="0.855" confidence="0.855">
-      <action confidence="0.998" uri="http://127.0.0.1:8080/sarah/phantom/meteo">
-        <date confidence="0.998">1</date>
-      </action>
-    </SML>
-
+```xml
+<SML text="Sarah quelle est la météo aujourd'hui" utteranceConfidence="0.855" confidence="0.855">
+  <action confidence="0.998" uri="http://127.0.0.1:8080/sarah/phantom/meteo">
+    <date confidence="0.998">1</date>
+  </action>
+</SML>
+```
 
 ### Troubleshooting
 
@@ -132,15 +132,16 @@ And logs the given Semantics:
 * Actions must follow HTTP encoding
 
 Example of encoding both values:
-
-    <tag>out.action.param1=encodeURIComponent("Sam &amp; Max")</tag>
-
+```xml
+<tag>out.action.param1=encodeURIComponent("Sam &amp; Max")</tag>
+```
 
 ## Attributes
 
 **SARAH improve Microsoft Grammar with custom attributes**. Like **uri** these attributes trigger instant behavior:
-
-    <tag>out.action._attributes.tts="Bonjour le monde";</tag>
+```xml
+<tag>out.action._attributes.tts="Bonjour le monde";</tag>
+```
 
 ### List
 
@@ -195,32 +196,33 @@ Microsoft Grammar are very efficient but use closed statement. In real life, som
 > SARAH recherche * sur Wikipedia
 
 The Microsoft &lt;ruleref special="GARBAGE" /&gt; tag is used to bypass unknown audio between 2 known word. Then the attribute dictation will send this audio to Google "Speech to text".
-
-    <tag>out.action=new Object(); </tag>
+```xml
+<tag>out.action=new Object(); </tag>
     
-    <item>Sarah recherche</item>
-    <ruleref special="GARBAGE" />
-    <item>wikipedia</item>
+<item>Sarah recherche</item>
+<ruleref special="GARBAGE" />
+<item>wikipedia</item>
     
-    <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/dictionary";</tag>
-    <tag>out.action._attributes.dictation="true";</tag>
+<tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/dictionary";</tag>
+<tag>out.action._attributes.dictation="true";</tag>
+```
 
 Value of dictation attribute can be true/false or the language to detect en-US. 
 
 The server script must parse the given string to guess words between "recherche" and "wikipedia"
+```javasccript
+exports.action = function(data, callback, config, SARAH){
+  var search = data.dictation;
+  var rgxp = /Sarah recherche (.+) (sur)* Wikipedia/i
 
-    exports.action = function(data, callback, config, SARAH){
-      var search = data.dictation;
-      var rgxp = /Sarah recherche (.+) (sur)* Wikipedia/i
-
-      var match = search.match(rgxp);
-      if (!match || match.length <= 1){
-        return callback({'tts': "Je ne comprends pas"});
-      }
-      search = match[1];
-      ...
-    }
-
+  var match = search.match(rgxp);
+  if (!match || match.length <= 1){
+    return callback({'tts': "Je ne comprends pas"});
+  }
+  search = match[1];
+  ...
+}
+```
 ## Pitch
 
 Audio of each speech recognition is processed to compute pitches. An average pitch is computed by ProfileManager to recognize people.
@@ -265,9 +267,3 @@ The framework provides, **for Kinect**, a way to compare given text with clent's
     http://127.0.0.1:8888?emulate=text to recognize
 
 For instance, the Android App perform a local speech to text, then send the it to client checking grammars. 
-
-
-
-
-
-
