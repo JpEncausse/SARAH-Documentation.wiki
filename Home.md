@@ -7,6 +7,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * Talk about S.A.R.A.H. every where
 * Make new [cool plugins](http://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/plugins/index.html)
 * Have fun !
+* [FAQ](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
 
 ## Getting Started
 
@@ -24,7 +25,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
     * [Server components](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrnodejs-server)
     * [Splitting Client vs Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server)
 * WSRCamera
-* [FAQ](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
+
 
 
 ## Core API
