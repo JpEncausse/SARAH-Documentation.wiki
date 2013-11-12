@@ -48,6 +48,9 @@ Here is a list of files for client and server
     ; NodeJS server port
     port=8080
 
+    ; Client identifier
+    id=SARAH1
+
 ## Server
 
 **custom.prop** require address of Client. There is no clean way to handle multiple client at the moment.
@@ -57,5 +60,4 @@ Here is a list of files for client and server
     },
 
 The Hologram EJS File must be configured to use Client WebSocket Address
-
 
