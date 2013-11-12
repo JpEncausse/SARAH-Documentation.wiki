@@ -118,6 +118,14 @@ Gesture are described in an XML file named `{plugin}.gesture`. Gesture recogniti
 
 Debug is complicated, use logs to see when a request is sent. Sometimes Kinect is too smart and messed up skeleton. The `gestureFix` check if foot and head are too close.
 
+**Height**
+
+The gesture manager try to guess user height based on it's forearm.
+
+**Head position**
+
+The gesture manager store latest X,Y,Z head location.
+
 **See also:**
    * [SARAH: Reconnaissance gestuelle](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/) 
 
