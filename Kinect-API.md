@@ -116,9 +116,7 @@ Gesture are described in an XML file named `{plugin}.gesture`. Gesture recogniti
 
 **Troubleshooting:**
 
-Debug is complicated, use logs to see when a request is sent.
-
-Sometimes Kinect is too smart and messed up skeleton. The `gestureFix` check if foot and head are too close.
+Debug is complicated, use logs to see when a request is sent. Sometimes Kinect is too smart and messed up skeleton. The `gestureFix` check if foot and head are too close.
 
 **See also:**
    * [SARAH: Reconnaissance gestuelle](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/) 
