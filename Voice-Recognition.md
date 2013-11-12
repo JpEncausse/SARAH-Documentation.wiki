@@ -58,6 +58,7 @@ To use SARAH in an other language:
 
 The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible Markup Language (XML) elements and attributes, as specified in the [World Wide Web Consortium (W3C) Speech Recognition Grammar Specification (SRGS) Version 1.0](http://www.w3.org/TR/speech-grammar/). These XML elements and attributes represent the rule structures that define the words or phrases (commands) recognized by speech recognition engines.
 
+```xml
     <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleTime" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
       <rule id="ruleTime" scope="public">
         <example>Sarah il est quelle heure ?</example>
@@ -74,6 +75,7 @@ The Microsoft Speech Platform SDK 11 supports grammar files that use Extensible 
         </item>
       </rule>
     </grammar>
+```
 
 The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.aspx) describe Microsoft implementation. Here is a [Solitaire card game example](http://msdn.microsoft.com/en-us/library/hh378351.aspx).
 
@@ -81,7 +83,7 @@ The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.asp
 ## HTTP Request
 
 **SARAH improve Microsoft Grammar with HTTP Parameters.** When an XML element is matching the linked <tag> is executed.
-
+```xml
     <grammar version="1.0" xml:lang="fr-FR" mode="voice" root="ruleMeteo" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
       <rule id="ruleMeteo" scope="public">
         <example>Sarah quelle est la météo pour demain ?</example>
@@ -105,6 +107,7 @@ The [MSDN Grammar Elements](http://msdn.microsoft.com/en-us/library/hh378341.asp
         <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/phantom/meteo";</tag>
       </rule> 
     </grammar>
+```
 
 An object named **action** is created. 
 * Each object linked to action will be an HTTP request parameter. (e.g. _out.action.date="1";_)
@@ -262,7 +265,6 @@ The framework provides, **for Kinect**, a way to compare given text with clent's
     http://127.0.0.1:8888?emulate=text to recognize
 
 For instance, the Android App perform a local speech to text, then send the it to client checking grammars. 
-
 
 
 
