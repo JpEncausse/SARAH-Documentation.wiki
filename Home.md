@@ -14,7 +14,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * [Microphone](https://github.com/JpEncausse/SARAH-Documentation/wiki/Microphone)
 * [Voice TTS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-TTS)
 * [AppStore & Plugins] (https://github.com/JpEncausse/SARAH-Documentation/wiki/AppStore & Plugins)
-* [Client vs Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server)
+
 
 ## Technical details
 
@@ -22,6 +22,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 * [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture)
     * [Client](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrkinect---wsrmicro-client)
     * [Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrnodejs-server)
+    * [Client vs Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server)
 * WSRCamera
 * [FAQ](https://github.com/JpEncausse/SARAH-Documentation/wiki/FAQ)
 
