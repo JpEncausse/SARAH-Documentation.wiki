@@ -93,9 +93,21 @@ Check all gestures described in plugins/*.gesture then fire HTTP Request. The re
     ; Start gesture in StandBy mode (waiting for voice command)
     gestureSB=false
 
-### Usage
+### Grammar
 
-[TBW.](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/)
+Gesture are described in an XML file named `{plugin}.gesture`. Gesture recognition is performed by checking 3D position of 2 joints with each other. 
+
+    <gesture description="Swipe Left" maxExecutionTime="1000" url="http://127.0.0.1:8080/sarah/gesture?g=7">
+        <component firstJoint="WristRight"  secondJoint="Spine"  beginningRelationship="RightOf"  endingRelationship="LeftOf" />
+    </gesture>
+
+
+Limitations:
+   * 
+
+See also:
+   * [SARAH: Reconnaissance gestuelle](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/) 
+
 
 ## Facial Recognition
 
