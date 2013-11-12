@@ -104,7 +104,9 @@ Gesture are described in an XML file named `{plugin}.gesture`. Gesture recogniti
 ```
 
 Limitations:
-   * 
+   * Do not overlap gesture
+   * Multiple gesture are complicated
+   * When possible use gesture plugin to trigger rules
 
 See also:
    * [SARAH: Reconnaissance gestuelle](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/) 
