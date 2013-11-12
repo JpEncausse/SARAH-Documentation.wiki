@@ -98,15 +98,18 @@ Check all gestures described in plugins/*.gesture then fire HTTP Request. The re
 Gesture are described in an XML file named `{plugin}.gesture`. Gesture recognition is performed by checking 3D position of 2 joints with each other. 
 
 ``` xml
-    <gesture description="Swipe Left" maxExecutionTime="1000" url="http://127.0.0.1:8080/sarah/gesture?g=7">
-        <component firstJoint="WristRight"  secondJoint="Spine"  beginningRelationship="RightOf"  endingRelationship="LeftOf" />
-    </gesture>
+<gesture description="Hands Up" maxExecutionTime="1500" url="http://127.0.0.1:8080/sarah/gesture?g=5">
+  <component firstJoint="WristLeft"      beginningRelationship="BelowAndLeft"  
+             secondJoint="ShoulderLeft"  endingRelationship="AboveAndLeft" />
+  <component firstJoint="WristRight"     beginningRelationship="BelowAndRight" 
+             secondJoint="ShoulderRight" endingRelationship="AboveAndRight" />
+</gesture>
 ```
 
 Limitations:
    * Do not overlap gesture
-   * Multiple gesture are complicated
-   * When possible use gesture plugin to trigger rules
+   * Multiple `component` in a gesture is complicated to perform
+   * Use gesture plugin to trigger rules if possible
 
 See also:
    * [SARAH: Reconnaissance gestuelle](http://encausse.wordpress.com/2012/10/08/s-a-r-a-h-allier-le-geste-a-la-parole/) 
