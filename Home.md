@@ -38,6 +38,7 @@ Several plugins are already available (thanks to the community). They can be bui
 * Plugin Architecture
    * Properties
    * JavaScript
+      * PhantomJS
       * CRON
 * HTTP Server
    * Documentation
