@@ -138,9 +138,19 @@ The `file` parameter must be the same used for `SARAH.play()`.
 
 ### Comments
 
-**This function doesn't work as excepted** and it's based on the C# function [Process.Start(processName, param)](http://msdn.microsoft.com/en-us/library/system.diagnostics.process.start.aspx).
+This function call the C# function [Process.Start(processName, param)](http://msdn.microsoft.com/en-us/library/system.diagnostics.process.start.aspx). Windows' rule: never use space or custom chars in path.
 
-If you want to launch/run an executable program, then use the below code:
+If you want to launch/run an executable program on **client** side:
+
+```javascript
+  // Lauching XBMC
+  SARAH.runApp('E:\\XBMC12\\XBMC.exe');
+
+  // Lauching Spotify with a song
+  SARAH.runApp('C:\\Program Files (x86)\\Spotify\\spotify.exe', '"spotify:track:6ilfuI7O1vUfKf4TQ9fJRb"');
+```
+
+If you want to launch/run an executable program on **server** side:
 ```javascript
 exports.action = function(data, callback, config, SARAH) {
   // see http://nodejs.org/api/child_process.html#child_process_child_process_exec_command_options_callback
