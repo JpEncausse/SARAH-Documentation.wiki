@@ -136,7 +136,7 @@ The gesture manager store latest X,Y,Z head location.
 * Module: Face
 * Library: [Emgu CV](http://www.emgu.com/wiki/index.php/Main_Page)
 
-This feature relies on 3 independant tasks.
+This feature relies on 3 independant tasks to optimize CPU.
 
 ### Detection
 
@@ -144,13 +144,11 @@ Use a HaarCascade algorithm to detect faces rectangle.
 
 ### Recognition
 
-Use EigenObjectRecognizer to compare matching faces with known database.
-
-The recognition task keep track of seen faces. An HTTP request is sent for each changes
+Use EigenObjectRecognizer to compare matching faces with known database. The recognition task keep track of seen faces in the ProfileManager.
 
 ### Trainning
 
-Save an image of a new trained face. The image name contains user id. A user can have multiple trained faces.
+Save an image of a new trained face in `profile/faces/*`. The image name contains user's id. A user can have multiple trained faces.
 
 ### Face Tracking
 
