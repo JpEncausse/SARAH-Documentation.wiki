@@ -51,31 +51,31 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 
 
 <a name="SARAH_exists"></a>
-## SARAH.exists(module)
+### SARAH.exists(module)
 
-### Parameters
+**Parameters**
 
 * {String} module : check if a module/phantom is available
 
-### Return
+**Return**
 
 If the module is available the function will return `true`, or `false` if it's not available.
 
-### Comments
+**Comments**
 
 From SARAH v2.8.
 
 Example: if you have the plugin "freebox" you can test `SARAH.exists("freebox")`.
 
 <a name="SARAH_speak"></a>
-## SARAH.speak(sentence, [callback])
+### SARAH.speak(sentence, [callback])
 
-### Parameters
+**Parameters**
 
 * {String} Sentence : this is the sentence that SARAH will say 
 * {Function} [callback] : (optional) this is a callback function that will be called when the sentence has been said
 
-### Comments
+**Comments**
 
 The call is synchronous if you don't use a second parameter. Examples:
 ```javascript
@@ -102,13 +102,13 @@ It's still possible to use `SARAH.shutUp()` at any time to stop SARAH for speaki
 **Note** - you can check the status of SARAH in sending the request `http://127.0.0.1:8888/?status=true` : if it returns `speaking` then it means SARAH is current speaking, otherwise it returns nothing.
 
 <a name="SARAH_play"></a>
-## SARAH.play(file)
+### SARAH.play(file)
 
-### Parameters
+**Parameters**
 
 * {String} file : relative path to a MP3 or WAV file (e.g. `media/song.mp3`), or a web URL (e.g. `http://www.site.com/file.mp3`)
 
-### Comments
+**Comments**
 
 This function will play a sound file. The sounds can be parallelized.
 However there is a timeout after 2 minutes that will automatically stop the playing.
@@ -116,27 +116,27 @@ However there is a timeout after 2 minutes that will automatically stop the play
 Regarding the **WAV file**, it must be a 88 kb/s encoded file (the 64 kb/s won't work).
 
 <a name="SARAH_pause"></a>
-## SARAH.pause(file)
+### SARAH.pause(file)
 
-### Parameters
+**Parameters**
 
 * {String} file : relative path to a MP3 or WAV file (e.g. `media/song.mp3`), or a web URL (e.g. `http://www.site.com/file.mp3`)
 
-### Comments
+**Comments**
 
 This function will stop/pause a sound that is currently playing.
 The `file` parameter must be the same used for `SARAH.play()`.
 
 <a name="SARAH_runApp"></a>
-## SARAH.runApp({run, [runp]})
+### SARAH.runApp({run, [runp]})
 
-### Parameters
+**Parameters**
 
 * {Object} the options
   + {String} run : the path to the program to execute
   + {String} [runp] : use this one to pass some parameters to the program
 
-### Comments
+**Comments**
 
 This function call the C# function [Process.Start(processName, param)](http://msdn.microsoft.com/en-us/library/system.diagnostics.process.start.aspx). Windows' rule: never use space or custom chars in path.
 
