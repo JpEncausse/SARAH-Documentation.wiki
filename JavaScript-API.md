@@ -50,7 +50,8 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 |                  | context=...      | Activate context grammar |
 
 
-<a name="SARAH_exists"></a>
+## JSDocs
+
 ### SARAH.exists(module)
 
 **Parameters**
