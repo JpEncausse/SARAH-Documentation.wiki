@@ -80,3 +80,14 @@ to :
             doAction(playvideo, xbmc_api_url, callback);
             break;
 ````````````
+
+###Exemple 2
+You want SARAH say "Goodby" (plugin "parle") when you tell her to quit (plugin "byebye")
+```javascript
+if(options.soundValue="veille"){
+	options.phrase="Goodby";
+}
+```
+That's all Folks! :)
+
+NOTE : Take care about current tts. If Sarah is currently speaking (because  of the "If" plugin), she cannot speak (tts of the "then" plugin) during the same time.
