@@ -19,7 +19,8 @@ You can add a rule which execute itself when a specific plugin is launched, and 
 NOTE : plugins needs arguments to run.
 If you have a look on the xml file of the "XBMC" plugin, you can see these arguments (in bold in code below)
 
-`````````xml...
+`````````xml
+...
 	<rule id="ruleXBMC_Telecommande" scope="public">
 		<example>SARAH musique suivante</example>
 		<tag>out.action=new Object(); </tag>
