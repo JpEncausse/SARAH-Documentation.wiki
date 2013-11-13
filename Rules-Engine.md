@@ -30,7 +30,7 @@ If you have a look on the xml file of the "XBMC" plugin, you can see these argum
 			<item>met la musique sur pause<tag>out.action.action="play"</tag><tag>out.action.xbmc="music" </tag></item>
 			<item>reprends la musique<tag>out.action.action="play"</tag><tag>out.action.xbmc="music" </tag></item>
 ...
-```````````
+``````````
 In the rule code (remember : under the "do" button!), theses arguments are all passed in an object named *options*.
 So you can do 2 things in the rule code :
 * test the arguments from the "If" module
