@@ -46,3 +46,13 @@ need 2 actions to run : "light" and "status".
 		<item>éteins la lumière<tag>out.action.light=true</tag><tag>out.action.status="off"</tag></item></item>
 	</one-of>
 ``````
+
+magine you want to turn the light on when you pause the video in xbmc : 
+````javascript
+if((options.xbmc=="video") && (options.action=="play")){
+	options.light=true;
+	options.status="on";
+}
+````
+Note : currently, the xbmc plugin cannot make difference between a "play" and a "pause" order.
+You need to add these order by changing the `out.action.action="playvideo"` and `out.action.action="play"` tags in the XBM. XML file AND in the XBMC.js file : just duplicate this lines :
