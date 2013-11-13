@@ -56,3 +56,27 @@ if((options.xbmc=="video") && (options.action=="play")){
 ````
 Note : currently, the xbmc plugin cannot make difference between a "play" and a "pause" order.
 You need to add these order by changing the `out.action.action="playvideo"` and `out.action.action="play"` tags in the XBM. XML file AND in the XBMC.js file : just duplicate this lines :
+
+``````javascript
+	case 'play':
+            doAction(play, xbmc_api_url, callback);
+            break;
+	case 'playvideo':
+            doAction(playvideo, xbmc_api_url, callback);
+            break;
+``````
+to : 
+````````````javascript
+	case 'play':
+            doAction(play, xbmc_api_url, callback);
+            break;
+	case 'playvideo':
+            doAction(playvideo, xbmc_api_url, callback);
+            break;
+	case 'pause':
+            doAction(play, xbmc_api_url, callback);
+            break;
+	case 'pausevideo':
+            doAction(playvideo, xbmc_api_url, callback);
+            break;
+````````````
