@@ -19,7 +19,7 @@ You can add a rule which execute itself when a specific plugin is launched, and 
 NOTE : plugins needs arguments to run.
 If you have a look on the xml file of the "XBMC" plugin, you can see these arguments (in bold in code below)
 
-`...
+`````````xml...
 	<rule id="ruleXBMC_Telecommande" scope="public">
 		<example>SARAH musique suivante</example>
 		<tag>out.action=new Object(); </tag>
@@ -29,7 +29,7 @@ If you have a look on the xml file of the "XBMC" plugin, you can see these argum
 			<item>met la musique sur pause<tag>out.action.action="play"</tag><tag>out.action.xbmc="music" </tag></item>
 			<item>reprends la musique<tag>out.action.action="play"</tag><tag>out.action.xbmc="music" </tag></item>
 ...
-  `
+``````````
 In the rule code (remember : under the "do" button!), theses arguments are all passed in an object named *options*.
 So you can do 2 things in the rule code :
 * test the arguments from the "If" module
@@ -38,32 +38,35 @@ So you can do 2 things in the rule code :
 ###Exemple 1 
  you have a module which can turn on and off the light and that this module
 need 2 actions to run : "light" and "status".
-`...
+````````xml
+...
 <tag>out.action=new Object(); </tag>
 <one-of>
 	<item>allume la lumière<tag>out.action.light=true</tag><tag>out.action.status="on"</tag></item>
 	<item>éteins la lumière<tag>out.action.light=true</tag><tag>out.action.status="off"</tag></item></item>
 </one-of>
-...`
+...````````
 
 Imagine you want to turn the light on when you pause the video in xbmc : 
-`
+````javascript
 if((options.xbmc=="video") && (options.action=="play")){
 	options.light=true;
 	options.status="on";
 }
-`
+````
 Note : currently, the xbmc plugin cannot make difference between a "play" and a "pause" order.
 You need to add these order by changing the `out.action.action="playvideo"` and `out.action.action="play"` tags in the XBM. XML file AND in the XBMC.js file : just duplicate this lines :
-`	case 'play':
+``````javascript
+	case 'play':
             doAction(play, xbmc_api_url, callback);
             break;
 	case 'playvideo':
             doAction(playvideo, xbmc_api_url, callback);
             break;
-`
+``````
 to : 
-`	case 'play':
+````````````javascript
+	case 'play':
             doAction(play, xbmc_api_url, callback);
             break;
 	case 'playvideo':
@@ -75,15 +78,15 @@ to :
 	case 'pausevideo':
             doAction(playvideo, xbmc_api_url, callback);
             break;
-`
+````````````
 
 ###Exemple 2
 You want SARAH say "Goodby" (plugin "parle") when you tell her to quit (plugin "byebye")
-`
+```javascript
 if(options.soundValue="veille"){
 	options.phrase="Goodby";
 }
-`
+```
 That's all Folks! :)
 
 NOTE : Take care about current tts. If Sarah is currently speaking (because  of the "If" plugin), she cannot speak (tts of the "then" plugin) during the same time.
