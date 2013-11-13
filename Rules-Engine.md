@@ -38,12 +38,10 @@ So you can do 2 things in the rule code :
 ###Exemple 1 
  you have a module which can turn on and off the light and that this module
 need 2 actions to run : "light" and "status".
-````````xml
-	...
+``````xml
 	<tag>out.action=new Object(); </tag>
 	<one-of>
 		<item>allume la lumière<tag>out.action.light=true</tag><tag>out.action.status="on"</tag></item>
 		<item>éteins la lumière<tag>out.action.light=true</tag><tag>out.action.status="off"</tag></item></item>
 	</one-of>
-	...
-````````
+``````
