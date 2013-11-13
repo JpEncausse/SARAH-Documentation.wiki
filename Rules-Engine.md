@@ -46,7 +46,8 @@ need 2 actions to run : "light" and "status".
 	<item>allume la lumière<tag>out.action.light=true</tag><tag>out.action.status="on"</tag></item>
 	<item>éteins la lumière<tag>out.action.light=true</tag><tag>out.action.status="off"</tag></item></item>
 </one-of>
-...````````
+...
+````````
 
 Imagine you want to turn the light on when you pause the video in xbmc : 
 ````javascript
