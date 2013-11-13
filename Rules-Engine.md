@@ -1,4 +1,3 @@
-Work in progress...
 
 ### "Modules" rule
 You can add a rule which execute itself when a specific plugin is launched, and after execution, the rule run another specific plugin, with options.
