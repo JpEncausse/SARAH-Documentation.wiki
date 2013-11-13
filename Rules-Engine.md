@@ -1,4 +1,3 @@
-
 ### "Modules" rule
 You can add a rule which execute itself when a specific plugin is launched, and after execution, the rule run another specific plugin, with options.
 
@@ -9,7 +8,7 @@ You can add a rule which execute itself when a specific plugin is launched, and 
 * type the code you want execute by clicking on the "do" (then do)
 * select the plugin you want the rule to run after each execution of the executing plugin (if)
 
-NOTE : plugins needs arguments to run.
+**NOTE** : plugins needs arguments to run.
 If you have a look on the xml file of the "XBMC" plugin, you can see these arguments (in bold in code below)
 
 
@@ -47,7 +46,7 @@ if((options.xbmc=="video") && (options.action=="play")){
 	options.status="on";
 }
 ````
-Note : currently, the xbmc plugin cannot make difference between a "play" and a "pause" order.
+**NOTE** : currently, the xbmc plugin cannot make difference between a "play" and a "pause" order.
 You need to add these order by changing the `out.action.action="playvideo"` and `out.action.action="play"` tags in the XBM. XML file AND in the XBMC.js file : just duplicate this lines :
 
 ``````javascript
@@ -81,11 +80,11 @@ You want SARAH say "Goodby" (plugin "parle") when you tell her to quit (plugin "
 	if(options.soundValue="veille"){ options.phrase="Goodby"; }
 `
 
-That's all Folks! :)
+_That's all Folks! :)_
 
-NOTE : Take care about current tts. If Sarah is currently speaking (because  of the "If" plugin), she cannot speak (tts of the "then" plugin) during the same time.
+**NOTE** : Take care about current tts. If Sarah is currently speaking (because  of the "If" plugin), she cannot speak (tts of the "then" plugin) during the same time.
+_Tweak_ : Use `SARAH.shutUp()` in your code to stop SARAH for speaking.
 
 ### "Filtres" rule
 You can execute a rule before or after each plugin execution.
 That's exactly the same that the "Modules" rules system, except you don't have to select a starting module.
-
