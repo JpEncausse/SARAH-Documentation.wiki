@@ -84,11 +84,9 @@ to :
 ###Exemple 2
 You want SARAH say "Goodby" (plugin "parle") when you tell her to quit (plugin "byebye")
 
-```javascript
-	if(options.soundValue="veille"){
-		options.phrase="Goodby";
-	}
-```
+`javascript
+	if(options.soundValue="veille"){ options.phrase="Goodby"; }
+`
 
 That's all Folks! :)
 
