@@ -1,11 +1,5 @@
 Work in progress...
 
-### "Filtres" rule
-You can execute a rule before or after each plugin execution.
-* Open web interface ([http://127.0.0.1:8080](http://127.0.0.1:8080))
-* Go to 'Règles' (left menu)
-* ...
-
 ### "Modules" rule
 You can add a rule which execute itself when a specific plugin is launched, and after execution, the rule run another specific plugin, with options.
 
@@ -91,3 +85,8 @@ You want SARAH say "Goodby" (plugin "parle") when you tell her to quit (plugin "
 That's all Folks! :)
 
 NOTE : Take care about current tts. If Sarah is currently speaking (because  of the "If" plugin), she cannot speak (tts of the "then" plugin) during the same time.
+
+### "Filtres" rule
+You can execute a rule before or after each plugin execution.
+That's exactly the same that the "Modules" rules system, except you don't have to select a starting module.
+
