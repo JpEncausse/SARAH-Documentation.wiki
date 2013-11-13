@@ -38,6 +38,7 @@ So you can do 2 things in the rule code :
 ###Exemple 1 
  you have a module which can turn on and off the light and that this module
 need 2 actions to run : "light" and "status".
+
 ``````xml
 	<tag>out.action=new Object(); </tag>
 	<one-of>
