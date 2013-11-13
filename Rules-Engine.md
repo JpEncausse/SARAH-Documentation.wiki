@@ -19,8 +19,8 @@ You can add a rule which execute itself when a specific plugin is launched, and 
 NOTE : plugins needs arguments to run.
 If you have a look on the xml file of the "XBMC" plugin, you can see these arguments (in bold in code below)
 
-``````````xml
-...
+
+````````
 	<rule id="ruleXBMC_Telecommande" scope="public">
 		<example>SARAH musique suivante</example>
 		<tag>out.action=new Object(); </tag>
@@ -29,8 +29,8 @@ If you have a look on the xml file of the "XBMC" plugin, you can see these argum
 			<item>remet la série<tag>out.action.action="playvideo"</tag><tag>out.action.xbmc="video" </tag></item>
 			<item>met la musique sur pause<tag>out.action.action="play"</tag><tag>out.action.xbmc="music" </tag></item>
 			<item>reprends la musique<tag>out.action.action="play"</tag><tag>out.action.xbmc="music" </tag></item>
-...
-``````````
+````````
+
 In the rule code (remember : under the "do" button!), theses arguments are all passed in an object named *options*.
 So you can do 2 things in the rule code :
 * test the arguments from the "If" module
