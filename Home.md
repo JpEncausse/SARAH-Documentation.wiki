@@ -45,7 +45,7 @@ Several plugins are already available (thanks to the community). They can be bui
    * Portlets
    * ThirdParty page
 * [Rules Engine] (https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine)
-* [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API-%28SARAH-Singleton%29)
+* [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
 * How To
    * Scheduling actions
 
