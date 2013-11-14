@@ -49,6 +49,7 @@ Several plugins are already available (thanks to the community). They can be bui
 * How To
    * Sending an HTTP Request
    * Scheduling actions
+   * Rewriting grammar
 
 ### Client API (C#)
 
