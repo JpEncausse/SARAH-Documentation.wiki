@@ -111,7 +111,7 @@ Gesture are described in an XML file named `{plugin}.gesture`. Gesture recogniti
    * Multiple `component` in a gesture is complicated to perform
    * Use gesture plugin to trigger rules if possible
 
-![gesture schema](https://dl.dropbox.com/u/255810/Encausse.net/Sarah/skeleton.png)
+![gesture schema](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/github/skeleton.png)
 
 
 **Troubleshooting:**
