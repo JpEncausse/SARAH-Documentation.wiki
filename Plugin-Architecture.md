@@ -162,7 +162,7 @@ scraper.scrap(url, options, function(options, results) {
 });
 ```
 
-The result can also be processed by NodeJS if a `{plugin}.node.js` is provided.
+The result can also be processed by NodeJS if a file `{plugin}.node.js` is provided.
 
 ``` javascript
 exports.after = function(options, results){
