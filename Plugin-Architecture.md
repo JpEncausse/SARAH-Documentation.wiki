@@ -105,7 +105,7 @@ This function can be used to initialize data, setup a server, etc ...
 A plugin can provide `speak()` function to override default tts or find an other way to perform text to speech. If `tts` is false then speech is canceled.
 
 ``` javascript
-exports.speak = function(tts){
+exports.speak = function(tts, SARAH){
   // your code here
   return tts;
 }
