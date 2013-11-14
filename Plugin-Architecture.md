@@ -93,6 +93,8 @@ exports.init = function(SARAH){
 }
 ```
 
+This function can be used to initialize data, setup a server, etc ...
+
 ## PhantomJS
 
 ## CRON
