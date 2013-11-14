@@ -35,11 +35,11 @@ Several plugins are already available (thanks to the community). They can be bui
 ### Server API (NodeJS)
 
 * [GitHub Repository](https://github.com/JpEncausse/WSRNodeJS)
-* Plugin Architecture
-   * Properties
-   * JavaScript
-      * PhantomJS
-      * CRON
+* [Plugin Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture)
+   * [Properties](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#properties)
+   * [JavaScript](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#javascript)
+      * [PhantomJS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#phantomjs)
+      * [CRON](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#cron)
 * HTTP Server
    * Documentation
    * Portlets
