@@ -48,8 +48,9 @@ Several plugins are already available (thanks to the community). They can be bui
 * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
 * How To
    * Sending an HTTP Request
-   * Scheduling actions
+   * Scraping with Cheerio or PhantomJS
    * Rewriting grammar
+   * Scheduling actions
 
 ### Client API (C#)
 
