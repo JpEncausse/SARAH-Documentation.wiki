@@ -126,4 +126,46 @@ The `task` parameter is a JSON object of the plugin's cron config.
 
 ## PhantomJS
 
-PhantomJS plugins works like Modules 
+PhantomJS plugins works like modules but are executed by PhantomJS to scrap a webpage. The URL to call that plugin is: `http://127.0.0.1:8080/sarah/phantom/{plugin}?{param}={value}`
+
+see also: [How to: Scraping with Cheerio or PhantomJS]()
+
+```
+{
+  "phantoms" : { 
+    "myplugin"  : {
+      "description": "Description of My Demo Plugin",
+      "version"    : "0.1"
+    }
+  }
+}
+```
+
+Remember this file is called by PhantomJS not NodeJS.
+
+``` javascript
+// Inject helper
+phantom.injectJs("../../script/lib/scraper.js");
+
+// Merge default options with querystring
+var options = {};
+scraper.setOptions(options);
+
+var url = 'http://path.to/page/to/scrap.php';
+
+// Scrap
+scraper.scrap(url, options, function(options, results) {
+   // >>> Your code here <<<
+   // >>> It is run into the webpage with jQuery <<<
+   var items = $('body').text() ; 
+   results.tts = items; // The object to return in callback()
+});
+```
+
+The result can also be processed by NodeJS if a `{plugin}.node.js` is provided.
+
+``` javascript
+exports.after = function(options, results){
+  // >>> Your code here <<<
+}
+```
