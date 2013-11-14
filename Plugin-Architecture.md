@@ -1,8 +1,97 @@
+This page describe some getting started infos with plugin architecture.
+
+see also: [Mon Premier Module](http://encausse.wordpress.com/2013/05/02/sarah-mon-premier-module/)
+
 # Properties
+
+Plugins must provide a JSON configuration file named `{plugin}.prop`. This file contains data to be used by plugin and overrided by users.
+
+```
+{
+  "modules" : { 
+    "myplugin"  : {
+      "description": "Description of My Demo Plugin",
+      "version"    : "0.1",
+      "token"      : "secret token",
+      "param"      : "some sample value"
+    }
+  }
+}
+```
+
+## Configuration
+
+Plugin's configuration must be edited online (http://127.0.0.1:8080). It will be saved and merged in `custom.prop`. So secret token stay stored in `custom.prop` of user's install.
+
+![Properties](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/github/plugin_properties.jpg)
+
+**Note:** Plugin's properties can also set x, y, w, h to layout portlets
 
 # JavaScript
 
-## Init
+Plugins must provide a JS file named `{plugin}.js`. This file contains the code to run for each HTTP request to: `http://127.0.0.1:8080/sarah/{plugin}?{param}={value}`
+
+The plugin must expose the following function:
+
+``` javascript
+exports.action = function(data, callback, config, SARAH){
+
+  // Narrow to plugiin's config
+  var config = config.modules.myplugin;
+  
+  // >>> your code here <<<
+
+  callback({'tts' : 'text to speech'});
+}
+```
+
+Here is a description of function's parameters:
+
+| Params           | Description     |
+| ---------------- | --------------- |
+| data             | JSON object with HTTP request parameters                   |
+| callback         | A function that MUST be called ONCE to release the request |
+| config           | The JSON config file                                       |
+| SARAH            | The Singleton entry to API                                 |
+
+### Callback
+
+The `callback` function MUST be called ONCE to release the HTTP request. The parameter is a JSON object that will be forward to caller and following plugins (using Rule Engine).
+
+If the caller is an HTTP request the parameter `tts` will be sent back and vocalized.
+
+### Scope
+
+The plugin can declare variable and utility function outside the export. It helps to get a more readable code.
+
+``` javascript
+exports.action = function(data, callback, config, SARAH){
+  var value = yourcodehere();
+  callback(value);
+}
+
+var yourcodehere = function(){
+  // your code here
+  cache = 'something';
+}
+
+var cache; // some data to store in memory
+```
+
+The scope of `cache` and `yourcodehere()` is only visible to this plugin and stored in memory. If the plugin's file is modified, it is reloaded and memory is wiped.
+
+
+## Initialization 
+
+An initialization function can be called:
+* When the server starts 
+* When the plugin is reloded
+
+``` javascript
+exports.init = function(SARAH){
+  // your code here
+}
+```
 
 ## PhantomJS
 
