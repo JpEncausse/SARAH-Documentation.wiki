@@ -95,6 +95,35 @@ exports.init = function(SARAH){
 
 This function can be used to initialize data, setup a server, etc ...
 
+## CRON
+
+CRON plugins works like modules but are called at a given time schedule. A plugin can handle both.
+
+```
+{
+  "cron" : {
+    "myplugin" :   { 
+      "name"       : "myplugin",
+      "description": "Description of My Demo Plugin",
+      "time"       : "0 */5 * * * *",
+      "token"      : "secret token",
+      "param"      : "some sample value"
+    }
+  }
+}
+```
+
+The `time` parameter is a [CRON](http://fr.wikipedia.org/wiki/Crontab) notation. To call the following function:
+
+``` javascript
+exports.cron = function(callback, task, SARAH){
+  // >>> your code here <<<
+  callback({'tts' : 'text to speech'});
+}
+```
+
+The `task` parameter is a JSON object of the plugin's cron config.
+
 ## PhantomJS
 
-## CRON
+PhantomJS plugins works like Modules 
