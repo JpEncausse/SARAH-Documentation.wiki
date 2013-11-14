@@ -20,7 +20,7 @@ Unzip archive following the given structure:
 
 Installed plugins are visible in home page portal. 
 
-![Portlet](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/charte/portlet.jpg)
+![Portlet](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/github/portlet.jpg)
 
 1. Configuration
 2. Documentation
