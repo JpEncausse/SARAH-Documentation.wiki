@@ -81,7 +81,11 @@ var cache; // some data to store in memory
 The scope of `cache` and `yourcodehere()` is only visible to this plugin and stored in memory. If the plugin's file is modified, it is reloaded and memory is wiped.
 
 
-## Initialization 
+## Hooks
+
+Hooks are function a plugin can provide to hack default behavior.
+
+### Initialization 
 
 An initialization function can be called:
 * When the server starts 
@@ -94,6 +98,18 @@ exports.init = function(SARAH){
 ```
 
 This function can be used to initialize data, setup a server, etc ...
+
+
+### Speak
+
+A plugin can provide `speak()` function to override default tts or find an other way to perform text to speech. If `tts` is false then speech is canceled.
+
+``` javascript
+exports.speak = function(tts){
+  // your code here
+  return tts;
+}
+```
 
 ## CRON
 
