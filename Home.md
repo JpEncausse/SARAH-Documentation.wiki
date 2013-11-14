@@ -40,10 +40,10 @@ Several plugins are already available (thanks to the community). They can be bui
    * [JavaScript](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#javascript)
       * [PhantomJS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#phantomjs)
       * [CRON](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#cron)
-* HTTP Server
-   * Documentation
-   * Portlets
-   * ThirdParty page
+* [HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server)
+   * [Documentation](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#documentation)
+   * [Portlets](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#portlets)
+   * [ThirdParty page](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#thirdparty-page)
 * [Rules Engine] (https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine)
 * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
 * How To
