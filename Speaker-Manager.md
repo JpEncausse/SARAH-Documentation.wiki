@@ -38,7 +38,7 @@ SpeechEngine can substract an audio source from speech recogntion.
 
 This parameter define the speaker index to use. So _**it should be possible**_ to redirect a line in to a dedicated speaker index to remove external audio source.
 
-![V3 EchoCancel](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/V3KinecEchoCancel.jpg)
+![V3 EchoCancel](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/github/V3KinecEchoCancel.jpg)
 
 In this example, 
 - Home Theater fork audio to PC line-in (2)
