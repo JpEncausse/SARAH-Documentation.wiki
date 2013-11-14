@@ -47,6 +47,7 @@ Several plugins are already available (thanks to the community). They can be bui
 * [Rules Engine] (https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine)
 * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
 * How To
+   * Sending an HTTP Request
    * Scheduling actions
 
 ### Client API (C#)
