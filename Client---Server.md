@@ -24,7 +24,7 @@ Here is a list of files for client and server
 ## WSRKinect
 
 * **bin**: _Exe, Dll, Logs_
-* **chromeless**: A Chromeless Webkit browser
+* **chromeless**: _A Chromeless Webkit browser_
 * **macros**: _Core grammar files_
 * **plugins**: _plugin's client part_
 * **audio**: _recognize uploaded files_
