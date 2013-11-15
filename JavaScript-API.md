@@ -28,6 +28,7 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 
 | NodeJS           | Request          | Description    |
 | ---------------- | ---------------- | -------------- |
+| [SARAH.answer()](#SARAH_speak)   |  | Call SARAH.speak() with predefined answers |
 | [SARAH.speak()](#SARAH_speak)	   | tts=...&sync=... | Trigger Text to Speech (can be sync or async) |
 | SARAH.shutUp()   | notts=...        | Stop speaking    |
 | [SARAH.play()](#SARAH_play)	   | play=...         | File.mp3 to play |
