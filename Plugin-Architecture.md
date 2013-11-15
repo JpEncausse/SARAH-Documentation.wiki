@@ -111,6 +111,16 @@ exports.speak = function(tts, SARAH){
 }
 ```
 
+### Motion / StandBy
+
+A plugin can provide `standBy()` function to handle motion/standby state of clients.
+
+``` javascript
+exports.standBy = function(motion, data, SARAH){
+  // motion is a boolean true/false
+}
+```
+
 ## CRON
 
 CRON plugins works like modules but are called at a given time schedule. A plugin can handle both.
