@@ -24,6 +24,7 @@ Here is a list of files for client and server
 ## WSRKinect
 
 * **bin**: _Exe, Dll, Logs_
+* **chromeless**: A Chromeless Webkit browser
 * **macros**: _Core grammar files_
 * **plugins**: _plugin's client part_
 * **audio**: _recognize uploaded files_
@@ -60,4 +61,3 @@ Here is a list of files for client and server
     },
 
 The Hologram EJS File must be configured to use Client WebSocket Address
-
