@@ -137,6 +137,7 @@ The gesture manager store latest X,Y,Z head location.
 * Library: [Emgu CV](http://www.emgu.com/wiki/index.php/Main_Page)
 
 This feature relies on 3 independant tasks to optimize CPU.
+You should **remove your glasses** during trainning to improve recognition
 
 ### Detection
 
