@@ -20,6 +20,39 @@ SARAH.run('eedomus', { 'periphId' : id , 'periphValue' : value });
 SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){ /* do next stuff */  });
 ```
 
+## AskMe
+
+A plugin can ask a question to user then be called back using following function:
+
+```javascript
+SARAH.askme(tts, grammar, timeout, callback);
+```
+
+| Argument         | Description                  |
+| ---------------- | ---------------              |
+| tts	           | The text to speech           |
+| grammar          | key/value grammar choice     |
+| timeout          | timeout (if > 0 ask twice)   |
+| callback         | function to call with answer |
+
+* A dynamic grammar is set on client side
+* The grammar is exclusif (a context is set)
+* After the given timeout, the question is ask again
+* If there is no answer after `timeout x 2` or 8s the callback is called with `false`
+
+**Example**
+
+```javascript
+SARAH.askme("What is your favorite color", {
+    
+  "My color is bleu" : 'blue',
+  "My favorite color is blue no red" : 'red'
+    
+}, 10000, function(answer){
+  // The selected answer or false
+});
+```
+
 # HTTP Functions
 
 List of available function sending an HTTP Request to Client. Request are sent using `SARAH.remote()`
