@@ -53,6 +53,31 @@ SARAH.askme("What is your favorite color", {
 });
 ```
 
+## Chromeless
+
+A plugin can display a webpage, **on server side** using Chromeless browser using folowing function:
+
+```javascript
+SARAH.chromeless(url, o, w, h, x, y)
+```
+
+| Argument         | Description        |
+| ---------------- | ---------------    |
+| url	           | URL to display     |
+| o                | Browser's opacity  |
+| w                | Browser's width    |
+| h                | Browser's height   |
+| x                | Browser's x   |
+| y                | Browser's y   |
+
+**Example**
+
+```javascript
+SARAH.chromeless('http://www.google.com', 80);
+```
+
+see also : [Plugin's third party page](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#thirdparty-page)
+
 # HTTP Functions
 
 List of available function sending an HTTP Request to Client. Request are sent using `SARAH.remote()`
