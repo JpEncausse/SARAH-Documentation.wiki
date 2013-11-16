@@ -1,4 +1,4 @@
-This page describe some getting started infos with plugin architecture.
+This page describe some getting started infos with plugin architecture. (All edited files should be in UTF-8 to handle accent)
 
 see also: [Mon Premier Module](http://encausse.wordpress.com/2013/05/02/sarah-mon-premier-module/)
 
