@@ -76,6 +76,8 @@ SARAH.chromeless(url, o, w, h, x, y)
 SARAH.chromeless('http://www.google.com', 80);
 ```
 
+![Chromeless](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/github/chromeless.jpg)
+
 see also : [Plugin's third party page](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#thirdparty-page)
 
 # HTTP Functions
