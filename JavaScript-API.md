@@ -22,9 +22,9 @@ SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){ /* do next stuf
 
 ## Event
 
-A plugin can comunicate with other plugin using [EventEmiter](http://nodejs.org/api/events.html#events_class_events_eventemitter) API.
+A plugin can comunicate with other plugin using [EventEmiter](http://nodejs.org/api/events.html#events_class_events_eventemitter) API. Plugins should listen to event in their `init()` function. 
 
-Plugins should listen to event in their `init()` function. here is how to listen to XBMC:
+On a side must listen to events (like XBMC):
 
 ```javascript
 exports.init = function(SARAH){
@@ -34,12 +34,13 @@ exports.init = function(SARAH){
 }
 ```
 
-Then on the other side XBMC will do:
+On the other side XBMC will do:
 
 ```javascript
 SARAH.trigger('xbmc', { key : value, x : 1, y : 2 });
 ```
 
+**Note:** An other way to do this without code is to use [RuleEngine](https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine) `IF xbmc THEN DO YourPlugin`. XBMC must still put convenient data in `callback({})`.
 
 ## AskMe
 
