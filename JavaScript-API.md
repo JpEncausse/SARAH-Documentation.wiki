@@ -20,6 +20,27 @@ SARAH.run('eedomus', { 'periphId' : id , 'periphValue' : value });
 SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){ /* do next stuff */  });
 ```
 
+## Event
+
+A plugin can comunicate with other plugin using [EventEmiter](http://nodejs.org/api/events.html#events_class_events_eventemitter) API.
+
+Plugins should listen to event in their `init()` function. here is how to listen to XBMC:
+
+```javascript
+exports.init = function(SARAH){
+  SARAH.listen('xbmc', function(data){
+    // your code here
+  });
+}
+```
+
+Then on the other side XBMC will do:
+
+```javascript
+SARAH.trigger('xbmc', { key : value, x : 1, y : 2 });
+```
+
+
 ## AskMe
 
 A plugin can ask a question to user then be called back using following function:
