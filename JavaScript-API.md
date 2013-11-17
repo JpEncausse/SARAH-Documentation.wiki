@@ -178,7 +178,26 @@ SARAH also provides advanced features throught it's API to handle Context, Profi
 
 ## Context
 
-...
+Plugins can share contextual data for other plugins using `SARAH.context`
+
+### Profile
+
+Client's send and up to date profile of currents users in the context:
+
+```
+SARAH.context.profile = 
+[ { Timestamp: '2013-11-10T14:00:11.1205204+01:00',
+    Name: 'Jean_Philippe', Pitch: 153.28974723815918,
+    x: 0, y: 0, z: 0,
+    Mood: 0, Height: 0 
+  },
+  { Timestamp: '2013-10-18T22:29:21.843015+02:00',
+    Name: 'Aurelie', Pitch: 0,
+    x: 0, y: 0, z: 0,
+    Mood: 0, Height: 0 
+  }
+]
+```
 
 ## Event
 
