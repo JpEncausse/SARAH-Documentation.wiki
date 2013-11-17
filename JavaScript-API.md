@@ -1,3 +1,5 @@
+SARAH is a bridge between all server side features. This singleton provides function wrapping HTTP client request. And advanced feature for plugins.
+
 # Plugins Functions
 
 List of available functions to control plugins life cycle.
