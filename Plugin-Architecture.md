@@ -81,7 +81,7 @@ var cache; // some data to store in memory
 The scope of `cache` and `yourcodehere()` is only visible to this plugin and stored in memory. If the plugin's file is modified, it is reloaded and memory is wiped.
 
 
-## Hooks
+## Exports (hooks)
 
 Hooks are function a plugin can provide to hack default behavior.
 
