@@ -20,88 +20,6 @@ SARAH.run('eedomus', { 'periphId' : id , 'periphValue' : value });
 SARAH.call('eedomus', { 'periphId' : LUMENS}, function(options){ /* do next stuff */  });
 ```
 
-## Event
-
-A plugin can comunicate with other plugin using [EventEmiter](http://nodejs.org/api/events.html#events_class_events_eventemitter) API. Plugins should listen to event in their `init()` function. 
-
-On a side must listen to events (like XBMC):
-
-```javascript
-exports.init = function(SARAH){
-  SARAH.listen('xbmc', function(data){
-    // your code here
-  });
-}
-```
-
-On the other side XBMC will do:
-
-```javascript
-SARAH.trigger('xbmc', { key : value, x : 1, y : 2 });
-```
-
-**Note:** An other way to do this without code is to use [RuleEngine](https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine) `IF xbmc THEN DO YourPlugin`. XBMC must still put convenient data in `callback({})`.
-
-## AskMe
-
-A plugin can ask a question to user then be called back using following function:
-
-```javascript
-SARAH.askme(tts, grammar, timeout, callback);
-```
-
-| Argument         | Description                  |
-| ---------------- | ---------------              |
-| tts	           | The text to speech           |
-| grammar          | key/value grammar choice     |
-| timeout          | timeout (if > 0 ask twice)   |
-| callback         | function to call with answer |
-
-* A dynamic grammar is set on client side
-* The grammar is exclusif (a context is set)
-* After the given timeout, the question is ask again
-* If there is no answer after `timeout x 2` or 8s the callback is called with `false`
-
-**Example**
-
-```javascript
-SARAH.askme("What is your favorite color", {
-    
-  "My color is bleu" : 'blue',
-  "My favorite color is blue no red" : 'red'
-    
-}, 10000, function(answer){
-  // The selected answer or false
-});
-```
-
-## Chromeless
-
-A plugin can display a webpage, **on server side** using Chromeless browser using folowing function:
-
-```javascript
-SARAH.chromeless(url, o, w, h, x, y)
-```
-
-| Argument         | Description        |
-| ---------------- | ---------------    |
-| url	           | URL to display     |
-| o                | Browser's opacity  |
-| w                | Browser's width    |
-| h                | Browser's height   |
-| x                | Browser's x   |
-| y                | Browser's y   |
-
-**Example**
-
-```javascript
-SARAH.chromeless('http://www.google.com', 80);
-```
-
-![Chromeless](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/github/chromeless.jpg)
-
-see also : [Plugin's third party page](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#thirdparty-page)
-
 # HTTP Functions
 
 List of available function sending an HTTP Request to Client. Request are sent using `SARAH.remote()`
@@ -131,7 +49,6 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 |                  | recognize=...    | Perform speech recognition on given audio path or upload |
 |                  | listen=...       | Start / Stop listening |
 |                  | context=...      | Activate context grammar |
-
 
 ## JSDocs
 
@@ -252,3 +169,93 @@ exports.action = function(data, callback, config, SARAH) {
   callback({'tts': "Je lance XBMC."});
 }
 ```
+
+# Advanced features
+
+SARAH also provides advanced features throught it's API to handle Context, Profile, Events, ...
+
+## Context
+
+...
+
+## Event
+
+A plugin can comunicate with other plugin using [EventEmiter](http://nodejs.org/api/events.html#events_class_events_eventemitter) API. Plugins should listen to event in their `init()` function. 
+
+On a side must listen to events (like XBMC):
+
+```javascript
+exports.init = function(SARAH){
+  SARAH.listen('xbmc', function(data){
+    // your code here
+  });
+}
+```
+
+On the other side XBMC will do:
+
+```javascript
+SARAH.trigger('xbmc', { key : value, x : 1, y : 2 });
+```
+
+**Note:** An other way to do this without code is to use [RuleEngine](https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine) `IF xbmc THEN DO YourPlugin`. XBMC must still put convenient data in `callback({})`.
+
+## AskMe
+
+A plugin can ask a question to user then be called back using following function:
+
+```javascript
+SARAH.askme(tts, grammar, timeout, callback);
+```
+
+| Argument         | Description                  |
+| ---------------- | ---------------              |
+| tts	           | The text to speech           |
+| grammar          | key/value grammar choice     |
+| timeout          | timeout (if > 0 ask twice)   |
+| callback         | function to call with answer |
+
+* A dynamic grammar is set on client side
+* The grammar is exclusif (a context is set)
+* After the given timeout, the question is ask again
+* If there is no answer after `timeout x 2` or 8s the callback is called with `false`
+
+**Example**
+
+```javascript
+SARAH.askme("What is your favorite color", {
+    
+  "My color is bleu" : 'blue',
+  "My favorite color is blue no red" : 'red'
+    
+}, 10000, function(answer){
+  // The selected answer or false
+});
+```
+
+## Chromeless
+
+A plugin can display a webpage, **on server side** using Chromeless browser using folowing function:
+
+```javascript
+SARAH.chromeless(url, o, w, h, x, y)
+```
+
+| Argument         | Description        |
+| ---------------- | ---------------    |
+| url	           | URL to display     |
+| o                | Browser's opacity  |
+| w                | Browser's width    |
+| h                | Browser's height   |
+| x                | Browser's x   |
+| y                | Browser's y   |
+
+**Example**
+
+```javascript
+SARAH.chromeless('http://www.google.com', 80);
+```
+
+![Chromeless](https://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/github/chromeless.jpg)
+
+see also : [Plugin's third party page](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#thirdparty-page)
