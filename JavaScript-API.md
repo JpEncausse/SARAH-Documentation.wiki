@@ -105,16 +105,17 @@ It's still possible to use `SARAH.shutUp()` at any time to stop SARAH for speaki
 **Note** - you can check the status of SARAH in sending the request `http://127.0.0.1:8888/?status=true` : if it returns `speaking` then it means SARAH is current speaking, otherwise it returns nothing.
 
 <a name="SARAH_play"></a>
-### SARAH.play(file)
+### SARAH.play(file/url, [callback])
 
 **Parameters**
 
 * {String} file : relative path to a MP3 or WAV file (e.g. `media/song.mp3`), or a web URL (e.g. `http://www.site.com/file.mp3`)
+* {Function} [callback] : (optional) this is a callback function that will be called when the audio has been played
 
 **Comments**
 
 This function will play a sound file. The sounds can be parallelized.
-However there is a timeout after 2 minutes that will automatically stop the playing.
+However there is a timeout after 8 minutes that will automatically stop the playing.
 
 Regarding the **WAV file**, it must be a 88 kb/s encoded file (the 64 kb/s won't work).
 
