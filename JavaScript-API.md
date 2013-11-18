@@ -33,7 +33,7 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 | [SARAH.answer()](#SARAH_speak)   |  | Call SARAH.speak() with predefined answers |
 | [SARAH.speak()](#SARAH_speak)	   | tts=...&sync=... | Trigger Text to Speech (can be sync or async) |
 | SARAH.shutUp()   | notts=...        | Stop speaking    |
-| [SARAH.play()](#SARAH_play)	   | play=...         | File.mp3 to play |
+| [SARAH.play()](#SARAH_play)	   | play=...&sync=...         | File.mp3 to play |
 | [SARAH.pause()](#SARAH_pause)	   | pause=...        | File.mp3 to stop |
 | SARAH.keyText()  | keyText=...      | Text to type |
 | [SARAH.runApp()](#SARAH_runApp)   | run=...&runp=... | Application path to run and parameters |
