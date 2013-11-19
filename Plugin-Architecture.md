@@ -102,7 +102,7 @@ This function can be used to initialize data, setup a server, etc ...
 
 ### Speak
 
-A plugin can provide `speak()` function to override default tts or find an other way to perform text to speech. If `tts` is false then speech is canceled.
+A plugin can provide `speak()` function to override default tts or find an other way to perform text to speech. If `tts` is false then speech is canceled. If async the function is called twice. The second call `async=false`.
 
 ``` javascript
 exports.speak = function(tts, async, SARAH){
@@ -110,8 +110,6 @@ exports.speak = function(tts, async, SARAH){
   return tts;
 }
 ```
-
-If async the function is called twice. The second call async = false.
 
 | Params           | Description     |
 | ---------------- | --------------- |
