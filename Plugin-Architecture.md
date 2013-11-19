@@ -105,11 +105,20 @@ This function can be used to initialize data, setup a server, etc ...
 A plugin can provide `speak()` function to override default tts or find an other way to perform text to speech. If `tts` is false then speech is canceled.
 
 ``` javascript
-exports.speak = function(tts, SARAH){
+exports.speak = function(tts, async, SARAH){
   // your code here
   return tts;
 }
 ```
+
+If async the function is called twice. The second call async = false.
+
+| Params           | Description     |
+| ---------------- | --------------- |
+| tts              | The text to speech  |
+| async            | True if async, False if sync or end of speech  |
+| SARAH            | Singleton API   |
+
 
 ### Motion / StandBy
 
