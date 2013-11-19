@@ -246,6 +246,7 @@ SARAH.askme(tts, grammar, timeout, callback);
 * The grammar is exclusif (a context is set)
 * After the given timeout, the question is ask again
 * If there is no answer after `timeout x 2` or 8s the callback is called with `false`
+* AskMe call are stacked and buffered !
 
 **Example**
 
