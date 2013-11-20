@@ -73,7 +73,7 @@ If you want to udpate SARAH to a newer version you need to follow the below step
 1. Backup (rename) current install
 2. Download and unzip the new version
 3. Copy the below files/folders from your previous install to the new one:
-  + `custom.prop`: it's the server configuration (make sure that nothing new has been added in the new `custom.prop`)
+  + `custom.prop`: it's the server configuration
   + `custom.ini`: it's the client configuration (make sure that nothing has been added in the new `custom.ini`)
   + `plugins/*`: it's all your plugins
   + `profile\profile.json`: contains data about current speakers
