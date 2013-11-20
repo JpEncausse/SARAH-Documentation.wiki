@@ -68,6 +68,8 @@ If logs contains module not found that means the demo.js is not available. This 
 <a name="wiki-create-a-plugin"></a>
 ## Create a plugin
 
+_Note: this section could be moved to [Plugin Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture)_
+
 ### Files structure
 
 There are four main files (`yourplugin` must be replaced with the lower case name of your plugin):
