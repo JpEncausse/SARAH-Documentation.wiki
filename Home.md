@@ -100,6 +100,8 @@ It's possible to use a Raspberry-Pi with SARAH (_to be completed_) :
 
 ### Specs (WIP)
 
-* 
+Specifications and Work In Progress about future features
+
+* [SARAH-MarketPlace](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-MarketPlace)
 
 
