@@ -98,7 +98,7 @@ It's possible to use a Raspberry-Pi with SARAH (_to be completed_) :
 * [YURI](http://blog.idleman.fr/?p=1788) (embeded SARAH v1.x)
 
 
-### Specs (WIP)
+### Specifications (WIP)
 
 Specifications and Work In Progress about future features
 
