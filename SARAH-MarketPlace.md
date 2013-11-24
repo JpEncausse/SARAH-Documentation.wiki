@@ -52,6 +52,7 @@ One more thing to do ...
    * All fields are required
    * Download URL MUST be minified with goo.gl
    * Send mail to me <sarah.project@encausse.net>
+   * Check conflicting names
 
 ### Edit a plugin
 
