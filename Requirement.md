@@ -15,6 +15,9 @@ Why Windows ? Why Microsoft Speech Recognition ? Because it's the best and other
 * Windows 8 32/64bit
 * Windows 8.1 32/64bit
 
+Since Kinect SDK 1.6 the Kinect works in a Virtual Machine. So it should works on Mac/Linux VM.
+
+
 ### Server
 
 * Debian
