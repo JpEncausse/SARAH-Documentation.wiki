@@ -96,3 +96,10 @@ It's possible to use a Raspberry-Pi with SARAH (_to be completed_) :
 
 * [Live TV on XBMC](https://plus.google.com/104956586053309334473/posts/NkCax4Pvqk7)
 * [YURI](http://blog.idleman.fr/?p=1788) (embeded SARAH v1.x)
+
+
+### Specs (WIP)
+
+* 
+
+
