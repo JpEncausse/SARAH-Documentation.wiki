@@ -248,7 +248,7 @@ SARAH.askme(tts, grammar, timeout, callback);
 * If there is no answer after `timeout x 2` or 8s the callback is called with `false`
 * AskMe call are stacked and buffered !
 
-**Example**
+**Example: Plugin 1**
 
 ```javascript
 SARAH.askme("What is your favorite color", {
@@ -256,10 +256,28 @@ SARAH.askme("What is your favorite color", {
   "My color is bleu" : 'blue',
   "My favorite color is blue no red" : 'red'
     
-}, 10000, function(answer){
-  // The selected answer or false
+}, 10000, function(answer, end){ // the selected answer or false
+  SARAH.speak('You said: ' + answer, function(){
+      end(); // MUST be called when job done
+  });
 });
 ```
+
+**Concurrent Plugin 2**
+
+If Plugin 2 ask something at the same time, it will stack and wait.
+
+```javascript
+SARAH.askme("What is your favorite sound", {
+    
+  "I feel good" : 'feelggod',
+  "Highway to hell" : 'ACDC'
+    
+}, 10000, function(answer, end){
+  SARAH.call('xbmc', { 'song' : answer }, function(options){ end(); }); // Again a callback to wait
+});
+```
+
 
 ## Chromeless
 
