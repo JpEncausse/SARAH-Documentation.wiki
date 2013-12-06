@@ -32,7 +32,7 @@ See also: [Client HTTP Server](https://github.com/JpEncausse/SARAH-Documentation
 
 | NodeJS           | Request          | Description    |
 | ---------------- | ---------------- | -------------- |
-| [SARAH.answer()](#SARAH_speak)   |  | Call SARAH.speak() with predefined answers |
+| [SARAH.answer()](#SARAH_answer)   |  | Call SARAH.speak() with predefined answers |
 | [SARAH.speak()](#SARAH_speak)	   | tts=...&sync=... | Trigger Text to Speech (can be sync or async) |
 | SARAH.shutUp()   | notts=...        | Stop speaking    |
 | [SARAH.play()](#SARAH_play)	   | play=...&sync=...         | File.mp3 to play |
@@ -71,6 +71,19 @@ If the module is available the function will return `true`, or `false` if it's 
 From SARAH v2.8.
 
 Example: if you have the plugin "freebox" you can test `SARAH.exists("freebox")`.
+
+<a name="SARAH_answer"></a>
+### SARAH.answer()
+
+**Parameters**
+
+* No parameter
+
+**Comments**
+
+The function will randomly take one sentence from the `custom.prop`. You can change the default sentences via the web interface of SARAH: in the "A propos" widget, just click on the "Config." button. Each answers must be seperated with a pipe (|).
+
+The default answers are `Oui|Je m'en occupe|Voilà|C'est fait`. So when you call `SARAH.answer()` the program will say "Oui", or "Voilà", or "Je m'en occupe". The answer is randomly chosen.
 
 <a name="SARAH_speak"></a>
 ### SARAH.speak(sentence, [callback])
