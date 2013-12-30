@@ -79,6 +79,7 @@ Several plugins are already available (thanks to the community). They can be bui
 * [XMLDoc lib](https://github.com/JpEncausse/SARAH-Documentation/wiki/Parsing-XML-file-with-XMLDoc-lib)
 * [NFC Watcher](http://encausse.wordpress.com/2013/03/21/le-nfc-pour-piloter-s-a-r-a-h/)
 * [Speech2DropVox](http://encausse.wordpress.com/speech2dropbox/)
+* [SARAH Tools](https://plus.google.com/u/0/104777719430841651332/posts/eHEQ1zbUQNT)
 
 ### Android
 
