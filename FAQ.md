@@ -31,7 +31,7 @@ The [FAQ in French is here](http://encausse.wordpress.com/s-a-r-a-h/s-a-r-a-h-fo
 * Kinect 1 for XBox360
     * Very cheap (40€ on LeBonCoin)
     * MUST have USB and Alimentation
-    * Accordin to licence: for developer only (so SARAH)
+    * According to licence: for developer only (so SARAH)
 * Kinect 1 for Windows
     * Very Expensive
     * See closer things
