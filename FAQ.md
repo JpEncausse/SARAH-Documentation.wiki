@@ -37,7 +37,7 @@ The [FAQ in French is here](http://encausse.wordpress.com/s-a-r-a-h/s-a-r-a-h-fo
     * See closer things
 * Kinect 2 for Windows
     * Very Expensive
-    * In beta testing (may be in few month
+    * In beta testing (may be in few month)
 
 
 ### I do not have Home Automation ?
