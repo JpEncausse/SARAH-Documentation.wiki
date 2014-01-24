@@ -83,7 +83,7 @@ Several plugins are already available (thanks to the community). They can be bui
 
 ### Android
 
-[Android Client](https://github.com/BaptisteMarienval/SARAH-Android/tree/master/build) : this is used to transmit the vocal commands to SARAH (the [Kinect SDK 1.8](http://download.microsoft.com/download/E/1/D/E1DEC243-0389-4A23-87BF-F47DE869FC1A/KinectSDK-v1.8-Setup.exe) is required)
+[Android Client](https://play.google.com/store/apps/details?id=net.android.clientsarah) : this is used to transmit the vocal commands to SARAH (the [Kinect SDK 1.8](http://download.microsoft.com/download/E/1/D/E1DEC243-0389-4A23-87BF-F47DE869FC1A/KinectSDK-v1.8-Setup.exe) is required) ([GitHub repository](https://github.com/BaptisteMarienval/SARAH-Android/tree/master/build))
 
 
 ### Raspberry-Pi
