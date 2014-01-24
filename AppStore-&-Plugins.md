@@ -1,5 +1,7 @@
 Official plugins are available from Application Store. [Here is the list](http://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/plugins/index.html).
 
+You can find the installed plugins for a SARAH in reaching the URL [http://127.0.0.1:8080/plugins](http://127.0.0.1:8080/plugins).
+
 * [Installation](#installation)
 * [Configuration](#configuration)
 * [Documentation](#documentation)
