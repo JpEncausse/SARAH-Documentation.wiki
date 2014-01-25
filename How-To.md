@@ -17,7 +17,7 @@ exports.action = function(data, callback, config, SARAH){
 }
 ```
 
-In this sample the body is parsed using NodeJS JSON libraries. But you could also pars XML or any other text processing feature.
+In this sample the body is parsed using [NodeJS JSON libraries](http://nodejs.org/api/). But you could also [parse XML](https://github.com/Leonidas-from-XIV/node-xml2js) or any other text processing feature.
 
 ```javascript
 var xml2js = require('xml2js');
@@ -35,7 +35,7 @@ Sometimes you can't simply call a JSOn or an XML. You have to work with WebBrows
 
 ## Cheerio 
 
-Cheerio is a very light HTML Browser handling common issues. Like JSOn or XML it parse the result of an HTTP request.
+[Cheerio](https://github.com/MatthewMueller/cheerio) is a very light HTML Browser handling common issues. Like JSOn or XML it parse the result of an HTTP request.
 
 ```javascript
     var $ = require('cheerio').load(body, { 
