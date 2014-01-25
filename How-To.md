@@ -35,7 +35,7 @@ Sometimes you can't simply call a JSOn or an XML. You have to work with WebBrows
 
 ## Cheerio 
 
-[Cheerio](https://github.com/MatthewMueller/cheerio) is a very light HTML Browser handling common issues. Like JSOn or XML it parse the result of an HTTP request.
+[Cheerio](https://github.com/MatthewMueller/cheerio) is a very light HTML Browser handling common issues. Like JSON or XML it parse the result of an HTTP request.
 
 ```javascript
     var $ = require('cheerio').load(body, { 
@@ -52,9 +52,7 @@ Remember Cheerio can't handle JavaScript click... or HTML generated client side.
 
 PhantomJS is a third party Webkit Browser very close to NodeJS. You plugin will run in PhoantomJS VM and send back some little data.
 
-```javascript
-
-```
+see [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#wiki-phantomjs) for more info
 
 PhantomJS is very heavy but sometimes is the only way to fill HTML Form, click on buttons, etc ...
 
