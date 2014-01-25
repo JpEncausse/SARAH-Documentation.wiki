@@ -48,7 +48,7 @@ Several plugins are already available (thanks to the community). They can be bui
 * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
 * [How To](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To)
    * [Sending an HTTP Request](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To#wiki-sending-an-http-request)
-   * Scraping with Cheerio or PhantomJS
+   * [Scraping with Cheerio or PhantomJS](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To#wiki-scraping-with-cheerio-or-phantomjs)
    * Rewriting grammar
    * Scheduling actions
 
