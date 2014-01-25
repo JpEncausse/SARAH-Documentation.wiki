@@ -5,7 +5,7 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 **Getting Involved ?**
 * To contribute on this Wiki Send an email to <sarah.project@encausse.net>
 * Talk about S.A.R.A.H. every where
-* Make new [cool plugins](http://dl.dropboxusercontent.com/u/255810/Encausse.net/Sarah/plugins/index.html)
+* Make new [cool plugins](http://marketplace.sarah.encausse.net/store)
 * Have fun !
 
 
