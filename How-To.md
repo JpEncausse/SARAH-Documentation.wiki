@@ -50,11 +50,14 @@ Remember Cheerio can't handle JavaScript click... or HTML generated client side.
 
 ## PhantomJS
 
-PhantomJS is a third party Webkit Browser very close to NodeJS. You plugin will run in PhoantomJS VM and send back some little data.
+PhantomJS is a third party Webkit Browser very close to NodeJS. You plugin will run in PhoantomJS VM and send back some little data. PhantomJS is very heavy but sometimes is the only way to fill HTML Form, click on buttons, etc ...
 
 see [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#wiki-phantomjs) for more info
 
-PhantomJS is very heavy but sometimes is the only way to fill HTML Form, click on buttons, etc ...
 
 # Rewriting grammar
+
+
+
 # Scheduling actions
+
