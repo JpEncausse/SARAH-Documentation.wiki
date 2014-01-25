@@ -30,5 +30,33 @@ parser.parseString(body, function (err, xml) {
 ```
 
 # Scraping with Cheerio or PhantomJS
+
+Sometimes you can't simply call a JSOn or an XML. You have to work with WebBrowser and HTML. 
+
+## Cheerio 
+
+Cheerio is a very light HTML Browser handling common issues. Like JSOn or XML it parse the result of an HTTP request.
+
+```javascript
+    var $ = require('cheerio').load(body, { 
+      xmlMode: true, ignoreWhitespace: false, lowerCaseTags: false });
+    
+    // The $ works like jQuery to navigate throught HTML
+    $('#prevision > H2').find('img').attr('alt')
+}
+```
+
+Remember Cheerio can't handle JavaScript click... or HTML generated client side.
+
+## PhantomJS
+
+PhantomJS is a third party Webkit Browser very close to NodeJS. You plugin will run in PhoantomJS VM and send back some little data.
+
+```javascript
+
+```
+
+PhantomJS is very heavy but sometimes is the only way to fill HTML Form, click on buttons, etc ...
+
 # Rewriting grammar
 # Scheduling actions
