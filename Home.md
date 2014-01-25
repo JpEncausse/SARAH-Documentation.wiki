@@ -47,7 +47,7 @@ Several plugins are already available (thanks to the community). They can be bui
 * [Rules Engine] (https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine)
 * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
 * [How To](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To)
-   * Sending an HTTP Request
+   * [Sending an HTTP Request](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To#wiki-sending-an-http-request)
    * Scraping with Cheerio or PhantomJS
    * Rewriting grammar
    * Scheduling actions
