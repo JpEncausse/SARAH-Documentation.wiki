@@ -46,7 +46,7 @@ Several plugins are already available (thanks to the community). They can be bui
    * [ThirdParty page](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#thirdparty-page)
 * [Rules Engine] (https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine)
 * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
-* How To
+* [How To](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To)
    * Sending an HTTP Request
    * Scraping with Cheerio or PhantomJS
    * Rewriting grammar
