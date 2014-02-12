@@ -39,6 +39,10 @@ The [FAQ in French is here](http://encausse.wordpress.com/s-a-r-a-h/s-a-r-a-h-fo
     * Very Expensive
     * In beta testing (may be in few month)
 
+### Delete my speech recognition profile
+
+It's not good to do the speech recognition too many times. So you can try deleting your "speech recognition profile" if SARAH doesn't understand you correctly anymore.  
+Go to `Control Panel` ➜ `Speech Recognition` ➜ `Advanced speech options` ➜ `Recognition Profiles` ➜ `Delete...`
 
 ### I do not have Home Automation ?
 
