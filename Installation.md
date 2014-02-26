@@ -15,8 +15,8 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
   ➔ When you'll unzip the SARAH package, you have to make sure to not have any space in the path. For example you can unzip to `C:\SARAH\` but not to `C:\Path with space\SARAH\`
 
 3. (optional) [Install a TTS Voice](http://encausse.wordpress.com/2013/05/23/sarah-joshua-jarvis-yuri-et-les-autres/) or use Windows 8 voice       
-  ➔ For French users, the [Virginie voice](http://www.ac-limoges.fr/ia87/spip.php?article315) is very good.
-
+  ➔ For French users, the [Virginie voice](http://www.ac-limoges.fr/ia87/spip.php?article315) is very good.   
+  ➔ If you have issues with the voices, please see [Voice TTS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-TTS)
 4. (optional) Edit the `config.ini` file to define your own settings
 
 5. **Run the server**: double-click the file called `Server_NodeJS.cmd`       
