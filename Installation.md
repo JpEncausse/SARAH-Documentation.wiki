@@ -10,6 +10,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 ## Basic Install
 
 1. Install [.Net 4.5 Framework](http://www.microsoft.com/fr-fr/download/details.aspx?id=30653)
+   for Windows 8.1: install .Net 3.5 too
 
 2. Download and Unzip [SARAH](http://encausse.net/s-a-r-a-h/)   
   ➔ When you'll unzip the SARAH package, you have to make sure to not have any space in the path. For example you can unzip to `C:\SARAH\` but not to `C:\Path with space\SARAH\`
