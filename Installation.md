@@ -29,6 +29,47 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
   + Kinect (audio only): double-click the file called `Client_Kinect_Audio.cmd`;
   + Kinect (all features): double-click the file called `Client_Kinect`.
 
+
+### Get the Google API Key
+
+You'll need this Google API Key for several plugins.
+
+Here are the steps to get this API key (instructions from [http://www.chromium.org/developers/how-tos/api-keys](http://www.chromium.org/developers/how-tos/api-keys))
+
+1. Make sure you are [a member of chromium-dev@chromium.org](https://groups.google.com/a/chromium.org/forum/?fromgroups#!forum/chromium-dev) (you can just subscribe to chromium-dev and choose **not to receive mail**).
+2. Go to [https://cloud.google.com/console](https://cloud.google.com/console) and click on **Create project**
+3. Leave the default settings and check the "I have read..." box
+4. Wait a moment for the project to be created
+5. When it's done you have access to your Project Dashboard.
+6. Click on the **"Enable an API"** button
+7. Now **switch on** the API you need (This list might be out of date; try searching for APIs starting with "Chrome" or having "for Chrome" in the name.)
+  * Chrome Remote Desktop API
+  * Chrome Spelling API
+  * Chrome Suggest API
+  * Chrome Sync API
+  * Chrome Translate Element
+  * Safe Browsing API
+  * Speech API
+  * Time Zone API
+  * Google Cloud Messaging for Chrome
+  * Google Now For Chrome API (Optional, enabled to show Google Now cards)
+  * Google+ API
+8. Then in the left navigation bar, under the **APIs & auth** title, click on **Credentials**.
+9. Click on the button called **"Create New Client ID"**:
+  * You want "Installed Application" for the Application type section
+  * You want "Other" for the Installed application type section
+10. A box appeared called "Client ID for native application" with **Client ID**, **Client Secret** and REDIRECT URIS
+11. Now click on the **"Create New Key"** button in the "Public API Access" section:
+  * Choose **"Browser key"**
+  * Leave blank and click the "Create" button
+12. You should now see **"Key for browser applications"** with the **“API key”**.
+13. Copy the **"API Key"**
+14. Edit the `custom.ini` file of SARAH and enter this API Key for :   
+`; Google Speech Key API see https://console.developers.google.com/ (see README)`   
+`google=`
+
+Note: the keys you have now acquired are **not for distribution purposes and must not be shared with other users**. 
+
 ### Kinect
 
 The Kinect is provided with the Xbox 360 or can be bought separately. This device is very powerful and much better than a regular microphone. If you buy one, then **make sure it comes with the USB cable/adaptator** to plug it to your Windows computer.
