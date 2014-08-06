@@ -64,9 +64,9 @@ Here are the steps to get this API key (instructions from [http://www.chromium.o
   * Leave blank and click the "Create" button
 12. You should now see **"Key for browser applications"** with the **“API key”**.
 13. Copy the **"API Key"**
-14. Edit the `custom.ini` file of SARAH and enter this API Key for :   
+14. Edit the `custom.ini` file of SARAH and enter this API Key for (remove the `;` before `google=`) :   
 `; Google Speech Key API see https://console.developers.google.com/ (see README)`   
-`google=`
+`google=YOUR_API_KEY`
 
 Note: the keys you have now acquired are **not for distribution purposes and must not be shared with other users**. 
 
