@@ -165,10 +165,4 @@ Rules to follow to create the ZIP file:
 
 #### Publishing
 
-For the plugin to be included into the store, you need to send an email to `sarah.project [a] encausse.net` with the below information:
-* Name: {plugin name in lower case}
-* Description: {one sentence to describe your plugin}
-* Version: {1.0} (with 2 digits)
-* Author: {main author}
-* URL: {link to a G+ post or to your GitHub repository}
-* File: {link to the ZIP file, or attachment}
+For the plugin to be included into the store, you need to go to [http://marketplace.sarah.encausse.net/](http://marketplace.sarah.encausse.net/) then sign in and add a new plugin.
