@@ -3,6 +3,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 * [Basic Install](#basic-install)
 * [Upgrade](#upgrade)
 * [Troubleshooting](#troubleshooting)
+* [Install Google Speech API](#speechapi)
 
 ***
 
@@ -211,3 +212,80 @@ Go to [Google+ commmunity ](https://plus.google.com/u/0/communities/105964514508
 * The Operating System: Windows 7 or Windows 8
 * The version: 32bit or 64bit, French, ...
 * The device: Kinect or Microphone (not the same API)
+
+<a name="speechapi"></a>
+## Install Google Speech API
+
+**1) Inscription sur le chromium Google Group :**
+
+* Make sure you are a member of chromium-dev@chromium.org (you can just subscribe to chromium-dev and choose not to receive mail).For convenience, the APIs below are only visible to people subscribed to that group. https://groups.google.com/a/chromium.org/forum/?fromgroups#!forum/chromium-dev
+* Click on « _Join the group to send a message_ »
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/0-300x100.png)
+
+* choose  « _not to receive mail_ »
+* Click on « _Join the group_ »
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/1-300x208.png)
+
+**2) Create a console app on Google**
+
+* Go to https://cloud.google.com/console
+* Click on « _Create Project_ »
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/2-300x159.png)
+
+* Give it a name
+* Accept the Terms of Use
+* Click on « _Create _» button
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/3-300x209.png)
+
+**3) Activation Speech API**
+
+* Go to _**>APIs & auth>APIs**_
+* In  Browse API search « _Speech API_ »
+* Click on _Speech API_
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/5-300x217.png)
+
+* Activate the key
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/6-300x144.png)
+
+* Accept the terms of use
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/7-300x119.png)
+
+**5) Creating your key « Speech API »**
+
+* Go to « _Credentials _»
+* Click on « _Create New Key_ » button
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/8-300x292.png)
+
+* Click on « _Browser key_ » button
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/9-300x129.png)
+
+* Click on « _Create _» button
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/10-300x153.png)
+
+* Your API key:
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/11-300x169.png)
+
+**6) SARAH integration**
+
+* Open «_ custom.ini_ »that is in your file or installed SARAH
+* Look for the line « `Google Speech Key API see https://console.developers.google.com/` »
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/12-300x138.png)
+
+* change the line « `;google=` » insert your API key and do not forget to remove the « `;` »
+
+![](http://domotique-home.fr/wp-content/uploads/2014/11/13-300x117.png)
+
+* Save
+* SARAH restart
