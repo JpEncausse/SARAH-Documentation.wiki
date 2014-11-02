@@ -216,7 +216,7 @@ Go to [Google+ commmunity ](https://plus.google.com/u/0/communities/105964514508
 <a name="speechapi"></a>
 ## Install Google Speech API
 
-**1) Inscription sur le chromium Google Group :**
+**1) Register on chromium Google Group :**
 
 * Make sure you are a member of chromium-dev@chromium.org (you can just subscribe to chromium-dev and choose not to receive mail).For convenience, the APIs below are only visible to people subscribed to that group. https://groups.google.com/a/chromium.org/forum/?fromgroups#!forum/chromium-dev
 * Click on « _Join the group to send a message_ »
