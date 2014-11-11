@@ -44,6 +44,15 @@ The [FAQ in French is here](http://encausse.wordpress.com/s-a-r-a-h/s-a-r-a-h-fo
 It's not good to do the speech recognition too many times. So you can try deleting your "speech recognition profile" if SARAH doesn't understand you correctly anymore.  
 Go to `Control Panel` ➜ `Speech Recognition` ➜ `Advanced speech options` ➜ `Recognition Profiles` ➜ `Delete...`
 
+### How to take a picture with a Kinect ?
+
+Here are the steps :
+
+1. edit `custom.ini` and make sure to have `only=false`
+2. close SARAH and re-open the server and the Kinect client (e.g. `Client_Kinect_(Windows).cmd`)
+3. if it's working you can right-click on the SARAH client icon (the house in the systray) and choose "Kinect_0" ; that gives you access to the camera/motion/gesture/recognition
+4. now you can easily take a picture calling the URL [http://127.0.0.1:8888/?picture=true] (the picture will appear in the browser and will be stored into the `/medias` folder of SARAH)
+
 ### I do not have Home Automation ?
 
 * SARAH trigger script not dedicated to Home Automation
