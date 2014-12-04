@@ -194,9 +194,16 @@ SARAH also provides advanced features throught it's API to handle Context, Profi
 
 ## Context
 
-Plugins can share contextual data for other plugins using `SARAH.context`. For instance the XBMC plugin store data in `SARAH.context.xbmc`
+Plugins can share contextual data for other plugins using `SARAH.context`. For instance the XBMC plugin store data in `SARAH.context.xbmc`.
 
-Data are only stored in memory.
+If you want to use it with your plugin, then make sure to use the syntax: `SARAH.context.yourPluginName` (_yourPluginName_ is the name of the folder used by your plugin) to avoid any conflicts.
+
+Because the data are only stored in memory (it means they are deleted after a restart of SARAH) you can use the below function to setup your context:
+```javascript
+exports.init = function(SARAH) {
+  SARAH.context.myPluginName = {"someVariable": "someValue"}
+}
+```
 
 ### Profile
 
