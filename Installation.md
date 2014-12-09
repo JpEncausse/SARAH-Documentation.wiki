@@ -20,10 +20,12 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
   ➔ If you have issues with the voices, please see [Voice TTS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-TTS)
 4. (optional) Edit the `config.ini` file to define your own settings
 
-5. **Run the server**: double-click the file called `Server_NodeJS.cmd`       
+5. (optional) Go to the `profile/` folder and delete the file `profile.json` otherwise SARAH will sometimes call you _Jean-Philippe_ !
+
+6. **Run the server**: double-click the file called `Server_NodeJS.cmd`       
   ➔ a MS-DOS window will open and you can open [http://127.0.0.1:8080](http://127.0.0.1:8080) into your Web browser to check the web interface
 
-6. **Run the client** - several options:       
+7. **Run the client** - several options:       
   ➔ When the client is loaded you'll see a small house icon close to the clock.
 
   + Microphone: double-click the file called `Client_Microphone.cmd`;
