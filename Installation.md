@@ -10,6 +10,8 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 <a name="basic-install"></a>
 ## Basic Install
 
+**This is for SARAH v3**... for SARAH v4 everything is not documented yet, but it should be quite similar, and you can find a few more things for the version 4 in the [below "SARAH v4" section](https://github.com/JpEncausse/SARAH-Documentation/wiki/Installation#sarah-v4).
+
 1. Install [.Net 4.5 Framework](http://www.microsoft.com/fr-fr/download/details.aspx?id=30653) (for Windows 8.1: install .Net 3.5 too)
 
 2. Download and Unzip [SARAH](http://encausse.net/s-a-r-a-h/)   
@@ -73,7 +75,7 @@ Here are the steps to get this API key (instructions from [http://www.chromium.o
 
 Note: the keys you have now acquired are **not for distribution purposes and must not be shared with other users**. 
 
-### Kinect
+### Kinect v1
 
 The Kinect is provided with the Xbox 360 or can be bought separately. This device is very powerful and much better than a regular microphone. If you buy one, then **make sure it comes with the USB cable/adaptator** to plug it to your Windows computer.
 
@@ -82,6 +84,19 @@ If you use a Kinect you'll need to download and install [Kinect SDK and Language
 Some notes regarding the Kinect installation:
 * Don't use USB 3 because the microphone won't work;
 * If you use several Kinects and you want to use the video, then you have to use two different USB bus, otherwise only one video will work due to a bandwidth issue (so if you only use the audio, then you can share the same USB).
+
+### SARAH v4
+
+#### Configuration
+
+The configuration is now modular. So the different configurations for SARAH can be found in the `AddOns` folder. There you'll find all the different modules, like the configuration for the __Kinect v1__. If you want to change a parameter you need to copy the parameter from the `addon.ini` fril to the `custom.ini` file.
+
+For example, if you want to change the previously called `ctxTimeout` value, just look at the file `AddOns/speech/addon.ini` and find the section related to the __timeout__, then copy the parameter from `addon.ini` file to the `custom.ini` file to overwrite the value:
+```
+[speech]
+; All context will reset after 30000ms
+timeout=600000﻿
+```
 
 ### Logs
 
