@@ -87,6 +87,10 @@ Some notes regarding the Kinect installation:
 * Don't use USB 3 because the microphone won't work;
 * If you use several Kinects and you want to use the video, then you have to use two different USB bus, otherwise only one video will work due to a bandwidth issue (so if you only use the audio, then you can share the same USB).
 
+### Kinect v2
+
+If you use the second generation of Kinect you'll have to install the [Kinect SDK v2](http://www.microsoft.com/en-us/download/details.aspx?id=44561) as well as the [language packs v2](http://www.microsoft.com/en-us/download/details.aspx?id=43662).
+
 ### SARAH v4
 
 #### Configuration
