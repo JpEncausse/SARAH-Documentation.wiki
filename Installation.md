@@ -12,7 +12,7 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 **This is for SARAH v3**... for SARAH v4 everything is not documented yet, but it should be quite similar, and you can find a few more things for the version 4 in the [below "SARAH v4" section](https://github.com/JpEncausse/SARAH-Documentation/wiki/Installation#sarah-v4).
 
-1. Install [.Net 4.5 Framework](http://www.microsoft.com/fr-fr/download/details.aspx?id=30653) (for Windows 8.1: install .Net 3.5 too)
+1. Install [.Net 4.5 Framework](http://www.microsoft.com/fr-fr/download/details.aspx?id=30653)
 
 2. Download and Unzip [SARAH](http://encausse.net/s-a-r-a-h/)   
   ➔ When you'll unzip the SARAH package, you have to make sure to not have any space in the path. For example you can unzip to `C:\SARAH\` but not to `C:\Path with space\SARAH\`
@@ -24,10 +24,12 @@ Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about get
 
 5. (optional) Go to the `profile/` folder and delete the file `profile.json` otherwise SARAH will sometimes call you _Jean-Philippe_ !
 
-6. **Run the server**: double-click the file called `Server_NodeJS.cmd`       
+6. (optional) If you have a Kinect, please refer to the [related section](#kinect-v1) in order to install all the things you'll need to make it work.
+
+7. **Run the server**: double-click the file called `Server_NodeJS.cmd`       
   ➔ a MS-DOS window will open and you can open [http://127.0.0.1:8080](http://127.0.0.1:8080) into your Web browser to check the web interface
 
-7. **Run the client** - several options:       
+8. **Run the client** - several options:       
   ➔ When the client is loaded you'll see a small house icon close to the clock.
 
   + Microphone: double-click the file called `Client_Microphone.cmd`;
