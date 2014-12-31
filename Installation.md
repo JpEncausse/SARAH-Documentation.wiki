@@ -79,7 +79,7 @@ Note: the keys you have now acquired are **not for distribution purposes and mus
 
 The Kinect is provided with the Xbox 360 or can be bought separately. This device is very powerful and much better than a regular microphone. If you buy one, then **make sure it comes with the USB cable/adaptator** to plug it to your Windows computer.
 
-If you use a Kinect you'll need to download and install [Kinect SDK and Language pack](http://www.microsoft.com/en-us/kinectforwindows/develop/developer-downloads.aspx) (search for "Latest Kinect for Windows SDK" in the page, and "Kinect for Windows Language Packs" in the "Language Packs" section -- make sure you use the correct language, for example for French you need to choose "FR-fr")
+If you use a Kinect you'll need to download and install [Kinect SDK v1.8](http://www.microsoft.com/en-us/download/confirmation.aspx?id=40278) and the related ["Language Pack"](http://www.microsoft.com/en-us/download/details.aspx?id=34809) (make sure you use the correct language, for example for French you need to choose "FR-fr")
 
 Some notes regarding the Kinect installation:
 * Don't use USB 3 because the microphone won't work;
