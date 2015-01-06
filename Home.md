@@ -19,11 +19,11 @@ The Framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) is an Home Automation 
 
 ## Technical details
 
-* [Requirement](https://github.com/JpEncausse/SARAH-Documentation/wiki/Requirement)
-* [Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture)
-    * [Client components](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrkinect---wsrmicro-client)
-    * [Server components](https://github.com/JpEncausse/SARAH-Documentation/wiki/Architecture#wsrnodejs-server)
-    * [Splitting Client vs Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Client---Server)
+* [Requirement](Requirement)
+* [Architecture](Architecture)
+    * [Client components](Architecture#wsrkinect---wsrmicro-client)
+    * [Server components](Architecture#wsrnodejs-server)
+    * [Splitting Client vs Server](Client---Server)
 * WSRCamera
 
 
@@ -35,52 +35,52 @@ Several plugins are already available (thanks to the community). They can be bui
 ### Server API (NodeJS)
 
 * [GitHub Repository](https://github.com/JpEncausse/WSRNodeJS)
-* [Plugin Architecture](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture)
-   * [Properties](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#properties)
-   * [Plugin](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#javascript)
-      * [PhantomJS](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#phantomjs)
-      * [CRON](https://github.com/JpEncausse/SARAH-Documentation/wiki/Plugin-Architecture#cron)
-   * [JavaScript API](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API)
-      * [Context](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API#wiki-context)
-      * [Event](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API#wiki-event)
-      * [AskMe](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API#wiki-askme)
-      * [Chromeless](https://github.com/JpEncausse/SARAH-Documentation/wiki/JavaScript-API#wiki-chromeless)
-* [HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server)
-   * [Documentation](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#documentation)
-   * [Portlets](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#portlets)
-   * [ThirdParty page](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Server#thirdparty-page)
-* [Rules Engine] (https://github.com/JpEncausse/SARAH-Documentation/wiki/Rules-Engine)
-* [How To](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To)
-   * [Sending an HTTP Request](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To#wiki-sending-an-http-request)
-   * [Scraping with Cheerio or PhantomJS](https://github.com/JpEncausse/SARAH-Documentation/wiki/How-To#wiki-scraping-with-cheerio-or-phantomjs)
+* [Plugin Architecture](Plugin-Architecture)
+   * [Properties](Plugin-Architecture#properties)
+   * [Plugin](Plugin-Architecture#javascript)
+      * [PhantomJS](Plugin-Architecture#phantomjs)
+      * [CRON](Plugin-Architecture#cron)
+   * [JavaScript API](JavaScript-API)
+      * [Context](JavaScript-API#wiki-context)
+      * [Event](JavaScript-API#wiki-event)
+      * [AskMe](JavaScript-API#wiki-askme)
+      * [Chromeless](JavaScript-API#wiki-chromeless)
+* [HTTP Server](HTTP-Server)
+   * [Documentation](HTTP-Server#documentation)
+   * [Portlets](HTTP-Server#portlets)
+   * [ThirdParty page](HTTP-Server#thirdparty-page)
+* [Rules Engine] (Rules-Engine)
+* [How To](How-To)
+   * [Sending an HTTP Request](How-To#wiki-sending-an-http-request)
+   * [Scraping with Cheerio or PhantomJS](How-To#wiki-scraping-with-cheerio-or-phantomjs)
    * Rewriting grammar
    * Scheduling actions
 
 ### Client API (C#)
 
 * [GitHub Repository](https://github.com/JpEncausse/WSRMacro)
-* [Voice Recognition](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition)
-    * [RTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition#rtp-server)
-    * [File Watcher](https://github.com/JpEncausse/SARAH-Documentation/wiki/Voice-Recognition#file-watcher)
-* [Kinect](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API)
-    * [Motion Detection](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API#motion-detection-depth)
-    * [Color Management](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API#color-management)
-    * [QRCode Recognition](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API#qrcode-recognition)
-    * [Gesture Recognition](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API#gesture-recognition)
-    * [Facial Recognition](https://github.com/JpEncausse/SARAH-Documentation/wiki/Kinect-API#facial-recognition)
+* [Voice Recognition](Voice-Recognition)
+    * [RTP Server](Voice-Recognition#rtp-server)
+    * [File Watcher](Voice-Recognition#file-watcher)
+* [Kinect](Kinect-API)
+    * [Motion Detection](Kinect-API#motion-detection-depth)
+    * [Color Management](Kinect-API#color-management)
+    * [QRCode Recognition](Kinect-API#qrcode-recognition)
+    * [Gesture Recognition](Kinect-API#gesture-recognition)
+    * [Facial Recognition](Kinect-API#facial-recognition)
 * ProfileManager
-* [WebSocket Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/WebSocket-Server)
-* [HTTP Manager](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager)
-    * [HTTP Client](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#http-client)
-    * [HTTP Server](https://github.com/JpEncausse/SARAH-Documentation/wiki/HTTP-Manager#http-server)
-* [Speaker Manager](https://github.com/JpEncausse/SARAH-Documentation/wiki/Speaker-Manager)
+* [WebSocket Server](WebSocket-Server)
+* [HTTP Manager](HTTP-Manager)
+    * [HTTP Client](HTTP-Manager#http-client)
+    * [HTTP Server](HTTP-Manager#http-server)
+* [Speaker Manager](Speaker-Manager)
 
 
 ## 3rd Party
 
 ### Tools
 
-* [XMLDoc lib](https://github.com/JpEncausse/SARAH-Documentation/wiki/Parsing-XML-file-with-XMLDoc-lib)
+* [XMLDoc lib](Parsing-XML-file-with-XMLDoc-lib)
 * [NFC Watcher](http://encausse.wordpress.com/2013/03/21/le-nfc-pour-piloter-s-a-r-a-h/)
 * [Speech2DropVox](http://encausse.wordpress.com/speech2dropbox/)
 * [SARAH Tools](https://plus.google.com/u/0/104777719430841651332/posts/eHEQ1zbUQNT)
@@ -107,6 +107,6 @@ It's possible to use a Raspberry-Pi with SARAH (_to be completed_) :
 
 Specifications and Work In Progress about future features
 
-* [SARAH-MarketPlace](https://github.com/JpEncausse/SARAH-Documentation/wiki/SARAH-MarketPlace)
+* [SARAH-MarketPlace](SARAH-MarketPlace)
 
 
