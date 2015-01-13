@@ -1,3 +1,13 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
 The C# client start an HTTP Server to handle remote commands. This server should only be called by NodeJS.
 
 ## HTTP Client
