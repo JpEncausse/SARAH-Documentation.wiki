@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 The C# client use a Speaker Manager to perform Text to Speech and play music on all available device. The default device always use id 0.
 
 **custom.ini**
