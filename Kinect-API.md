@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 WSRKinectSensor store color, depth and skeleton frame to be processed by dedicated Tasks.
 
 The parameter `only` will only start speech recognition and stop other features. The parameter `fps` will decrease frame per second and soft CPU usage.
