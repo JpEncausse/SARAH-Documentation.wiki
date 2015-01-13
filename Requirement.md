@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 ## Speech Recognition
 
 Why Kinect ? Why not an other microphone ? It should works but Kinect has the best ROI. Here is an [explanation why](http://encausse.wordpress.com/2013/05/19/thevoice/).
