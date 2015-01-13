@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 # Sending an HTTP Request
 
 SARAH relies on NodeJS API, [the Tutorial "Demo 5"](http://encausse.wordpress.com/2013/05/02/sarah-mon-premier-module/) explain how to build a plugin sending a request to a 3rd party HTTP API.
