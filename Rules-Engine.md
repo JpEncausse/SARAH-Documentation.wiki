@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 ### "Modules" rule
 You can add a rule which execute itself when a specific plugin is launched, and after execution, the rule run another specific plugin, with options.
 
