@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 The C# client start a WebSocket Server to stream live data to NodeJS server or Browser. 
 * Works only with the main Kinect Sensor
 * Works on client request to reduce CPU usage
