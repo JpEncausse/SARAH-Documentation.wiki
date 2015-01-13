@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 # WSRKinect - WSRMicro (Client)
 
 SARAH v3.0 introduce a big refactoring to scale from 1 to N input/output.
