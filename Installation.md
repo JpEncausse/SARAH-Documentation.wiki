@@ -1,3 +1,15 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
+
 Here is a [video tutorial](http://www.youtube.com/watch?v=WHvw1ONyudQ) about getting started SARAH.
 
 * [Basic Install](#basic-install)
