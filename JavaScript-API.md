@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 SARAH is a bridge between all server side features. This singleton provides function wrapping HTTP client request. And advanced feature for plugins.
 
 **Note**: as SARAH uses a NodeJS you can call the [NodeJS API](http://nodejs.org/api/) into your JavaScript files.
