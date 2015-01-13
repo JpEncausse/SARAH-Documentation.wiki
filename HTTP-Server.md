@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 # Features
 
 SARAH use [ExpressJS](http://expressjs.com/) as an HTTP server. All HTTP Access will be routes to convenient resources.
