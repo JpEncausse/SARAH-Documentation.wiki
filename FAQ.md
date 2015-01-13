@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 The [FAQ in French is here](http://encausse.wordpress.com/s-a-r-a-h/s-a-r-a-h-foire-aux-questions/).
 
 ### How to help ?
