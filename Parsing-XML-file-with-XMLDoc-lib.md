@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 The object of this article is to present you a method to browse a XML file in Javascript. I chose to use this lib rather than xml2js because I find it simpler and more accessible approachable. But it’s a personal, and I have never succeeded to run xml2js in my pluging.
 This tutoriel aims to be very brief and explains the use of the lib within the plugin Zibase.
 
