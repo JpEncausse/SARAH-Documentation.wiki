@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 In order to have good results you need a good microphone. Here is [an article](http://encausse.wordpress.com/2013/05/19/thevoice/) testing Microhpone, Kinect and VoiceTracker II with SARAH.
 
 ## Improve Recognition
