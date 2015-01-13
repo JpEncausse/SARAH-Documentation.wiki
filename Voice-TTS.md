@@ -1,3 +1,14 @@
+# The official documentation has been moved to [http://wiki.sarah.encausse.net/](http://wiki.sarah.encausse.net/)
+
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+.   
+
 SARAH relies on Windows Voice Synthetiser. Here is [an article](http://encausse.wordpress.com/2013/05/23/sarah-joshua-jarvis-yuri-et-les-autres/) testing Voices with SARAH.
 
 ## Installation
